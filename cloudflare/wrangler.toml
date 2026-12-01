@@ -1,0 +1,15 @@
+name = "luminous-gateway"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Non-secret configuration only. Provider credentials are added with:
+#   wrangler secret put APPLE_DEV_TOKEN
+#   wrangler secret put MUSIXMATCH_API_KEY
+#   wrangler secret put GENIUS_ACCESS_TOKEN
+[vars]
+APPLE_STOREFRONT = "us"
+LYRICS_CACHE_TTL = "3600"
+
+[observability]
+enabled = true

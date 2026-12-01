@@ -1,52 +1,17 @@
-# Gradle
-.gradle/
-.vscode/
-/build/
-/app/build/
-build/
-gradle-app.setting
-!gradle-wrapper.jar
-!gradle-wrapper.properties
-
-# Local configuration file (SDK path, etc.)
-local.properties
-
-# Kotlin
-.kotlin/
-
-# Android Studio / IntelliJ
-.idea/
-*.iml
-*.ipr
-*.iws
-.navigation/
-captures/
-.externalNativeBuild/
-.cxx/
-*.hprof
-
-# Log/OS files
-*.log
-.DS_Store
-Thumbs.db
-
-# Release signing — never commit the key or its passwords
-keystore.properties
+# Secrets
+backend/.env
 *.jks
 *.keystore
 
-# Project scratch / debug artifacts
-.shots/
-.tmp_verify/
-.debug/
+# Build output
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+**/__pycache__/
+*.pyc
 
-# AI agent configuration
-AGENTS.md
-/output/
-
-# Built packages — release APKs/bundles are handed out, never committed
-*.apk
-*.aab
-
-# Claude Code session files (launch configs, worktrees)
-.claude/
+# Tooling downloads
+tools/*.zip
+tools/apple-src/
+tools/*.log

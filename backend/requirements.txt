@@ -1,0 +1,14 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+httpx>=0.26
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
+ytmusicapi==1.12.4
+# Apple Music wrapper is vendored in ./vendor (its pyproject pulls Widevine via git,
+# which is not needed for catalog metadata search). Its runtime deps:
+m3u8
+mutagen
+requests
+pycryptodomex
+pymp4x
