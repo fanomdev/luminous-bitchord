@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.replay
+package com.luminous.music.ui.replay
 
 import android.content.Context
 import androidx.compose.runtime.Composable
@@ -8,11 +8,11 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import com.music.bitchord.data.stats.ArtistFacts
-import com.music.bitchord.data.stats.ListeningStats
-import com.music.bitchord.data.stats.ReplayPeriod
-import com.music.bitchord.data.stats.ReplaySummary
-import com.music.bitchord.R
+import com.luminous.music.data.stats.ArtistFacts
+import com.luminous.music.data.stats.ListeningStats
+import com.luminous.music.data.stats.ReplayPeriod
+import com.luminous.music.data.stats.ReplaySummary
+import com.luminous.music.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
@@ -27,7 +27,7 @@ import java.util.Locale
  * The Replay's state: which stretch of listening is being shown, and the
  * numbers for it.
  *
- * Held here rather than in [com.music.bitchord.ui.MainViewModel] because it is
+ * Held here rather than in [com.luminous.music.ui.MainViewModel] because it is
  * only alive while the page is: the summary is a merge of a few files and is
  * cheap to make, and keeping a copy of every chart in a view model that outlives
  * the screen would hold artwork URLs and a few hundred rows for the rest of the
@@ -385,7 +385,7 @@ fun ReplaySummary.albumRows(limit: Int): List<ReplayRow> =
  *
  * The cover of whichever artist happened to lead the genre is not a picture of
  * the genre, and putting it there makes a row of five look like five artists
- * mislabelled. [com.music.bitchord.ui.replay.InitialTile] stands in instead.
+ * mislabelled. [com.luminous.music.ui.replay.InitialTile] stands in instead.
  */
 fun ReplaySummary.genreRows(limit: Int): List<ReplayRow> =
     genres.take(limit).mapIndexed { index, entry ->

@@ -1,4 +1,4 @@
-package com.music.bitchord.wear
+package com.luminous.music.wear
 
 /**
  * What Settings → "BitChord for Wear OS" draws, kept apart from

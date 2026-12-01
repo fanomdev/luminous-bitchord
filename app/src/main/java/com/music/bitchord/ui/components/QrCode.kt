@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.components
+package com.luminous.music.ui.components
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn

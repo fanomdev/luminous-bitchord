@@ -1,6 +1,6 @@
-package com.music.bitchord.ui.replay.year
+package com.luminous.music.ui.replay.year
 
-import com.music.bitchord.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LyricLine
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject

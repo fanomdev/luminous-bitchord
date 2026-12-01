@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.ui.retryingOrNull
+import com.luminous.music.ui.retryingOrNull
 import kotlinx.coroutines.test.currentTime
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals

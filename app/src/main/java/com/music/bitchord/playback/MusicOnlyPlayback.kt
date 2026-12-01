@@ -1,4 +1,4 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
 import android.net.Uri
 import androidx.annotation.OptIn
@@ -7,10 +7,10 @@ import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DataSource
 import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.TransferListener
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first

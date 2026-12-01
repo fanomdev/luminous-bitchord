@@ -1,4 +1,4 @@
-package com.music.bitchord.download
+package com.luminous.music.download
 
 import android.os.SystemClock
 import android.content.Context
@@ -6,7 +6,7 @@ import android.content.Intent
 import android.content.SharedPreferences
 import android.media.MediaMetadataRetriever
 import android.net.Uri
-import com.music.bitchord.data.DebugLog as Log
+import com.luminous.music.data.DebugLog as Log
 import androidx.core.content.ContextCompat
 import androidx.work.BackoffPolicy
 import androidx.work.ExistingPeriodicWorkPolicy
@@ -15,16 +15,16 @@ import androidx.work.OneTimeWorkRequestBuilder
 import androidx.work.OutOfQuotaPolicy
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
-import com.music.bitchord.data.innertube.StreamResolver
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.DownloadQuality
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.data.sources.SourceResolver
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.data.sources.StreamFormat
-import com.music.bitchord.data.sources.TrackMatcher
-import com.music.bitchord.playback.AudioCache
+import com.luminous.music.data.innertube.StreamResolver
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.DownloadQuality
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.data.sources.SourceResolver
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.data.sources.StreamFormat
+import com.luminous.music.data.sources.TrackMatcher
+import com.luminous.music.playback.AudioCache
 import kotlin.coroutines.ContinuationInterceptor
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
@@ -664,7 +664,7 @@ object Downloads {
         // Deleting the liked songs while they are kept downloaded would have
         // the next check fetch every one of them again. Taking them off the
         // device says the listener no longer wants that, so it ends here.
-        if (id == com.music.bitchord.data.YtMusicRepository.LIKED_MUSIC) AppSettings.setDownloadLikedSongs(false)
+        if (id == com.luminous.music.data.YtMusicRepository.LIKED_MUSIC) AppSettings.setDownloadLikedSongs(false)
         var any = false
         tracksOnlyIn(id, _collections.value, _saved.value)
             .forEach { videoId -> if (delete(context, videoId)) any = true }

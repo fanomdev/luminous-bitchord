@@ -1,4 +1,4 @@
-package com.music.bitchord.data.sources.module
+package com.luminous.music.data.sources.module
 
 import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json

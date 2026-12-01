@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.download.isOutOfSpace
-import com.music.bitchord.download.storageFailureMessage
+import com.luminous.music.download.isOutOfSpace
+import com.luminous.music.download.storageFailureMessage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

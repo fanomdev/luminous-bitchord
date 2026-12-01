@@ -1,4 +1,4 @@
-package com.music.bitchord.download
+package com.luminous.music.download
 
 import android.Manifest
 import android.app.Application
@@ -25,13 +25,13 @@ import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import androidx.work.workDataOf
-import com.music.bitchord.R
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.LikeState
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.model.LikeStatus
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.R
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.LikeState
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.model.LikeStatus
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

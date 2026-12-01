@@ -1,6 +1,6 @@
-package com.music.bitchord.data.sources
+package com.luminous.music.data.sources
 
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.Song
 import kotlin.test.Test
 import kotlin.test.assertFalse
 import kotlin.test.assertTrue

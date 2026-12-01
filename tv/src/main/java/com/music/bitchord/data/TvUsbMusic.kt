@@ -1,10 +1,10 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
 import android.content.Context
 import android.media.MediaMetadataRetriever
 import android.net.Uri
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.model.Song
 import java.io.File
 import java.util.Locale
 

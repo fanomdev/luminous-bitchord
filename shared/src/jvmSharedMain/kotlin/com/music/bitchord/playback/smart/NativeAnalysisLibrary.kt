@@ -1,4 +1,4 @@
-package com.music.bitchord.playback.smart
+package com.luminous.music.playback.smart
 
 /** Loads the analyser's native library, however the platform keeps it. */
 object NativeAnalysisLibrary {

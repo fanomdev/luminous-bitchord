@@ -1,8 +1,8 @@
-package com.music.bitchord.data.canvas
+package com.luminous.music.data.canvas
 
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.Http
+import com.luminous.music.data.settings.AppSettings
 import com.google.protobuf.CodedInputStream
 import com.google.protobuf.CodedOutputStream
 import kotlinx.serialization.json.Json

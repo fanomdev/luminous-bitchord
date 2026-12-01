@@ -7,7 +7,7 @@
  *
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
-package com.music.bitchord.data.listentogether
+package com.luminous.music.data.listentogether
 
 import java.util.UUID
 

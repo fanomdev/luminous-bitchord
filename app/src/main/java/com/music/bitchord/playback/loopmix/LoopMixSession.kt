@@ -1,7 +1,7 @@
-package com.music.bitchord.playback.loopmix
+package com.luminous.music.playback.loopmix
 
 import android.util.Log
-import com.music.bitchord.playback.smart.LoopMix
+import com.luminous.music.playback.smart.LoopMix
 import kotlin.math.abs
 import kotlin.math.max
 import kotlin.math.roundToLong

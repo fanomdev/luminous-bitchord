@@ -1,9 +1,9 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.ShelfLayout
-import com.music.bitchord.data.model.withoutVideos
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.ShelfLayout
+import com.luminous.music.data.model.withoutVideos
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

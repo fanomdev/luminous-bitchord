@@ -1,6 +1,6 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.Song
 import java.util.Locale
 
 /**

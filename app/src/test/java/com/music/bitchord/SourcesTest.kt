@@ -1,23 +1,23 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.jiosaavn.RawSongItem
-import com.music.bitchord.data.jiosaavn.prioritizeExplicit
-import com.music.bitchord.data.jiosaavn.selectBestSaavnStream
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.sources.DeviceCodecs
-import com.music.bitchord.data.sources.ModuleSource
-import com.music.bitchord.data.sources.MusicSource
-import com.music.bitchord.data.sources.SourceConfig
-import com.music.bitchord.data.sources.SourceHealth
-import com.music.bitchord.data.sources.SourceKind
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.data.sources.SourceResolver
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.data.sources.StreamFormat
-import com.music.bitchord.data.sources.StreamRequest
-import com.music.bitchord.data.sources.TrackMatcher
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.jiosaavn.RawSongItem
+import com.luminous.music.data.jiosaavn.prioritizeExplicit
+import com.luminous.music.data.jiosaavn.selectBestSaavnStream
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.sources.DeviceCodecs
+import com.luminous.music.data.sources.ModuleSource
+import com.luminous.music.data.sources.MusicSource
+import com.luminous.music.data.sources.SourceConfig
+import com.luminous.music.data.sources.SourceHealth
+import com.luminous.music.data.sources.SourceKind
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.data.sources.SourceResolver
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.data.sources.StreamFormat
+import com.luminous.music.data.sources.StreamRequest
+import com.luminous.music.data.sources.TrackMatcher
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
@@ -2011,7 +2011,7 @@ class SourcesTest {
      */
     @Test
     fun `refuses to let a module point the player at anything but http`() {
-        assertTrue(ModuleSource.malformed("file:///data/data/com.music.bitchord/files/x.flac"))
+        assertTrue(ModuleSource.malformed("file:///data/data/com.luminous.music/files/x.flac"))
         assertTrue(ModuleSource.malformed("content://media/external/audio/media/42"))
         assertTrue(ModuleSource.malformed("ftp://cdn.example.com/f.mp3"))
     }

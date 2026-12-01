@@ -1,7 +1,7 @@
-package com.music.bitchord.ui.screens
+package com.luminous.music.ui.screens
 
-import com.music.bitchord.ui.icons.SfIcons
-import com.music.bitchord.wear.WatchInstaller
+import com.luminous.music.ui.icons.SfIcons
+import com.luminous.music.wear.WatchInstaller
 import android.content.Context
 import androidx.annotation.StringRes
 import android.content.Intent
@@ -83,7 +83,7 @@ import androidx.compose.material.icons.rounded.Wifi
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatDelegate
-import com.music.bitchord.data.lyrics.translationLanguageName
+import com.luminous.music.data.lyrics.translationLanguageName
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
@@ -92,7 +92,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
-import com.music.bitchord.ui.components.IosSwitch
+import com.luminous.music.ui.components.IosSwitch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -131,7 +131,7 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.viewinterop.AndroidView
-import com.music.bitchord.AppIcon
+import com.luminous.music.AppIcon
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
@@ -146,36 +146,36 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.SingletonImageLoader
 import coil3.compose.AsyncImage
-import com.music.bitchord.ui.components.PillSegmentedControl
-import com.music.bitchord.ui.components.isGlassSupported
-import com.music.bitchord.ui.components.languageDisplayNameRes
-import com.music.bitchord.ui.components.MessageState
-import com.music.bitchord.ui.components.SearchField
-import com.music.bitchord.ui.components.thumbnailBorder
-import com.music.bitchord.ui.performance.resolvePerformanceRefreshRate
-import com.music.bitchord.ui.performance.supportedPerformanceRefreshRates
-import com.music.bitchord.data.model.Account
-import com.music.bitchord.data.LocalMediaRepository
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.scrobbling.LastFM
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.OutputPcmMode
-import com.music.bitchord.data.settings.BitPerfectMode
-import com.music.bitchord.playback.AudioOutputStatus
-import com.music.bitchord.playback.audio.bitperfect.BitPerfectOutput
-import com.music.bitchord.data.settings.AutomixPerformanceMode
-import com.music.bitchord.playback.smart.AutomixModels
-import com.music.bitchord.R
-import com.music.bitchord.data.sources.DeviceCodecs
-import com.music.bitchord.data.settings.AudioQuality
-import com.music.bitchord.data.settings.DownloadQuality
-import com.music.bitchord.data.settings.ThemeMode
-import com.music.bitchord.data.settings.AppFont
-import com.music.bitchord.data.settings.PlayerTheme
-import com.music.bitchord.data.stats.Backup
-import com.music.bitchord.playback.AudioCache
-import com.music.bitchord.ui.player.fullBleedArtworkAvailable
+import com.luminous.music.ui.components.PillSegmentedControl
+import com.luminous.music.ui.components.isGlassSupported
+import com.luminous.music.ui.components.languageDisplayNameRes
+import com.luminous.music.ui.components.MessageState
+import com.luminous.music.ui.components.SearchField
+import com.luminous.music.ui.components.thumbnailBorder
+import com.luminous.music.ui.performance.resolvePerformanceRefreshRate
+import com.luminous.music.ui.performance.supportedPerformanceRefreshRates
+import com.luminous.music.data.model.Account
+import com.luminous.music.data.LocalMediaRepository
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.scrobbling.LastFM
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.OutputPcmMode
+import com.luminous.music.data.settings.BitPerfectMode
+import com.luminous.music.playback.AudioOutputStatus
+import com.luminous.music.playback.audio.bitperfect.BitPerfectOutput
+import com.luminous.music.data.settings.AutomixPerformanceMode
+import com.luminous.music.playback.smart.AutomixModels
+import com.luminous.music.R
+import com.luminous.music.data.sources.DeviceCodecs
+import com.luminous.music.data.settings.AudioQuality
+import com.luminous.music.data.settings.DownloadQuality
+import com.luminous.music.data.settings.ThemeMode
+import com.luminous.music.data.settings.AppFont
+import com.luminous.music.data.settings.PlayerTheme
+import com.luminous.music.data.stats.Backup
+import com.luminous.music.playback.AudioCache
+import com.luminous.music.ui.player.fullBleedArtworkAvailable
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 import java.util.Locale
@@ -516,7 +516,7 @@ fun SettingsScreen(
             // it switched the *module source* on and off, not lossless. Sources
             // above lists that as the module's own row now. Lossless itself is no
             // longer a setting at all — see
-            // [SourceResolver.requestForNow][com.music.bitchord.data.sources.SourceResolver.requestForNow].
+            // [SourceResolver.requestForNow][com.luminous.music.data.sources.SourceResolver.requestForNow].
             SearchableSettingsGroup(search, header = stringResource(R.string.audio_quality)) {
                 val sourceTitle = stringResource(R.string.source)
                 val sourceSubtitle = stringResource(R.string.sources_subtitle)

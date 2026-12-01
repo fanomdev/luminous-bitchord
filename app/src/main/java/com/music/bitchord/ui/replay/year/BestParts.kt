@@ -1,14 +1,14 @@
-package com.music.bitchord.ui.replay.year
+package com.luminous.music.ui.replay.year
 
 import android.content.Context
 import android.util.Log
-import com.music.bitchord.data.innertube.Innertube
-import com.music.bitchord.data.lyrics.EmbeddedLyrics
-import com.music.bitchord.data.lyrics.LyricLine
-import com.music.bitchord.data.lyrics.LyricsRepository
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.durationMillis
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.innertube.Innertube
+import com.luminous.music.data.lyrics.EmbeddedLyrics
+import com.luminous.music.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LyricsRepository
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.durationMillis
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex

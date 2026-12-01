@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.sources.readBounded
+import com.luminous.music.data.sources.readBounded
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertThrows
 import org.junit.Test

@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.utils
+package com.luminous.music.ui.utils
 
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown

@@ -1,11 +1,11 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.withFrameNanos
-import com.music.bitchord.playback.AutoMixVisualPhase
-import com.music.bitchord.playback.AutoMixVisualState
+import com.luminous.music.playback.AutoMixVisualPhase
+import com.luminous.music.playback.AutoMixVisualState
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map

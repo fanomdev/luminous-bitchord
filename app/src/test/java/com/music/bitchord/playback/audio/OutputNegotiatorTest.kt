@@ -8,12 +8,12 @@
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
 
-package com.music.bitchord.playback.audio
+package com.luminous.music.playback.audio
 
 import android.media.AudioFormat
-import com.music.bitchord.data.settings.OutputPcmMode
-import com.music.bitchord.playback.AudioRouting
-import com.music.bitchord.playback.audio.bluetooth.BluetoothTelemetry
+import com.luminous.music.data.settings.OutputPcmMode
+import com.luminous.music.playback.AudioRouting
+import com.luminous.music.playback.audio.bluetooth.BluetoothTelemetry
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
@@ -363,11 +363,11 @@ class OutputNegotiatorTest {
 
     @Test
     fun bluetoothTelemetryFormattingAccuratelyReportsLdacBitrate() {
-        val (bitrateLabel, mode) = com.music.bitchord.playback.audio.bluetooth.BluetoothAudioTracker.parseLdacBitrate(1000L)
+        val (bitrateLabel, mode) = com.luminous.music.playback.audio.bluetooth.BluetoothAudioTracker.parseLdacBitrate(1000L)
         assertEquals("Not exposed by Android", bitrateLabel)
         assertEquals("High Quality (990 kbps nominal)", mode)
 
-        val telemetry = com.music.bitchord.playback.audio.bluetooth.BluetoothTelemetry(
+        val telemetry = com.luminous.music.playback.audio.bluetooth.BluetoothTelemetry(
             isConnected = true,
             deviceName = "Sony WH-1000XM5",
             codecName = "LDAC",

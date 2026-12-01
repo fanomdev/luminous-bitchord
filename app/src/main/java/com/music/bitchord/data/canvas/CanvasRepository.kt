@@ -1,10 +1,10 @@
-package com.music.bitchord.data.canvas
+package com.luminous.music.data.canvas
 
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.async
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock

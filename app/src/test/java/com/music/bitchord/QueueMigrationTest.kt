@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.QueueTier
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.QueueTier
+import com.luminous.music.data.model.Song
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString

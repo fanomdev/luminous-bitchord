@@ -1,13 +1,13 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.listentogether.PartyTrack
-import com.music.bitchord.data.model.PlaybackSourceType
-import com.music.bitchord.data.model.QueueTier
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.playback.QueueCoordinator
-import com.music.bitchord.playback.QueueCoordinator.asQueueEntry
-import com.music.bitchord.playback.QueueSource
-import com.music.bitchord.ui.screens.matching
+import com.luminous.music.data.listentogether.PartyTrack
+import com.luminous.music.data.model.PlaybackSourceType
+import com.luminous.music.data.model.QueueTier
+import com.luminous.music.data.model.Song
+import com.luminous.music.playback.QueueCoordinator
+import com.luminous.music.playback.QueueCoordinator.asQueueEntry
+import com.luminous.music.playback.QueueSource
+import com.luminous.music.ui.screens.matching
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

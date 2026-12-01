@@ -1,4 +1,4 @@
-package com.music.bitchord.playback.audio.bitperfect
+package com.luminous.music.playback.audio.bitperfect
 
 import androidx.media3.common.C
 import androidx.media3.common.Format

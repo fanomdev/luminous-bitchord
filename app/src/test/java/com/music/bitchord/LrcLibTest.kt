@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.lyrics.LrcLib
-import com.music.bitchord.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LrcLib
+import com.luminous.music.data.lyrics.LyricLine
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

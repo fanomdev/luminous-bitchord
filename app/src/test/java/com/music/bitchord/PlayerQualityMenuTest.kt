@@ -1,9 +1,9 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.playback.AudioCache
-import com.music.bitchord.playback.QualityUpgrade
-import com.music.bitchord.playback.StreamChoice
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.playback.AudioCache
+import com.luminous.music.playback.QualityUpgrade
+import com.luminous.music.playback.StreamChoice
 import org.junit.After
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

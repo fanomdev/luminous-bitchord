@@ -1,4 +1,4 @@
-package com.music.bitchord.data.settings
+package com.luminous.music.data.settings
 
 import android.content.SharedPreferences
 import android.os.SystemClock

@@ -1,6 +1,6 @@
-package com.music.bitchord.data.remote
+package com.luminous.music.data.remote
 
-import com.music.bitchord.data.model.UiState
+import com.luminous.music.data.model.UiState
 
 /**
  * What a remote library page shows for a listing. A failed listing names

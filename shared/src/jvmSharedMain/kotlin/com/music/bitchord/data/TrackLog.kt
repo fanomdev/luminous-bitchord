@@ -1,6 +1,6 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.Song
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asContextElement
 import kotlinx.coroutines.withContext

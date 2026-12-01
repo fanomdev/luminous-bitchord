@@ -1,11 +1,11 @@
-package com.music.bitchord.playback.audio
+package com.luminous.music.playback.audio
 
 import android.util.Log
-import com.music.bitchord.BuildConfig
-import com.music.bitchord.playback.EqualizerProcessor
-import com.music.bitchord.playback.LoudnessProcessor
-import com.music.bitchord.playback.SpatialAudioProcessor
-import com.music.bitchord.playback.TransitionFilterProcessor
+import com.luminous.music.BuildConfig
+import com.luminous.music.playback.EqualizerProcessor
+import com.luminous.music.playback.LoudnessProcessor
+import com.luminous.music.playback.SpatialAudioProcessor
+import com.luminous.music.playback.TransitionFilterProcessor
 
 /**
  * Composite DSP chain executing BitChord's custom audio processors in their canonical sequence:

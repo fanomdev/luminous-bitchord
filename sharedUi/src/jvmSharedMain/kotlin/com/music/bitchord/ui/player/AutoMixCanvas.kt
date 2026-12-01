@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -13,15 +13,15 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.ui.unit.IntSize
-import com.music.bitchord.data.canvas.CanvasArtwork
-import com.music.bitchord.data.canvas.CanvasSource
-import com.music.bitchord.data.model.QueueEntryIdentity
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.playback.AutoMixArtworkTuning
-import com.music.bitchord.playback.AutoMixVisualPhase
-import com.music.bitchord.playback.AutoMixVisualState
-import com.music.bitchord.ui.graphics.smootherStep
-import com.music.bitchord.ui.rememberIsForeground
+import com.luminous.music.data.canvas.CanvasArtwork
+import com.luminous.music.data.canvas.CanvasSource
+import com.luminous.music.data.model.QueueEntryIdentity
+import com.luminous.music.data.model.Song
+import com.luminous.music.playback.AutoMixArtworkTuning
+import com.luminous.music.playback.AutoMixVisualPhase
+import com.luminous.music.playback.AutoMixVisualState
+import com.luminous.music.ui.graphics.smootherStep
+import com.luminous.music.ui.rememberIsForeground
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay

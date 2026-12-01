@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.playback.PlaybackFallback
+import com.luminous.music.playback.PlaybackFallback
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

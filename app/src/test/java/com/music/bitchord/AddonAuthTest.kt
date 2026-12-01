@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.sources.DeviceCodecs
-import com.music.bitchord.data.sources.addon.AddonAuth
-import com.music.bitchord.data.sources.addon.AddonClient
+import com.luminous.music.data.sources.DeviceCodecs
+import com.luminous.music.data.sources.addon.AddonAuth
+import com.luminous.music.data.sources.addon.AddonClient
 import kotlinx.coroutines.runBlocking
 import okhttp3.mockwebserver.Dispatcher
 import okhttp3.mockwebserver.MockResponse

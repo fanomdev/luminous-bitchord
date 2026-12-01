@@ -1,4 +1,4 @@
-package com.music.bitchord.data.innertube
+package com.luminous.music.data.innertube
 
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject

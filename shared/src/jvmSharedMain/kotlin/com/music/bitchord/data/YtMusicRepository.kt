@@ -1,32 +1,32 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.innertube.Innertube
-import com.music.bitchord.data.innertube.InnertubeParser
-import com.music.bitchord.data.model.Account
-import com.music.bitchord.data.model.AccountChannel
-import com.music.bitchord.data.model.isExactArtistMatch
-import com.music.bitchord.data.model.normalizedArtistName
-import com.music.bitchord.data.model.ArtistPage
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.model.HomeFeed
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.KeyedMix
-import com.music.bitchord.data.model.LibraryPage
-import com.music.bitchord.data.model.LibraryState
-import com.music.bitchord.data.model.LikeStatus
-import com.music.bitchord.data.model.MoodGenreSection
-import com.music.bitchord.data.model.playlistMoves
-import com.music.bitchord.data.model.PlaylistPrivacy
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.SongMenu
-import com.music.bitchord.data.model.UserPlaylist
-import com.music.bitchord.data.model.VersionTimeMap
-import com.music.bitchord.data.model.WatchTarget
-import com.music.bitchord.data.sources.TrackMatcher
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.innertube.Innertube
+import com.luminous.music.data.innertube.InnertubeParser
+import com.luminous.music.data.model.Account
+import com.luminous.music.data.model.AccountChannel
+import com.luminous.music.data.model.isExactArtistMatch
+import com.luminous.music.data.model.normalizedArtistName
+import com.luminous.music.data.model.ArtistPage
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.model.HomeFeed
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.KeyedMix
+import com.luminous.music.data.model.LibraryPage
+import com.luminous.music.data.model.LibraryState
+import com.luminous.music.data.model.LikeStatus
+import com.luminous.music.data.model.MoodGenreSection
+import com.luminous.music.data.model.playlistMoves
+import com.luminous.music.data.model.PlaylistPrivacy
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.SongMenu
+import com.luminous.music.data.model.UserPlaylist
+import com.luminous.music.data.model.VersionTimeMap
+import com.luminous.music.data.model.WatchTarget
+import com.luminous.music.data.sources.TrackMatcher
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
@@ -418,7 +418,7 @@ object YtMusicRepository {
      * see the audio track — never the video upload's title, art or id.
      *
      * Matched through [TrackMatcher] rather than a bare title compare, for
-     * the same reason [SourceResolver][com.music.bitchord.data.sources.SourceResolver]
+     * the same reason [SourceResolver][com.luminous.music.data.sources.SourceResolver]
      * does: a query for a niche title can come back with nothing that is
      * really the recording, and taking the first row regardless was landing
      * on a same-language, wrong-song hit — a Telugu folk video resolving to
@@ -1023,7 +1023,7 @@ object YtMusicRepository {
     /**
      * Subscribes to an artist's channel, or unsubscribes. [channelId] is the one
      * the page's own subscribe button named — see
-     * [com.music.bitchord.data.model.SubscriptionState].
+     * [com.luminous.music.data.model.SubscriptionState].
      */
     suspend fun setSubscribed(channelId: String, subscribed: Boolean): Result<Unit> =
         call("subscription:$channelId") { Innertube.setSubscribed(channelId, subscribed) }

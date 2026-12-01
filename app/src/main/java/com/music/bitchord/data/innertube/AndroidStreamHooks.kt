@@ -1,17 +1,17 @@
-package com.music.bitchord.data.innertube
+package com.luminous.music.data.innertube
 
 import android.content.Context
 import android.os.Build
 import android.os.SystemClock
 import android.util.Log
-import com.music.bitchord.BuildConfig
-import com.music.bitchord.data.MonotonicClock
-import com.music.bitchord.data.TrackLog
+import com.luminous.music.BuildConfig
+import com.luminous.music.data.MonotonicClock
+import com.luminous.music.data.TrackLog
 import android.webkit.CookieManager
-import com.music.bitchord.data.innertube.potoken.PoTokenGenerator
-import com.music.bitchord.data.innertube.potoken.PoTokenWebView
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.sources.SourceResolver
+import com.luminous.music.data.innertube.potoken.PoTokenGenerator
+import com.luminous.music.data.innertube.potoken.PoTokenWebView
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.sources.SourceResolver
 
 /**
  * The phone's answers to what the shared stream resolution asks of its

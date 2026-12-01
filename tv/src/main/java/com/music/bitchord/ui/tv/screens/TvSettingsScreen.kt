@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.screens
+package com.luminous.music.ui.tv.screens
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.fadeIn
@@ -26,29 +26,29 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.music.bitchord.BuildConfig
-import com.music.bitchord.data.AppUpdateChecker
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.TvSettings
-import com.music.bitchord.ui.MainViewModel
-import com.music.bitchord.ui.tv.TvAppMark
-import com.music.bitchord.ui.tv.audio.TvSpatialAudioEngine
-import com.music.bitchord.ui.tv.components.TvChromePinned
-import com.music.bitchord.ui.tv.components.TvListHeader
-import com.music.bitchord.ui.tv.components.TvListRow
-import com.music.bitchord.ui.tv.dialogs.TvAboutDialog
-import com.music.bitchord.ui.tv.dialogs.TvEqualizerDialog
-import com.music.bitchord.ui.tv.dialogs.TvLyricsSourcesDialog
-import com.music.bitchord.ui.tv.dialogs.TvRefreshRateDialog
-import com.music.bitchord.ui.tv.dialogs.TvScrobbleDialog
-import com.music.bitchord.data.settings.TvPlayerStyle
-import com.music.bitchord.ui.tv.dialogs.TvThemeDialog
-import com.music.bitchord.ui.tv.dialogs.TvUpdateDialog
-import com.music.bitchord.ui.tv.display.TvRefreshRateController
-import com.music.bitchord.ui.tv.personalization.AppThemeOption
-import com.music.bitchord.ui.tv.theme.TvDimensions
-import com.music.bitchord.ui.tv.theme.TvGlass
-import com.music.bitchord.ui.tv.theme.TvType
+import com.luminous.music.BuildConfig
+import com.luminous.music.data.AppUpdateChecker
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.TvSettings
+import com.luminous.music.ui.MainViewModel
+import com.luminous.music.ui.tv.TvAppMark
+import com.luminous.music.ui.tv.audio.TvSpatialAudioEngine
+import com.luminous.music.ui.tv.components.TvChromePinned
+import com.luminous.music.ui.tv.components.TvListHeader
+import com.luminous.music.ui.tv.components.TvListRow
+import com.luminous.music.ui.tv.dialogs.TvAboutDialog
+import com.luminous.music.ui.tv.dialogs.TvEqualizerDialog
+import com.luminous.music.ui.tv.dialogs.TvLyricsSourcesDialog
+import com.luminous.music.ui.tv.dialogs.TvRefreshRateDialog
+import com.luminous.music.ui.tv.dialogs.TvScrobbleDialog
+import com.luminous.music.data.settings.TvPlayerStyle
+import com.luminous.music.ui.tv.dialogs.TvThemeDialog
+import com.luminous.music.ui.tv.dialogs.TvUpdateDialog
+import com.luminous.music.ui.tv.display.TvRefreshRateController
+import com.luminous.music.ui.tv.personalization.AppThemeOption
+import com.luminous.music.ui.tv.theme.TvDimensions
+import com.luminous.music.ui.tv.theme.TvGlass
+import com.luminous.music.ui.tv.theme.TvType
 
 // Discord Rich Presence is hidden on TV for now; TvDiscordDialog is kept for when it returns.
 private enum class SettingsSheet { Theme, RefreshRate, Equalizer, Scrobbling, LyricsSources, Update, About }
@@ -72,7 +72,7 @@ fun TvSettingsScreen(
     val account by viewModel.account.collectAsState()
 
     val automix by AppSettings.smartFadeEnabled.collectAsState()
-    val automixModels by com.music.bitchord.playback.smart.AutomixModels.state.collectAsState()
+    val automixModels by com.luminous.music.playback.smart.AutomixModels.state.collectAsState()
     val crossfade by AppSettings.crossfadeSeconds.collectAsState()
     val autoplay by AppSettings.autoplay.collectAsState()
     val skipSilence by AppSettings.skipSilence.collectAsState()
@@ -149,9 +149,9 @@ fun TvSettingsScreen(
                     title = "Automix",
                     // Its models are fetched on first use; until then songs crossfade normally.
                     value = when (val models = automixModels) {
-                        is com.music.bitchord.playback.smart.AutomixModels.State.Downloading ->
+                        is com.luminous.music.playback.smart.AutomixModels.State.Downloading ->
                             if (automix) "Downloading ${(models.fraction * 100).toInt()}%" else onOff(false)
-                        com.music.bitchord.playback.smart.AutomixModels.State.Failed ->
+                        com.luminous.music.playback.smart.AutomixModels.State.Failed ->
                             if (automix) "Download failed" else onOff(false)
                         else -> onOff(automix)
                     },

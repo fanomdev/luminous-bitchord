@@ -1,6 +1,6 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
-import com.music.bitchord.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LyricLine
 
 /** Keep every unfinished vocal visible, including overlaps spanning more than two rows. */
 internal fun activeLyricRows(lines: List<LyricLine>, positionMs: Long): List<Int> {

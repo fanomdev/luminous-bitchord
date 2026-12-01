@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.playback.smart.AutomixAnalysisSource
-import com.music.bitchord.playback.QualityUpgrade
-import com.music.bitchord.data.sources.StreamFormat
+import com.luminous.music.playback.smart.AutomixAnalysisSource
+import com.luminous.music.playback.QualityUpgrade
+import com.luminous.music.data.sources.StreamFormat
 import org.junit.Assert.assertTrue
 import org.junit.Assert.assertFalse
 import org.junit.Test

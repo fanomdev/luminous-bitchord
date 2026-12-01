@@ -21,7 +21,7 @@
  *
  * Taken from EchoMusicApp/Echo-Music, which carries the three modifications
  * listed above; BitChord's own use of it is in
- * [com.music.bitchord.ui.components.GlassNavBar]. One further change here:
+ * [com.luminous.music.ui.components.GlassNavBar]. One further change here:
  *
  * - `tabBarContentModifier` is a `@Composable () -> Modifier` factory rather
  *   than a single Modifier value. It is applied to three surfaces of three
@@ -40,7 +40,7 @@
  *   resist at the ends, tick across tab boundaries, and settle on release.
  */
 
-package com.music.bitchord.ui.components.floatingtabbar
+package com.luminous.music.ui.components.floatingtabbar
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibilityScope
@@ -115,14 +115,14 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.ui.components.GlassSpring
-import com.music.bitchord.ui.components.LocalGlassExport
-import com.music.bitchord.ui.components.backdrop.backdrops.layerBackdrop
-import com.music.bitchord.ui.components.backdrop.backdrops.rememberLayerBackdrop
-import com.music.bitchord.ui.components.isGlassSupported
-import com.music.bitchord.ui.haptics.Haptic
-import com.music.bitchord.ui.haptics.rememberHaptics
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.ui.components.GlassSpring
+import com.luminous.music.ui.components.LocalGlassExport
+import com.luminous.music.ui.components.backdrop.backdrops.layerBackdrop
+import com.luminous.music.ui.components.backdrop.backdrops.rememberLayerBackdrop
+import com.luminous.music.ui.components.isGlassSupported
+import com.luminous.music.ui.haptics.Haptic
+import com.luminous.music.ui.haptics.rememberHaptics
 import kotlin.math.roundToInt
 
 /** Hoisted so the default is one stable lambda rather than a new one per call. */

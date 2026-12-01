@@ -1,13 +1,13 @@
-package com.music.bitchord.ui
+package com.luminous.music.ui
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
-import com.music.bitchord.R
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.AudioQuality
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.ui.components.InfoAlert
+import com.luminous.music.R
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.AudioQuality
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.ui.components.InfoAlert
 import dev.chrisbanes.haze.HazeState
 
 /**

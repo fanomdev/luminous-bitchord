@@ -1,8 +1,8 @@
-package com.music.bitchord.data.smb
+package com.luminous.music.data.smb
 
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.remote.RemoteArtwork
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.remote.RemoteArtwork
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

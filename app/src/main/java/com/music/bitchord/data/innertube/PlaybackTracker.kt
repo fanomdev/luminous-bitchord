@@ -1,7 +1,7 @@
-package com.music.bitchord.data.innertube
+package com.luminous.music.data.innertube
 
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

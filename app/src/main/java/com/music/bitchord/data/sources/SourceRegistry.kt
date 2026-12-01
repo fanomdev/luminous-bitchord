@@ -1,21 +1,21 @@
-package com.music.bitchord.data.sources
+package com.luminous.music.data.sources
 
 import android.content.Context
 import android.content.SharedPreferences
 import android.net.Uri
 import android.util.Log
-import com.music.bitchord.auth.EncryptedPrefs
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.permits
-import com.music.bitchord.data.sources.addon.AddonAuth
-import com.music.bitchord.data.sources.addon.AddonClient
-import com.music.bitchord.data.sources.addon.AddonException
-import com.music.bitchord.data.sources.addon.AddonQualityOption
-import com.music.bitchord.data.sources.addon.DetectedFormat
-import com.music.bitchord.data.sources.addon.SourceFormats
-import com.music.bitchord.data.settings.AudioQuality
-import com.music.bitchord.playback.audio.LosslessOutput
+import com.luminous.music.auth.EncryptedPrefs
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.permits
+import com.luminous.music.data.sources.addon.AddonAuth
+import com.luminous.music.data.sources.addon.AddonClient
+import com.luminous.music.data.sources.addon.AddonException
+import com.luminous.music.data.sources.addon.AddonQualityOption
+import com.luminous.music.data.sources.addon.DetectedFormat
+import com.luminous.music.data.sources.addon.SourceFormats
+import com.luminous.music.data.settings.AudioQuality
+import com.luminous.music.playback.audio.LosslessOutput
 import kotlinx.coroutines.flow.MutableStateFlow
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import kotlinx.serialization.Serializable
@@ -339,9 +339,9 @@ object SourceRegistry {
      * [active], so the Wi-Fi and mobile-data rungs stay two independent
      * answers to "what does this minute cost" and switching networks switches
      * between them. Downloads deliberately keep asking [active]: what a saved
-     * file is worth is [DownloadQuality][com.music.bitchord.data.settings.DownloadQuality]'s
+     * file is worth is [DownloadQuality][com.luminous.music.data.settings.DownloadQuality]'s
      * question, and when it may be fetched is
-     * [AppSettings.wifiOnlyDownloads][com.music.bitchord.data.settings.AppSettings.wifiOnlyDownloads]'s.
+     * [AppSettings.wifiOnlyDownloads][com.luminous.music.data.settings.AppSettings.wifiOnlyDownloads]'s.
      */
     fun activeForPlayback(): List<MusicSource> {
         val ceiling = AppSettings.effectiveAudioQuality
@@ -422,7 +422,7 @@ object SourceRegistry {
      * doesn't even stop it being played, because a YouTube-queued track whose
      * substitutes all miss still falls back to it. A switch that cannot honour
      * its own off position is worse than no switch, so it isn't offered one:
-     * see [SourcesScreen][com.music.bitchord.ui.screens.SourcesScreen].
+     * see [SourcesScreen][com.luminous.music.ui.screens.SourcesScreen].
      */
     fun setEnabled(configId: String, enabled: Boolean) {
         if (!enabled && config(configId)?.kind == SourceKind.YOUTUBE) return
@@ -609,7 +609,7 @@ object SourceRegistry {
     /**
      * A source-backed track's id, as it travels through the queue.
      *
-     * Packed into the existing [Song.videoId][com.music.bitchord.data.model.Song.videoId]
+     * Packed into the existing [Song.videoId][com.luminous.music.data.model.Song.videoId]
      * rather than added beside it: that field is the app's media id everywhere —
      * the queue, the notification, the history, the like state — and a second
      * identity field would have to be threaded through every one of them, with

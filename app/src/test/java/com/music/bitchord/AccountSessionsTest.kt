@@ -1,9 +1,9 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.auth.GoogleAccountSession
-import com.music.bitchord.auth.YouTubeProfile
-import com.music.bitchord.auth.adjacentProfile
-import com.music.bitchord.auth.flattenedProfiles
+import com.luminous.music.auth.GoogleAccountSession
+import com.luminous.music.auth.YouTubeProfile
+import com.luminous.music.auth.adjacentProfile
+import com.luminous.music.auth.flattenedProfiles
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

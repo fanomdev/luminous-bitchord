@@ -1,6 +1,6 @@
-package com.music.bitchord.data.sources
+package com.luminous.music.data.sources
 
-import com.music.bitchord.data.Http
+import com.luminous.music.data.Http
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient

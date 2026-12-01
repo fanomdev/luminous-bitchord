@@ -1,8 +1,8 @@
-package com.music.bitchord.data.spotify
+package com.luminous.music.data.spotify
 
 import android.content.Context
 import android.content.SharedPreferences
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.Song
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import org.json.JSONArray

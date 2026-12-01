@@ -1,4 +1,4 @@
-package com.music.bitchord.wear.ui
+package com.luminous.music.wear.ui
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween

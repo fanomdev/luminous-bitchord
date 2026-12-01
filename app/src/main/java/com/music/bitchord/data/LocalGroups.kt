@@ -1,10 +1,10 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.LocalMusicSort
-import com.music.bitchord.download.DownloadedCollection
-import com.music.bitchord.download.Downloads
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.LocalMusicSort
+import com.luminous.music.download.DownloadedCollection
+import com.luminous.music.download.Downloads
 import java.util.Locale
 
 /**

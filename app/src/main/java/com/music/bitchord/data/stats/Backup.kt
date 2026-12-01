@@ -1,10 +1,10 @@
-package com.music.bitchord.data.stats
+package com.luminous.music.data.stats
 
 import android.content.Context
 import android.net.Uri
-import com.music.bitchord.BuildConfig
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.SearchHistory
+import com.luminous.music.BuildConfig
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.SearchHistory
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.ExperimentalSerializationApi

@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.ui.listenerCacheKey
-import com.music.bitchord.ui.listenerCacheKeysOf
+import com.luminous.music.ui.listenerCacheKey
+import com.luminous.music.ui.listenerCacheKeysOf
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue

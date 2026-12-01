@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.personalization
+package com.luminous.music.ui.tv.personalization
 
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.Color

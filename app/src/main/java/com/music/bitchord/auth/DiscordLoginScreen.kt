@@ -1,4 +1,4 @@
-package com.music.bitchord.auth
+package com.luminous.music.auth
 
 import android.annotation.SuppressLint
 import android.view.View
@@ -18,8 +18,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.web.QuietWebChromeClient
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.web.QuietWebChromeClient
 
 /**
  * Reads the token out of a completed login by dropping an iframe into the page

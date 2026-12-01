@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.scrobbling.primaryArtist
+import com.luminous.music.data.scrobbling.primaryArtist
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

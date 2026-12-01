@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.display
+package com.luminous.music.ui.tv.display
 
 import android.os.Build
 import android.view.Display

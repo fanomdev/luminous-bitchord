@@ -1,4 +1,4 @@
-package com.music.bitchord.data.model
+package com.luminous.music.data.model
 
 /** Tier of an item in the playback queue. */
 enum class QueueTier {
@@ -93,7 +93,7 @@ data class Song(
     /**
      * Real filesystem path backing [localUri], when MediaStore exposes one.
      * Lets playback swap a content:// row for a raw file:// path on formats
-     * that need it — see [com.music.bitchord.playback.toMediaItem].
+     * that need it — see [com.luminous.music.playback.toMediaItem].
      */
     val localPath: String? = null,
     /** MediaStore timestamps used only to sort device and downloaded libraries. */
@@ -486,7 +486,7 @@ data class ShelfItem(
 /**
  * A "Mixed for you" card and its English title, which is what says what kind
  * of mix it is whatever language [item] is shown in — see
- * [com.music.bitchord.data.YtMusicRepository.mixedForYouKeyed].
+ * [com.luminous.music.data.YtMusicRepository.mixedForYouKeyed].
  */
 data class KeyedMix(val item: ShelfItem, val englishTitle: String)
 
@@ -633,7 +633,7 @@ data class LibraryPage(
      * The continuation token behind [likedSongs]' first page, when Liked Music
      * has more tracks than that one page held. Consumed by whoever owns the
      * library's lifecycle to finish syncing the liked collection into
-     * [com.music.bitchord.data.LikeState]; never stored as page state.
+     * [com.luminous.music.data.LikeState]; never stored as page state.
      */
     val likedContinuation: String? = null,
 ) {
@@ -655,7 +655,7 @@ data class DetailPage(
     val sections: List<HomeShelf> = emptyList(),
     /**
      * Tracks YouTube offers to round out a playlist but that were never
-     * added — see [com.music.bitchord.data.innertube.InnertubeParser.parsePlaylistShelf].
+     * added — see [com.luminous.music.data.innertube.InnertubeParser.parsePlaylistShelf].
      * Shown as their own section with a button to actually add them, rather
      * than folded into [songs] where they'd read as the user's own picks.
      */

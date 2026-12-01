@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.animation.animateColorAsState
@@ -31,14 +31,14 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.toArgb
 import coil3.compose.LocalPlatformContext
-import com.music.bitchord.ui.graphics.FADE_CURVE_STOPS
-import com.music.bitchord.ui.graphics.forPixelAccess
-import com.music.bitchord.ui.graphics.paletteSwatches
-import com.music.bitchord.ui.graphics.smootherStep
-import com.music.bitchord.ui.graphics.toImageBitmap
+import com.luminous.music.ui.graphics.FADE_CURVE_STOPS
+import com.luminous.music.ui.graphics.forPixelAccess
+import com.luminous.music.ui.graphics.paletteSwatches
+import com.luminous.music.ui.graphics.smootherStep
+import com.luminous.music.ui.graphics.toImageBitmap
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.music.bitchord.ui.graphics.ColorUtils
+import com.luminous.music.ui.graphics.ColorUtils
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.SingletonImageLoader
 import coil3.PlatformContext

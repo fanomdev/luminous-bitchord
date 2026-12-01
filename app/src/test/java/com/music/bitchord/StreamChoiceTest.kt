@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.data.sources.StreamFormat
-import com.music.bitchord.playback.StreamChoice
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.data.sources.StreamFormat
+import com.luminous.music.playback.StreamChoice
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

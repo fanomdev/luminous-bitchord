@@ -1,4 +1,4 @@
-package com.music.bitchord.auth
+package com.luminous.music.auth
 
 /**
  * A persisted, in-flight account switch.

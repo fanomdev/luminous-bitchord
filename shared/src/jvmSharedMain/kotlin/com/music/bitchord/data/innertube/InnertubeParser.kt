@@ -1,29 +1,29 @@
-package com.music.bitchord.data.innertube
+package com.luminous.music.data.innertube
 
-import com.music.bitchord.auth.normalizeDataSyncId
-import com.music.bitchord.data.model.Account
-import com.music.bitchord.data.model.AccountChannel
-import com.music.bitchord.data.model.ArtistNameIndex
-import com.music.bitchord.data.model.ArtistPage
-import com.music.bitchord.data.model.ArtistRef
-import com.music.bitchord.data.model.completeArtistCredits
-import com.music.bitchord.data.model.BrowseItem
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.LibraryState
-import com.music.bitchord.data.model.LikeStatus
-import com.music.bitchord.data.model.MoodGenre
-import com.music.bitchord.data.model.MoodGenreSection
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.shelfLayoutFor
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.SongMenu
-import com.music.bitchord.data.model.SubscriptionState
-import com.music.bitchord.data.model.UserPlaylist
-import com.music.bitchord.data.model.VersionPair
-import com.music.bitchord.data.model.VersionTimeMap
-import com.music.bitchord.data.model.WatchTarget
+import com.luminous.music.auth.normalizeDataSyncId
+import com.luminous.music.data.model.Account
+import com.luminous.music.data.model.AccountChannel
+import com.luminous.music.data.model.ArtistNameIndex
+import com.luminous.music.data.model.ArtistPage
+import com.luminous.music.data.model.ArtistRef
+import com.luminous.music.data.model.completeArtistCredits
+import com.luminous.music.data.model.BrowseItem
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.LibraryState
+import com.luminous.music.data.model.LikeStatus
+import com.luminous.music.data.model.MoodGenre
+import com.luminous.music.data.model.MoodGenreSection
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.shelfLayoutFor
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.SongMenu
+import com.luminous.music.data.model.SubscriptionState
+import com.luminous.music.data.model.UserPlaylist
+import com.luminous.music.data.model.VersionPair
+import com.luminous.music.data.model.VersionTimeMap
+import com.luminous.music.data.model.WatchTarget
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
@@ -834,7 +834,7 @@ object InnertubeParser {
 
     /**
      * "2 hr 43 min" as the "2:43:00" every other row states its runtime in,
-     * which is what [com.music.bitchord.data.model.durationMillis] reads.
+     * which is what [com.luminous.music.data.model.durationMillis] reads.
      * Null for anything it can't read, such as another language's units.
      */
     private fun episodeRuntime(text: String): String? {
@@ -1140,7 +1140,7 @@ object InnertubeParser {
      * Every other way into a detail page comes from a card that already carried
      * the name and the cover, so nothing used to have to ask. A YouTube Music
      * link tapped outside the app carries a browse id and nothing else — see
-     * [com.music.bitchord.playback.MusicLink] — and a page with a blank title
+     * [com.luminous.music.playback.MusicLink] — and a page with a blank title
      * over a track list reads as the app having half-loaded.
      */
     fun parseBrowseHeader(root: JsonElement): BrowseHeader? {
@@ -1217,8 +1217,8 @@ object InnertubeParser {
      * header itself on some responses, so both are tried. Absent from a
      * playlist page — YouTube writes these for its own catalogue, not for
      * something a user put together — which is why callers only surface it
-     * for [com.music.bitchord.data.model.BrowseType.ALBUM] and
-     * [com.music.bitchord.data.model.BrowseType.ARTIST].
+     * for [com.luminous.music.data.model.BrowseType.ALBUM] and
+     * [com.luminous.music.data.model.BrowseType.ARTIST].
      */
     fun parseDescription(root: JsonElement): String? {
         val shelf = collectRenderers(root, "musicDescriptionShelfRenderer")
@@ -1839,7 +1839,7 @@ private fun JsonElement?.firstRunText(): String? =
  * a square the size of a fingertip.
  *
  * So the size is now decided where the image is drawn rather than here, by
- * [com.music.bitchord.data.model.artworkAt] — which trades up just as freely
+ * [com.luminous.music.data.model.artworkAt] — which trades up just as freely
  * as it trades down, and is what the player calls.
  */
 private fun JsonArray?.best(): String? = this?.lastOrNull().s("url")

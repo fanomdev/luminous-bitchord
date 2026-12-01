@@ -1,4 +1,4 @@
-package com.music.bitchord.data.innertube.potoken
+package com.luminous.music.data.innertube.potoken
 
 class PoTokenException(message: String) : Exception(message)
 

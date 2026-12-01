@@ -1,9 +1,9 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.EntityType
-import com.music.bitchord.data.model.SearchHistoryEntity
-import com.music.bitchord.data.model.toSong
-import com.music.bitchord.data.model.withCorrectedType
+import com.luminous.music.data.model.EntityType
+import com.luminous.music.data.model.SearchHistoryEntity
+import com.luminous.music.data.model.toSong
+import com.luminous.music.data.model.withCorrectedType
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull

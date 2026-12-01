@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.screens
+package com.luminous.music.ui.tv.screens
 
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsFocusedAsState
@@ -22,12 +22,12 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.music.bitchord.ui.icons.BitChordIcons
-import com.music.bitchord.ui.tv.components.tvClick
-import com.music.bitchord.ui.tv.components.tvInitialFocus
-import com.music.bitchord.ui.tv.components.tvLift
-import com.music.bitchord.ui.tv.components.tvPlatter
-import com.music.bitchord.ui.tv.theme.TvGlass
+import com.luminous.music.ui.icons.BitChordIcons
+import com.luminous.music.ui.tv.components.tvClick
+import com.luminous.music.ui.tv.components.tvInitialFocus
+import com.luminous.music.ui.tv.components.tvLift
+import com.luminous.music.ui.tv.components.tvPlatter
+import com.luminous.music.ui.tv.theme.TvGlass
 
 /**
  * The phone's action row, as icon-only circles: Shuffle, a larger Play, and —

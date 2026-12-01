@@ -1,6 +1,6 @@
-package com.music.bitchord.data.lyrics
+package com.luminous.music.data.lyrics
 
-import com.music.bitchord.data.Http
+import com.luminous.music.data.Http
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileOutputStream

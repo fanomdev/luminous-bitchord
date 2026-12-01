@@ -1,4 +1,4 @@
-package com.music.bitchord.data.canvas
+package com.luminous.music.data.canvas
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -8,9 +8,9 @@ import android.webkit.JavascriptInterface
 import android.webkit.WebStorage
 import android.webkit.WebView
 import android.webkit.WebViewClient
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.Http
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -28,7 +28,7 @@ import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.Request
 import okhttp3.RequestBody.Companion.toRequestBody
 import java.util.Base64
-import com.music.bitchord.data.web.QuietWebChromeClient
+import com.luminous.music.data.web.QuietWebChromeClient
 
 /**
  * The bearer token behind Spotify's own web player, minted from the

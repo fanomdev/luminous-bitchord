@@ -7,12 +7,12 @@
  * scale for cheaper effect rendering. KMP expect/actual declarations were
  * merged into this single Android source set. Package renamed accordingly.
  */
-package com.music.bitchord.ui.components.backdrop.internal
+package com.luminous.music.ui.components.backdrop.internal
 
 import android.graphics.BlurMaskFilter
 import androidx.compose.ui.graphics.Paint
-import com.music.bitchord.ui.components.backdrop.RuntimeShader
-import com.music.bitchord.ui.components.backdrop.asAndroidRuntimeShader
+import com.luminous.music.ui.components.backdrop.RuntimeShader
+import com.luminous.music.ui.components.backdrop.asAndroidRuntimeShader
 
 internal fun Paint.blur(radius: Float) {
     this.asFrameworkPaint().maskFilter =

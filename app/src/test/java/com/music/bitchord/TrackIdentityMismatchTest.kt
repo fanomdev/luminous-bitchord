@@ -1,9 +1,9 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.sources.SourceResolver
-import com.music.bitchord.data.sources.TrackMatcher
-import com.music.bitchord.playback.QualityUpgrade
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.sources.SourceResolver
+import com.luminous.music.data.sources.TrackMatcher
+import com.luminous.music.playback.QualityUpgrade
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.lyrics.LyricsSource
-import com.music.bitchord.playback.lyricsSettingChanges
+import com.luminous.music.data.lyrics.LyricsSource
+import com.luminous.music.playback.lyricsSettingChanges
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch

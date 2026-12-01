@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -12,18 +12,18 @@ import android.graphics.PorterDuff
 import android.graphics.PorterDuffXfermode
 import android.graphics.RectF
 import android.graphics.Shader
-import com.music.bitchord.data.lyrics.CharGrowth
-import com.music.bitchord.data.lyrics.GrowingWord
-import com.music.bitchord.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.CharGrowth
+import com.luminous.music.data.lyrics.GrowingWord
+import com.luminous.music.data.lyrics.LyricLine
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.core.content.res.ResourcesCompat
-import com.music.bitchord.R
-import com.music.bitchord.ui.replay.Fonts
-import com.music.bitchord.ui.replay.drawArtwork
-import com.music.bitchord.ui.replay.drawLogo
-import com.music.bitchord.ui.replay.ellipsised
-import com.music.bitchord.ui.replay.loadBitmap
+import com.luminous.music.R
+import com.luminous.music.ui.replay.Fonts
+import com.luminous.music.ui.replay.drawArtwork
+import com.luminous.music.ui.replay.drawLogo
+import com.luminous.music.ui.replay.ellipsised
+import com.luminous.music.ui.replay.loadBitmap
 import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -45,7 +45,7 @@ import kotlinx.coroutines.withContext
  * ## Why it isn't Compose
  *
  * `Bitmap` + `android.graphics.Canvas`, exactly as
- * [com.music.bitchord.ui.replay.ReplayPoster] does it, and for the same
+ * [com.luminous.music.ui.replay.ReplayPoster] does it, and for the same
  * reasons written up there: Compose offscreen on minSdk 26 is a cascade of
  * hardware bitmaps and layers that fails differently per device, while a
  * software canvas draws identically from API 26 up. The backdrop, the logo, the

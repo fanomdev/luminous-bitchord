@@ -1,6 +1,6 @@
-package com.music.bitchord.data.lyrics
+package com.luminous.music.data.lyrics
 
-import com.music.bitchord.data.Http
+import com.luminous.music.data.Http
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json

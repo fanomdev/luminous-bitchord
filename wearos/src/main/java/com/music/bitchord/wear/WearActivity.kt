@@ -1,4 +1,4 @@
-package com.music.bitchord.wear
+package com.luminous.music.wear
 
 import android.Manifest
 import android.app.Application
@@ -8,7 +8,7 @@ import android.os.Bundle
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
-import com.music.bitchord.wear.data.SelfUpdate
+import com.luminous.music.wear.data.SelfUpdate
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch
 import androidx.activity.ComponentActivity
@@ -21,11 +21,11 @@ import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.viewModelScope
 import androidx.wear.ambient.AmbientLifecycleObserver
-import com.music.bitchord.wear.ui.Ambient
-import com.music.bitchord.wear.ui.LocalAmbient
-import com.music.bitchord.wear.data.PhoneLink
-import com.music.bitchord.wear.ui.BitChordWearTheme
-import com.music.bitchord.wear.ui.WearApp
+import com.luminous.music.wear.ui.Ambient
+import com.luminous.music.wear.ui.LocalAmbient
+import com.luminous.music.wear.data.PhoneLink
+import com.luminous.music.wear.ui.BitChordWearTheme
+import com.luminous.music.wear.ui.WearApp
 
 class WearViewModel(app: Application) : AndroidViewModel(app) {
     /** Outlives a rotation-less recreate (theme, locale) so the last state stays drawn. */

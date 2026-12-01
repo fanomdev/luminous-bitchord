@@ -1,4 +1,4 @@
-package com.music.bitchord.download
+package com.luminous.music.download
 
 import android.content.BroadcastReceiver
 import android.content.Context
@@ -7,8 +7,8 @@ import android.net.Uri
 import android.os.Process
 import android.provider.MediaStore
 import androidx.work.WorkManager
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -299,9 +299,9 @@ class DownloadTestReceiver : BroadcastReceiver() {
     }
 
     companion object {
-        const val ACTION_SEED = "com.music.bitchord.debug.SEED_DOWNLOAD_DEATH_TEST"
-        const val ACTION_VERIFY = "com.music.bitchord.debug.VERIFY_DOWNLOAD_DEATH_TEST"
-        const val ACTION_CLEAN = "com.music.bitchord.debug.CLEAN_DOWNLOAD_DEATH_TEST"
+        const val ACTION_SEED = "com.luminous.music.debug.SEED_DOWNLOAD_DEATH_TEST"
+        const val ACTION_VERIFY = "com.luminous.music.debug.VERIFY_DOWNLOAD_DEATH_TEST"
+        const val ACTION_CLEAN = "com.luminous.music.debug.CLEAN_DOWNLOAD_DEATH_TEST"
 
         private const val VIDEO_ID = "bc-process-death-fixture"
         private const val EXTENSION = "wav"

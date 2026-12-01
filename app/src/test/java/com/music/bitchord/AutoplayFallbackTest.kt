@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.playback.autoplayQueueNeedsRefresh
+import com.luminous.music.playback.autoplayQueueNeedsRefresh
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test

@@ -8,13 +8,13 @@
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
 
-package com.music.bitchord.playback.audio
+package com.luminous.music.playback.audio
 
 import android.media.AudioFormat
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.TelemetryProvenance
-import com.music.bitchord.playback.AudioOutputStatus
-import com.music.bitchord.playback.AudioRouting
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.TelemetryProvenance
+import com.luminous.music.playback.AudioOutputStatus
+import com.luminous.music.playback.AudioRouting
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
@@ -345,7 +345,7 @@ class AudioPipelineTelemetryTest {
             deviceName = "Speaker",
             advertisedEncodings = listOf(AudioFormat.ENCODING_PCM_16BIT),
             advertisedSampleRates = listOf(48000),
-            requestedMode = com.music.bitchord.data.settings.OutputPcmMode.PCM_16,
+            requestedMode = com.luminous.music.data.settings.OutputPcmMode.PCM_16,
         )
 
         AudioOutputStatus.publishNegotiation(phoneNegotiation)

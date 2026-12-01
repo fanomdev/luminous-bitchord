@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.durationMillis
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.durationMillis
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

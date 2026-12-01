@@ -1,10 +1,10 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.scrobbling.PendingScrobble
-import com.music.bitchord.data.scrobbling.ScrobbleDelivery
-import com.music.bitchord.data.scrobbling.ScrobbleOutbox
-import com.music.bitchord.data.scrobbling.ScrobbleProvider
-import com.music.bitchord.data.scrobbling.ScrobbleStore
+import com.luminous.music.data.scrobbling.PendingScrobble
+import com.luminous.music.data.scrobbling.ScrobbleDelivery
+import com.luminous.music.data.scrobbling.ScrobbleOutbox
+import com.luminous.music.data.scrobbling.ScrobbleProvider
+import com.luminous.music.data.scrobbling.ScrobbleStore
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

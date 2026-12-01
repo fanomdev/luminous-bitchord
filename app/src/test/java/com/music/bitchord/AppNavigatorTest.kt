@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.ui.navigation.AppNavigator
-import com.music.bitchord.ui.navigation.AppRoute
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.ui.navigation.AppNavigator
+import com.luminous.music.ui.navigation.AppRoute
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

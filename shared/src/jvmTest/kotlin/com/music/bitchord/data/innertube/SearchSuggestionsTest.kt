@@ -1,6 +1,6 @@
-package com.music.bitchord.data.innertube
+package com.luminous.music.data.innertube
 
-import com.music.bitchord.data.model.SearchResult
+import com.luminous.music.data.model.SearchResult
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonObject

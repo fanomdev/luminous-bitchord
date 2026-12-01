@@ -7,7 +7,7 @@
  *
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
-package com.music.bitchord.playback.audio.bitperfect.usb
+package com.luminous.music.playback.audio.bitperfect.usb
 
 /**
  * A DAC's stable persisted-volume identity. Only a non-blank serial number is

@@ -1,11 +1,11 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.data.sources.StreamLengthProbe
-import com.music.bitchord.data.sources.addon.AddonClient
-import com.music.bitchord.data.sources.module.ModuleManager
-import com.music.bitchord.data.webdav.WebDavAuth
+import com.luminous.music.data.Http
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.data.sources.StreamLengthProbe
+import com.luminous.music.data.sources.addon.AddonClient
+import com.luminous.music.data.sources.module.ModuleManager
+import com.luminous.music.data.webdav.WebDavAuth
 import kotlinx.coroutines.runBlocking
 import okhttp3.Request
 import okhttp3.mockwebserver.MockResponse

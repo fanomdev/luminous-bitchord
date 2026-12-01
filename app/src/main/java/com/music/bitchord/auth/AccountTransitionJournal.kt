@@ -7,7 +7,7 @@
  *
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
-package com.music.bitchord.auth
+package com.luminous.music.auth
 
 /**
  * Persisted journal for an in-flight account transition. Kept separate from

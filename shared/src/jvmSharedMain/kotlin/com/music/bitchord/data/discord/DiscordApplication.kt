@@ -1,4 +1,4 @@
-package com.music.bitchord.data.discord
+package com.luminous.music.data.discord
 
 /**
  * BitChord's own Discord application, shared by the phone and desktop presence.

@@ -1,12 +1,12 @@
-package com.music.bitchord
+package com.luminous.music
 
 import androidx.media3.common.Player
-import com.music.bitchord.playback.MAX_QUEUE_HISTORY
-import com.music.bitchord.playback.LastPlayed
-import com.music.bitchord.playback.queueHistoryTrimCount
-import com.music.bitchord.playback.queueStartingAt
-import com.music.bitchord.playback.rotateExpiredHistory
-import com.music.bitchord.playback.skippedByQueueJump
+import com.luminous.music.playback.MAX_QUEUE_HISTORY
+import com.luminous.music.playback.LastPlayed
+import com.luminous.music.playback.queueHistoryTrimCount
+import com.luminous.music.playback.queueStartingAt
+import com.luminous.music.playback.rotateExpiredHistory
+import com.luminous.music.playback.skippedByQueueJump
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

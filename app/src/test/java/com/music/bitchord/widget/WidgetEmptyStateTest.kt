@@ -1,4 +1,4 @@
-package com.music.bitchord.widget
+package com.luminous.music.widget
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

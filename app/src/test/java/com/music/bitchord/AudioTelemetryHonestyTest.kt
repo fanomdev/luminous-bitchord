@@ -1,10 +1,10 @@
-package com.music.bitchord
+package com.luminous.music
 
 import android.media.AudioFormat
-import com.music.bitchord.playback.AudioOutputStatus
-import com.music.bitchord.playback.AudioRouting
-import com.music.bitchord.playback.audio.DirectAudioProbe
-import com.music.bitchord.playback.audio.TransportType
+import com.luminous.music.playback.AudioOutputStatus
+import com.luminous.music.playback.AudioRouting
+import com.luminous.music.playback.audio.DirectAudioProbe
+import com.luminous.music.playback.audio.TransportType
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

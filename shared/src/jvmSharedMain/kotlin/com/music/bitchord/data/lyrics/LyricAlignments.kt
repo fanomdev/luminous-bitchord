@@ -1,4 +1,4 @@
-package com.music.bitchord.data.lyrics
+package com.luminous.music.data.lyrics
 
 /** `ttm:agent` types, as both TTML and LyricsPlus name them. */
 private const val PERSON = "person"

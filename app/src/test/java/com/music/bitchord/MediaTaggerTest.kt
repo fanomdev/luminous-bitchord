@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.download.FlacTagger
-import com.music.bitchord.download.Mp4Tagger
-import com.music.bitchord.download.WebmTagger
+import com.luminous.music.download.FlacTagger
+import com.luminous.music.download.Mp4Tagger
+import com.luminous.music.download.WebmTagger
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

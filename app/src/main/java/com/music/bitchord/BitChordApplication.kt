@@ -1,4 +1,4 @@
-package com.music.bitchord
+package com.luminous.music
 
 import android.app.Application
 import androidx.annotation.OptIn
@@ -16,34 +16,34 @@ import coil3.request.crossfade
 import coil3.svg.SvgDecoder
 import coil3.network.okhttp.OkHttpNetworkFetcherFactory
 import okhttp3.OkHttpClient
-import com.music.bitchord.auth.AuthStore
-import com.music.bitchord.data.DebugLog
-import com.music.bitchord.data.YouTubeThumbnailFallback
-import com.music.bitchord.data.lyrics.LyricsTranslation
+import com.luminous.music.auth.AuthStore
+import com.luminous.music.data.DebugLog
+import com.luminous.music.data.YouTubeThumbnailFallback
+import com.luminous.music.data.lyrics.LyricsTranslation
 import androidx.appcompat.app.AppCompatDelegate
-import com.music.bitchord.ui.player.AndroidPlayerHost
-import com.music.bitchord.ui.player.PlayerPlatform
-import com.music.bitchord.data.canvas.CanvasCache
-import com.music.bitchord.data.smb.SmbCoverFetcher
-import com.music.bitchord.data.webdav.WebDavCoilAuth
-import com.music.bitchord.data.canvas.SpotifyToken
-import com.music.bitchord.data.spotify.SpotifyLibrary
-import com.music.bitchord.playback.AudioCache
-import com.music.bitchord.playback.LastPlayed
-import com.music.bitchord.playback.BoundedContextPersistence
-import com.music.bitchord.playback.OriginalVersion
-import com.music.bitchord.data.innertube.Innertube
-import com.music.bitchord.data.innertube.AndroidStreamHooks
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.scrobbling.LastFM
-import com.music.bitchord.data.scrobbling.ScrobbleRetry
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.SearchHistory
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.data.stats.ArtistFacts
-import com.music.bitchord.data.stats.ListeningStats
-import com.music.bitchord.download.Downloads
-import com.music.bitchord.download.PlaylistSync
+import com.luminous.music.ui.player.AndroidPlayerHost
+import com.luminous.music.ui.player.PlayerPlatform
+import com.luminous.music.data.canvas.CanvasCache
+import com.luminous.music.data.smb.SmbCoverFetcher
+import com.luminous.music.data.webdav.WebDavCoilAuth
+import com.luminous.music.data.canvas.SpotifyToken
+import com.luminous.music.data.spotify.SpotifyLibrary
+import com.luminous.music.playback.AudioCache
+import com.luminous.music.playback.LastPlayed
+import com.luminous.music.playback.BoundedContextPersistence
+import com.luminous.music.playback.OriginalVersion
+import com.luminous.music.data.innertube.Innertube
+import com.luminous.music.data.innertube.AndroidStreamHooks
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.scrobbling.LastFM
+import com.luminous.music.data.scrobbling.ScrobbleRetry
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.SearchHistory
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.data.stats.ArtistFacts
+import com.luminous.music.data.stats.ListeningStats
+import com.luminous.music.download.Downloads
+import com.luminous.music.download.PlaylistSync
 import androidx.work.Configuration
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -71,7 +71,7 @@ class BitChordApplication : Application(), SingletonImageLoader.Factory, Configu
         // underneath — settings, the Canvas decoder, outputs, the party.
         AndroidStreamHooks.installEarly()
         PlayerPlatform.install(AndroidPlayerHost(this))
-        com.music.bitchord.ui.AppUi.install(com.music.bitchord.ui.AndroidAppUiHost)
+        com.luminous.music.ui.AppUi.install(com.luminous.music.ui.AndroidAppUiHost)
         // The shared data layer (lyrics, the YouTube Music client) logs to
         // logcat on debug builds only, as the app's own DebugLog always has.
         if (BuildConfig.DEBUG) {
@@ -156,13 +156,13 @@ class BitChordApplication : Application(), SingletonImageLoader.Factory, Configu
         ScrobbleRetry.install(this)
         // After AppSettings: fetches Automix's models as soon as Automix is on,
         // rather than waiting for the first song it would mix.
-        com.music.bitchord.playback.smart.AutomixModels.install(this)
+        com.luminous.music.playback.smart.AutomixModels.install(this)
         // Restores the addon token, so the first search after a process restart
         // doesn't have to attest the device again.
-        com.music.bitchord.data.sources.addon.AddonAuth.init(this)
+        com.luminous.music.data.sources.addon.AddonAuth.init(this)
         // Before anything resolves a track: an addon with `checkValidLossless`
         // is gated on this, and the gate reads "no" until it has looked.
-        com.music.bitchord.playback.audio.LosslessOutput.init(this)
+        com.luminous.music.playback.audio.LosslessOutput.init(this)
         // Restores a party this device is still a member of, so a process death
         // mid-session is something the rest of the party never sees. The socket
         // and the clock offset are not restored — both are re-established on
@@ -171,7 +171,7 @@ class BitChordApplication : Application(), SingletonImageLoader.Factory, Configu
         SearchHistory.init(this)
         LastPlayed.init(this)
         BoundedContextPersistence.init(this)
-        com.music.bitchord.playback.PartyPersonalQueueStash.init(this)
+        com.luminous.music.playback.PartyPersonalQueueStash.init(this)
         // Which tracks the listener has reverted to YouTube's own upload. Read
         // by [Song.toMediaItem], so it has to be open before the restart
         // snapshot below is turned back into queue items.
@@ -228,11 +228,11 @@ class BitChordApplication : Application(), SingletonImageLoader.Factory, Configu
         PlaylistSync.init(this)
         // Before anything could run a scheduled backup: its worker reads the
         // account and the schedule this loads.
-        com.music.bitchord.data.backup.DriveBackup.init(this)
+        com.luminous.music.data.backup.DriveBackup.init(this)
         // Initialize LastFM with saved settings if available
         initLastfm()
         // The public "apps open right now" count; see Presence.
-        com.music.bitchord.data.presence.AndroidPresence.install(this)
+        com.luminous.music.data.presence.AndroidPresence.install(this)
         backgroundInit.join()
         // Offline packages no record points at are reclaimed away from the
         // startup path: a save interrupted by process death, or a re-download
@@ -252,7 +252,7 @@ class BitChordApplication : Application(), SingletonImageLoader.Factory, Configu
     }
 
     /**
-     * Coil's own transport, separate from [Http][com.music.bitchord.data.Http]'s
+     * Coil's own transport, separate from [Http][com.luminous.music.data.Http]'s
      * playback-tuned client.
      *
      * Wikimedia (which serves signature art) answers generic clients with

@@ -1,4 +1,4 @@
-package com.music.bitchord.data.listentogether
+package com.luminous.music.data.listentogether
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

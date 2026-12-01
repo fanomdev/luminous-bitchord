@@ -1,9 +1,9 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.listentogether.PartyMember
-import com.music.bitchord.data.listentogether.PartyPlayback
-import com.music.bitchord.data.listentogether.PartySnapshot
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.listentogether.PartyMember
+import com.luminous.music.data.listentogether.PartyPlayback
+import com.luminous.music.data.listentogether.PartySnapshot
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

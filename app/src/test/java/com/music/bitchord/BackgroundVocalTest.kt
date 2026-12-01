@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.lyrics.LyricLine
-import com.music.bitchord.data.lyrics.LyricWord
-import com.music.bitchord.data.lyrics.withBackgroundVocals
+import com.luminous.music.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LyricWord
+import com.luminous.music.data.lyrics.withBackgroundVocals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

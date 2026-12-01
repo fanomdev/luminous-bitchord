@@ -1,4 +1,4 @@
-package com.music.bitchord
+package com.luminous.music
 
 import android.Manifest
 import android.content.Context
@@ -77,9 +77,9 @@ import androidx.compose.material.icons.rounded.MoreHoriz
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Sort
 import androidx.compose.material.icons.rounded.Upgrade
-import com.music.bitchord.data.listentogether.ServerConnectionState
-import com.music.bitchord.ui.haptics.Haptic
-import com.music.bitchord.ui.haptics.rememberHaptics
+import com.luminous.music.data.listentogether.ServerConnectionState
+import com.luminous.music.ui.haptics.Haptic
+import com.luminous.music.ui.haptics.rememberHaptics
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -129,204 +129,204 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.music.bitchord.auth.DiscordLoginScreen
-import com.music.bitchord.auth.SpotifyLoginScreen
-import com.music.bitchord.auth.WebSessionMode
-import com.music.bitchord.auth.YtMusicLoginScreen
-import com.music.bitchord.data.AppUpdateChecker
-import com.music.bitchord.data.LocalMediaRepository
-import com.music.bitchord.data.listentogether.JamInviteLink
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.listentogether.partyQueueIndexOf
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.innertube.InnertubeParser
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.LikeStatus
-import com.music.bitchord.data.model.PlaybackSourceType
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.isUnresolvedSpotify
-import com.music.bitchord.data.model.UiState
-import com.music.bitchord.data.model.withoutVideos
-import com.music.bitchord.data.model.UserPlaylist
-import com.music.bitchord.data.model.EntityType
-import com.music.bitchord.data.model.SearchHistoryEntity
+import com.luminous.music.auth.DiscordLoginScreen
+import com.luminous.music.auth.SpotifyLoginScreen
+import com.luminous.music.auth.WebSessionMode
+import com.luminous.music.auth.YtMusicLoginScreen
+import com.luminous.music.data.AppUpdateChecker
+import com.luminous.music.data.LocalMediaRepository
+import com.luminous.music.data.listentogether.JamInviteLink
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.listentogether.partyQueueIndexOf
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.innertube.InnertubeParser
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.LikeStatus
+import com.luminous.music.data.model.PlaybackSourceType
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.isUnresolvedSpotify
+import com.luminous.music.data.model.UiState
+import com.luminous.music.data.model.withoutVideos
+import com.luminous.music.data.model.UserPlaylist
+import com.luminous.music.data.model.EntityType
+import com.luminous.music.data.model.SearchHistoryEntity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.withContext
-import com.music.bitchord.data.model.durationMillis
-import com.music.bitchord.data.scrobbling.LastFM
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.BitPerfectMode
-import com.music.bitchord.ui.AddonBlockedAlert
-import com.music.bitchord.data.settings.LibrarySort
-import com.music.bitchord.data.settings.ThemeMode
-import com.music.bitchord.ui.components.AccountProfileSelector
-import com.music.bitchord.ui.components.DacVolumeHud
-import com.music.bitchord.ui.components.DacVolumeKeys
-import com.music.bitchord.ui.components.LocalPlayingBarsMotion
-import com.music.bitchord.ui.components.handleDacVolumeKey
-import com.music.bitchord.ui.components.VolumeHud
-import com.music.bitchord.ui.navigation.AppDestination
-import com.music.bitchord.ui.navigation.AppRoute
-import com.music.bitchord.ui.screens.EqualizerPresetPage
-import com.music.bitchord.ui.screens.SettingsChoicePage
-import com.music.bitchord.ui.components.SpotifyImportAlert
-import com.music.bitchord.ui.screens.WearOsScreen
-import com.music.bitchord.ui.screens.DriveBackupScreen
-import com.music.bitchord.ui.screens.DriveDevicesScreen
-import com.music.bitchord.ui.screens.DriveBackupAlerts
-import com.music.bitchord.ui.screens.DriveBackupAlertsHost
-import com.music.bitchord.ui.screens.AccountAndScrobblingScreen
-import com.music.bitchord.ui.screens.DiscordDialog
-import com.music.bitchord.ui.screens.DiscordDialogHost
-import com.music.bitchord.ui.screens.DiscordScreen
-import com.music.bitchord.ui.screens.EqualizerScreen
-import com.music.bitchord.ui.screens.HistoryScreen
-import com.music.bitchord.ui.screens.LibraryReplayEntry
-import com.music.bitchord.ui.screens.libraryDeviceItems
-import com.music.bitchord.ui.screens.SPOTIFY_BROWSE_ID
-import com.music.bitchord.ui.screens.libraryLinks
-import com.music.bitchord.ui.screens.CACHE_FOLDER_BROWSE_ID
-import com.music.bitchord.ui.screens.ListenTogetherScreen
-import com.music.bitchord.ui.screens.PartyServerEditor
-import com.music.bitchord.ui.screens.SignatureApiEditor
-import com.music.bitchord.ui.screens.SettingsScreen
-import com.music.bitchord.ui.screens.SourceEditorAlert
-import com.music.bitchord.ui.screens.SourcesScreen
-import com.music.bitchord.data.sources.TrackMatcher
-import com.music.bitchord.ui.screens.SpotifyCanvasAuthScreen
-import com.music.bitchord.ui.screens.SpotifyLibraryScreen
-import com.music.bitchord.data.spotify.SPOTIFY_PAGE_PREFIX
-import com.music.bitchord.playback.AudioCache
-import com.music.bitchord.playback.LinkRequest
-import com.music.bitchord.playback.MusicLink
-import com.music.bitchord.playback.OriginalVersion
-import com.music.bitchord.playback.PlayerDeepLink
-import com.music.bitchord.playback.QueueBuilder
-import com.music.bitchord.playback.QueueCoordinator
-import com.music.bitchord.playback.QueueCoordinator.asQueueEntry
-import com.music.bitchord.playback.QueueShuffle
-import com.music.bitchord.playback.QueueSource
-import com.music.bitchord.playback.cast.CastController
-import com.music.bitchord.data.model.QueueTier
-import com.music.bitchord.playback.autoplayEnabledFor
-import com.music.bitchord.playback.autoplaySectionStart
-import com.music.bitchord.playback.beginRadioQueue
-import com.music.bitchord.playback.commitRadioQueue
-import com.music.bitchord.playback.moveQueueEntryToUser
-import com.music.bitchord.playback.replayFromHistory
-import com.music.bitchord.playback.QueueScreenUndo
-import com.music.bitchord.playback.removeQueueItemWithUndo
-import com.music.bitchord.playback.removeQueueEntriesWithUndo
-import com.music.bitchord.playback.clearUserQueueWithUndo
-import com.music.bitchord.playback.undoQueueEdit
-import com.music.bitchord.playback.fromAutoplay
-import com.music.bitchord.playback.hasYouTubeOriginal
-import com.music.bitchord.playback.loadAutoplayTracks
-import com.music.bitchord.playback.playSongs
-import com.music.bitchord.playback.BoundedQueuePlanner
-import com.music.bitchord.playback.playBoundedContext
-import com.music.bitchord.playback.contextEntryKey
-import com.music.bitchord.playback.toMediaItem
-import com.music.bitchord.playback.toSong
-import com.music.bitchord.playback.toDirectYouTubeMediaItem
-import com.music.bitchord.playback.toggleAutoplay
-import com.music.bitchord.playback.toggleShuffle
-import com.music.bitchord.playback.upgradeQuality
-import com.music.bitchord.playback.revertToOriginal
-import com.music.bitchord.playback.swapToVersion
-import com.music.bitchord.playback.smart.VersionAudioAligner
-import com.music.bitchord.download.DownloadSession
-import com.music.bitchord.download.DownloadStore
-import com.music.bitchord.download.MediaTagger
-import com.music.bitchord.download.DownloadTarget
-import com.music.bitchord.download.Downloads
-import com.music.bitchord.ui.components.BrowseActionsMenu
-import com.music.bitchord.ui.components.BrowseTarget
-import com.music.bitchord.ui.components.ConfirmationAlert
-import com.music.bitchord.ui.components.InfoAlert
-import com.music.bitchord.ui.components.DownloadManagerPage
-import com.music.bitchord.ui.components.PlaylistPickerSheet
-import com.music.bitchord.ui.components.QueuePlaylistPicker
-import com.music.bitchord.ui.components.ReorderPlaylistPage
-import com.music.bitchord.ui.components.LongPressOrigin
-import com.music.bitchord.ui.components.MenuAnchor
-import com.music.bitchord.ui.components.menuAnchor
-import com.music.bitchord.ui.components.IosMenuPopover
-import com.music.bitchord.ui.components.SongActionsMenu
-import com.music.bitchord.ui.components.HeldContextMenu
-import com.music.bitchord.ui.components.HeldItem
+import com.luminous.music.data.model.durationMillis
+import com.luminous.music.data.scrobbling.LastFM
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.BitPerfectMode
+import com.luminous.music.ui.AddonBlockedAlert
+import com.luminous.music.data.settings.LibrarySort
+import com.luminous.music.data.settings.ThemeMode
+import com.luminous.music.ui.components.AccountProfileSelector
+import com.luminous.music.ui.components.DacVolumeHud
+import com.luminous.music.ui.components.DacVolumeKeys
+import com.luminous.music.ui.components.LocalPlayingBarsMotion
+import com.luminous.music.ui.components.handleDacVolumeKey
+import com.luminous.music.ui.components.VolumeHud
+import com.luminous.music.ui.navigation.AppDestination
+import com.luminous.music.ui.navigation.AppRoute
+import com.luminous.music.ui.screens.EqualizerPresetPage
+import com.luminous.music.ui.screens.SettingsChoicePage
+import com.luminous.music.ui.components.SpotifyImportAlert
+import com.luminous.music.ui.screens.WearOsScreen
+import com.luminous.music.ui.screens.DriveBackupScreen
+import com.luminous.music.ui.screens.DriveDevicesScreen
+import com.luminous.music.ui.screens.DriveBackupAlerts
+import com.luminous.music.ui.screens.DriveBackupAlertsHost
+import com.luminous.music.ui.screens.AccountAndScrobblingScreen
+import com.luminous.music.ui.screens.DiscordDialog
+import com.luminous.music.ui.screens.DiscordDialogHost
+import com.luminous.music.ui.screens.DiscordScreen
+import com.luminous.music.ui.screens.EqualizerScreen
+import com.luminous.music.ui.screens.HistoryScreen
+import com.luminous.music.ui.screens.LibraryReplayEntry
+import com.luminous.music.ui.screens.libraryDeviceItems
+import com.luminous.music.ui.screens.SPOTIFY_BROWSE_ID
+import com.luminous.music.ui.screens.libraryLinks
+import com.luminous.music.ui.screens.CACHE_FOLDER_BROWSE_ID
+import com.luminous.music.ui.screens.ListenTogetherScreen
+import com.luminous.music.ui.screens.PartyServerEditor
+import com.luminous.music.ui.screens.SignatureApiEditor
+import com.luminous.music.ui.screens.SettingsScreen
+import com.luminous.music.ui.screens.SourceEditorAlert
+import com.luminous.music.ui.screens.SourcesScreen
+import com.luminous.music.data.sources.TrackMatcher
+import com.luminous.music.ui.screens.SpotifyCanvasAuthScreen
+import com.luminous.music.ui.screens.SpotifyLibraryScreen
+import com.luminous.music.data.spotify.SPOTIFY_PAGE_PREFIX
+import com.luminous.music.playback.AudioCache
+import com.luminous.music.playback.LinkRequest
+import com.luminous.music.playback.MusicLink
+import com.luminous.music.playback.OriginalVersion
+import com.luminous.music.playback.PlayerDeepLink
+import com.luminous.music.playback.QueueBuilder
+import com.luminous.music.playback.QueueCoordinator
+import com.luminous.music.playback.QueueCoordinator.asQueueEntry
+import com.luminous.music.playback.QueueShuffle
+import com.luminous.music.playback.QueueSource
+import com.luminous.music.playback.cast.CastController
+import com.luminous.music.data.model.QueueTier
+import com.luminous.music.playback.autoplayEnabledFor
+import com.luminous.music.playback.autoplaySectionStart
+import com.luminous.music.playback.beginRadioQueue
+import com.luminous.music.playback.commitRadioQueue
+import com.luminous.music.playback.moveQueueEntryToUser
+import com.luminous.music.playback.replayFromHistory
+import com.luminous.music.playback.QueueScreenUndo
+import com.luminous.music.playback.removeQueueItemWithUndo
+import com.luminous.music.playback.removeQueueEntriesWithUndo
+import com.luminous.music.playback.clearUserQueueWithUndo
+import com.luminous.music.playback.undoQueueEdit
+import com.luminous.music.playback.fromAutoplay
+import com.luminous.music.playback.hasYouTubeOriginal
+import com.luminous.music.playback.loadAutoplayTracks
+import com.luminous.music.playback.playSongs
+import com.luminous.music.playback.BoundedQueuePlanner
+import com.luminous.music.playback.playBoundedContext
+import com.luminous.music.playback.contextEntryKey
+import com.luminous.music.playback.toMediaItem
+import com.luminous.music.playback.toSong
+import com.luminous.music.playback.toDirectYouTubeMediaItem
+import com.luminous.music.playback.toggleAutoplay
+import com.luminous.music.playback.toggleShuffle
+import com.luminous.music.playback.upgradeQuality
+import com.luminous.music.playback.revertToOriginal
+import com.luminous.music.playback.swapToVersion
+import com.luminous.music.playback.smart.VersionAudioAligner
+import com.luminous.music.download.DownloadSession
+import com.luminous.music.download.DownloadStore
+import com.luminous.music.download.MediaTagger
+import com.luminous.music.download.DownloadTarget
+import com.luminous.music.download.Downloads
+import com.luminous.music.ui.components.BrowseActionsMenu
+import com.luminous.music.ui.components.BrowseTarget
+import com.luminous.music.ui.components.ConfirmationAlert
+import com.luminous.music.ui.components.InfoAlert
+import com.luminous.music.ui.components.DownloadManagerPage
+import com.luminous.music.ui.components.PlaylistPickerSheet
+import com.luminous.music.ui.components.QueuePlaylistPicker
+import com.luminous.music.ui.components.ReorderPlaylistPage
+import com.luminous.music.ui.components.LongPressOrigin
+import com.luminous.music.ui.components.MenuAnchor
+import com.luminous.music.ui.components.menuAnchor
+import com.luminous.music.ui.components.IosMenuPopover
+import com.luminous.music.ui.components.SongActionsMenu
+import com.luminous.music.ui.components.HeldContextMenu
+import com.luminous.music.ui.components.HeldItem
 import androidx.media3.session.MediaController
-import com.music.bitchord.playback.QualityUpgrade
-import com.music.bitchord.playback.rememberMediaController
-import com.music.bitchord.playback.rememberPlayerState
-import com.music.bitchord.playback.setQueueDragActive
-import com.music.bitchord.ui.MainViewModel
-import com.music.bitchord.ui.SearchSource
-import com.music.bitchord.ui.components.BottomFadeScrim
-import com.music.bitchord.ui.components.TopFadeBlur
-import com.music.bitchord.ui.components.FloatingBarsTapGuard
-import com.music.bitchord.ui.components.BottomTab
-import com.music.bitchord.ui.components.FLOATING_BAR_MAX_WIDTH
-import com.music.bitchord.ui.components.FloatingBottomBar
-import com.music.bitchord.ui.components.GlassNavBar
-import com.music.bitchord.ui.components.floatingtabbar.rememberFloatingTabBarScrollConnection
-import com.music.bitchord.ui.components.FrostedTopBar
-import com.music.bitchord.ui.components.LastfmLoginAlert
-import com.music.bitchord.ui.components.LocalAppBackdrop
-import com.music.bitchord.ui.components.LocalLiquidGlassEnabled
-import com.music.bitchord.ui.components.backdrop.backdrops.LayerBackdrop
-import com.music.bitchord.ui.components.backdrop.backdrops.layerBackdrop
-import com.music.bitchord.ui.components.backdrop.backdrops.rememberLayerBackdrop
-import com.music.bitchord.ui.components.backdrop.backdrops.rememberSnapshotBackdrop
-import com.music.bitchord.ui.components.backdrop.backdrops.snapshotBackdropSource
-import com.music.bitchord.ui.components.isGlassSupported
-import com.music.bitchord.data.sources.SourceConfig
-import com.music.bitchord.data.sources.SourceKind
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.ui.components.ChoiceAlert
-import com.music.bitchord.ui.components.ListenBrainzTokenAlert
-import com.music.bitchord.ui.components.MiniPlayer
-import com.music.bitchord.ui.components.QueueActionNotice
-import com.music.bitchord.ui.components.QueueActionNoticeHost
-import com.music.bitchord.ui.components.TopBarAccountButton
-import com.music.bitchord.ui.screens.SegmentedControl
-import com.music.bitchord.ui.components.SearchField
-import com.music.bitchord.sharedui.resources.Res as SharedRes
-import com.music.bitchord.sharedui.resources.search_hint
-import com.music.bitchord.sharedui.resources.search_addons_hint
-import com.music.bitchord.sharedui.resources.search_library_hint
-import com.music.bitchord.ui.components.TopBarDownloadButton
-import com.music.bitchord.ui.components.optimizedHazeEffect
-import com.music.bitchord.ui.components.topBarContentPadding
-import com.music.bitchord.ui.components.topBarHeight
-import com.music.bitchord.ui.components.AppLanguageDialog
-import com.music.bitchord.ui.components.TranslationLanguageDialog
-import com.music.bitchord.ui.components.LyricsSourcesDialog
-import com.music.bitchord.ui.components.ServerEditorHost
-import com.music.bitchord.ui.components.UpdateAvailableDialog
-import com.music.bitchord.ui.components.WebDavConflictAlert
-import com.music.bitchord.ui.components.FieldConfig
-import com.music.bitchord.ui.icons.BitChordIcons
+import com.luminous.music.playback.QualityUpgrade
+import com.luminous.music.playback.rememberMediaController
+import com.luminous.music.playback.rememberPlayerState
+import com.luminous.music.playback.setQueueDragActive
+import com.luminous.music.ui.MainViewModel
+import com.luminous.music.ui.SearchSource
+import com.luminous.music.ui.components.BottomFadeScrim
+import com.luminous.music.ui.components.TopFadeBlur
+import com.luminous.music.ui.components.FloatingBarsTapGuard
+import com.luminous.music.ui.components.BottomTab
+import com.luminous.music.ui.components.FLOATING_BAR_MAX_WIDTH
+import com.luminous.music.ui.components.FloatingBottomBar
+import com.luminous.music.ui.components.GlassNavBar
+import com.luminous.music.ui.components.floatingtabbar.rememberFloatingTabBarScrollConnection
+import com.luminous.music.ui.components.FrostedTopBar
+import com.luminous.music.ui.components.LastfmLoginAlert
+import com.luminous.music.ui.components.LocalAppBackdrop
+import com.luminous.music.ui.components.LocalLiquidGlassEnabled
+import com.luminous.music.ui.components.backdrop.backdrops.LayerBackdrop
+import com.luminous.music.ui.components.backdrop.backdrops.layerBackdrop
+import com.luminous.music.ui.components.backdrop.backdrops.rememberLayerBackdrop
+import com.luminous.music.ui.components.backdrop.backdrops.rememberSnapshotBackdrop
+import com.luminous.music.ui.components.backdrop.backdrops.snapshotBackdropSource
+import com.luminous.music.ui.components.isGlassSupported
+import com.luminous.music.data.sources.SourceConfig
+import com.luminous.music.data.sources.SourceKind
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.ui.components.ChoiceAlert
+import com.luminous.music.ui.components.ListenBrainzTokenAlert
+import com.luminous.music.ui.components.MiniPlayer
+import com.luminous.music.ui.components.QueueActionNotice
+import com.luminous.music.ui.components.QueueActionNoticeHost
+import com.luminous.music.ui.components.TopBarAccountButton
+import com.luminous.music.ui.screens.SegmentedControl
+import com.luminous.music.ui.components.SearchField
+import com.luminous.music.sharedui.resources.Res as SharedRes
+import com.luminous.music.sharedui.resources.search_hint
+import com.luminous.music.sharedui.resources.search_addons_hint
+import com.luminous.music.sharedui.resources.search_library_hint
+import com.luminous.music.ui.components.TopBarDownloadButton
+import com.luminous.music.ui.components.optimizedHazeEffect
+import com.luminous.music.ui.components.topBarContentPadding
+import com.luminous.music.ui.components.topBarHeight
+import com.luminous.music.ui.components.AppLanguageDialog
+import com.luminous.music.ui.components.TranslationLanguageDialog
+import com.luminous.music.ui.components.LyricsSourcesDialog
+import com.luminous.music.ui.components.ServerEditorHost
+import com.luminous.music.ui.components.UpdateAvailableDialog
+import com.luminous.music.ui.components.WebDavConflictAlert
+import com.luminous.music.ui.components.FieldConfig
+import com.luminous.music.ui.icons.BitChordIcons
 import androidx.media3.common.Player
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.TopPicks
-import com.music.bitchord.data.model.TopPick
-import com.music.bitchord.data.model.TopPickKind
-import com.music.bitchord.data.model.TopPickMood
-import com.music.bitchord.ui.screens.MoodGridPage
-import com.music.bitchord.ui.player.NowPlayingScreen
-import com.music.bitchord.ui.player.rememberMiniAutoMixArtwork
-import com.music.bitchord.ui.player.QueueBulkAction
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.TopPicks
+import com.luminous.music.data.model.TopPick
+import com.luminous.music.data.model.TopPickKind
+import com.luminous.music.data.model.TopPickMood
+import com.luminous.music.ui.screens.MoodGridPage
+import com.luminous.music.ui.player.NowPlayingScreen
+import com.luminous.music.ui.player.rememberMiniAutoMixArtwork
+import com.luminous.music.ui.player.QueueBulkAction
 import kotlinx.coroutines.CompletableDeferred
-import com.music.bitchord.ui.player.MixViewRequest
-import com.music.bitchord.ui.player.MusicVideoEngine
-import com.music.bitchord.ui.player.PlayerSheetMotion
+import com.luminous.music.ui.player.MixViewRequest
+import com.luminous.music.ui.player.MusicVideoEngine
+import com.luminous.music.ui.player.PlayerSheetMotion
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.window.DialogWindowProvider
@@ -343,49 +343,49 @@ import androidx.compose.material3.BottomSheetDefaults
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.foundation.layout.offset
-import com.music.bitchord.ui.components.MiniPlayerPull
+import com.luminous.music.ui.components.MiniPlayerPull
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.ui.layout.onSizeChanged
-import com.music.bitchord.ui.player.LocalPlayerDock
-import com.music.bitchord.ui.player.PlayerDock
-import com.music.bitchord.ui.screens.DetailScreen
-import com.music.bitchord.ui.screens.sortedForDetail
-import com.music.bitchord.ui.screens.ExploreScreen
-import com.music.bitchord.ui.screens.LocalFolder
-import com.music.bitchord.ui.screens.LocalFolderState
-import com.music.bitchord.ui.screens.LocalFolderTab
+import com.luminous.music.ui.player.LocalPlayerDock
+import com.luminous.music.ui.player.PlayerDock
+import com.luminous.music.ui.screens.DetailScreen
+import com.luminous.music.ui.screens.sortedForDetail
+import com.luminous.music.ui.screens.ExploreScreen
+import com.luminous.music.ui.screens.LocalFolder
+import com.luminous.music.ui.screens.LocalFolderState
+import com.luminous.music.ui.screens.LocalFolderTab
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.ui.graphics.vector.ImageVector
-import com.music.bitchord.ui.screens.localizedLabel
-import com.music.bitchord.data.LocalGroups
-import com.music.bitchord.data.OfflinePlaylists
-import com.music.bitchord.data.toGroup
-import com.music.bitchord.data.settings.LibraryViewType
-import com.music.bitchord.data.settings.LocalMusicSort
-import com.music.bitchord.ui.screens.HomeScreen
-import com.music.bitchord.ui.screens.MixesScreen
-import com.music.bitchord.ui.screens.LibraryGridPage
-import com.music.bitchord.ui.screens.LibraryScreen
-import com.music.bitchord.ui.screens.MoodGenrePlaylistsScreen
-import com.music.bitchord.ui.screens.SearchScreen
-import com.music.bitchord.data.settings.SongSort
-import com.music.bitchord.ui.onboarding.OnboardingScreen
-import com.music.bitchord.ui.replay.ReplayScreen
-import com.music.bitchord.ui.replay.cards
-import com.music.bitchord.ui.replay.ReplayShareSheet
-import com.music.bitchord.ui.replay.ReplayStories
-import com.music.bitchord.ui.replay.ReplayStoryPage
-import com.music.bitchord.ui.replay.rememberReplayState
-import com.music.bitchord.ui.theme.BitChordTheme
-import com.music.bitchord.ui.theme.rememberArtworkPalette
-import com.music.bitchord.data.canvas.AppleArtistArtRepository
-import com.music.bitchord.data.canvas.keyColors
-import com.music.bitchord.ui.theme.SystemBarIcons
-import com.music.bitchord.ui.utils.guardSheetFromContentTouches
-import com.music.bitchord.ui.utils.rememberIosOverscrollFactory
-import com.music.bitchord.ui.performance.resolvePerformanceRefreshRate
+import com.luminous.music.ui.screens.localizedLabel
+import com.luminous.music.data.LocalGroups
+import com.luminous.music.data.OfflinePlaylists
+import com.luminous.music.data.toGroup
+import com.luminous.music.data.settings.LibraryViewType
+import com.luminous.music.data.settings.LocalMusicSort
+import com.luminous.music.ui.screens.HomeScreen
+import com.luminous.music.ui.screens.MixesScreen
+import com.luminous.music.ui.screens.LibraryGridPage
+import com.luminous.music.ui.screens.LibraryScreen
+import com.luminous.music.ui.screens.MoodGenrePlaylistsScreen
+import com.luminous.music.ui.screens.SearchScreen
+import com.luminous.music.data.settings.SongSort
+import com.luminous.music.ui.onboarding.OnboardingScreen
+import com.luminous.music.ui.replay.ReplayScreen
+import com.luminous.music.ui.replay.cards
+import com.luminous.music.ui.replay.ReplayShareSheet
+import com.luminous.music.ui.replay.ReplayStories
+import com.luminous.music.ui.replay.ReplayStoryPage
+import com.luminous.music.ui.replay.rememberReplayState
+import com.luminous.music.ui.theme.BitChordTheme
+import com.luminous.music.ui.theme.rememberArtworkPalette
+import com.luminous.music.data.canvas.AppleArtistArtRepository
+import com.luminous.music.data.canvas.keyColors
+import com.luminous.music.ui.theme.SystemBarIcons
+import com.luminous.music.ui.utils.guardSheetFromContentTouches
+import com.luminous.music.ui.utils.rememberIosOverscrollFactory
+import com.luminous.music.ui.performance.resolvePerformanceRefreshRate
 import dev.chrisbanes.haze.HazeState
 import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.materials.ExperimentalHazeMaterialsApi
@@ -600,7 +600,7 @@ private fun BitChordApp(
     androidx.compose.runtime.SideEffect { VolumeHud.suppressed = showNowPlaying }
     // The Top Picks and mood artwork loop forever; nobody sees it with the
     // app in the background or Now Playing pulled up over the page.
-    val appForeground = com.music.bitchord.ui.rememberIsForeground()
+    val appForeground = com.luminous.music.ui.rememberIsForeground()
     val artworkMotion = appForeground && !showNowPlaying
     // Top Picks turns over each hour; coming back to the app after a
     // turn-over is an open too.
@@ -692,7 +692,7 @@ private fun BitChordApp(
     // Google Drive backup's questions, asked in the frosted alert like the rest.
     val driveAlerts = remember { DriveBackupAlerts() }
     /** An addon search row tapped while the quality setting skips its addon; see [AddonBlockedAlert]. */
-    var blockedAddonSong by remember { mutableStateOf<com.music.bitchord.data.model.Song?>(null) }
+    var blockedAddonSong by remember { mutableStateOf<com.luminous.music.data.model.Song?>(null) }
     /** An addon a download just went ahead without, and why; see [SourceRegistry.addonsLeftOutOfDownloads]. */
     var addonLeftOutOfDownload by remember {
         mutableStateOf<Pair<String, SourceRegistry.DownloadExclusion>?>(null)
@@ -1066,7 +1066,7 @@ private fun BitChordApp(
     }
     // Playlists imported without (or instead of) a YouTube Music account live
     // in the app's own store, and sit on the same shelf as the downloaded ones.
-    val localPlaylists by com.music.bitchord.data.spotify.LocalPlaylistStore.playlists.collectAsStateWithLifecycle()
+    val localPlaylists by com.luminous.music.data.spotify.LocalPlaylistStore.playlists.collectAsStateWithLifecycle()
     val localPlaylistItems = localPlaylists.map { playlist ->
         ShelfItem(
             title = playlist.title,
@@ -1095,7 +1095,7 @@ private fun BitChordApp(
         val folder = LocalGroups.folderOf(open) ?: open
         if (openPage.songs !is UiState.Loading &&
             (folder == "local:downloads" || folder == CACHE_FOLDER_BROWSE_ID || Downloads.recordIdOf(open) != null ||
-                com.music.bitchord.data.spotify.LocalPlaylistStore.getPlaylist(open) != null)
+                com.luminous.music.data.spotify.LocalPlaylistStore.getPlaylist(open) != null)
         ) {
             viewModel.reloadLocalDetail(open)
         }
@@ -1116,13 +1116,13 @@ private fun BitChordApp(
         }
     }
     LaunchedEffect(webdavUrl) {
-        if (topDetail?.browseId == com.music.bitchord.data.webdav.WebDavConfig.BROWSE_ID) {
-            viewModel.reloadLocalDetail(com.music.bitchord.data.webdav.WebDavConfig.BROWSE_ID)
+        if (topDetail?.browseId == com.luminous.music.data.webdav.WebDavConfig.BROWSE_ID) {
+            viewModel.reloadLocalDetail(com.luminous.music.data.webdav.WebDavConfig.BROWSE_ID)
         }
     }
     LaunchedEffect(smbHost) {
-        if (topDetail?.browseId == com.music.bitchord.data.smb.SmbConfig.BROWSE_ID) {
-            viewModel.reloadLocalDetail(com.music.bitchord.data.smb.SmbConfig.BROWSE_ID)
+        if (topDetail?.browseId == com.luminous.music.data.smb.SmbConfig.BROWSE_ID) {
+            viewModel.reloadLocalDetail(com.luminous.music.data.smb.SmbConfig.BROWSE_ID)
         }
     }
     val controller = rememberMediaController()
@@ -1411,7 +1411,7 @@ private fun BitChordApp(
     // above answers it, so this needs nothing more than the summary.
     fun uploadToWebDav(songs: List<Song>) {
         scope.launch {
-            val summary = com.music.bitchord.data.webdav.WebDavUploads.upload(context, songs)
+            val summary = com.luminous.music.data.webdav.WebDavUploads.upload(context, songs)
             if (summary.total > 0) {
                 showQueueNotice(
                     context.getString(
@@ -1423,9 +1423,9 @@ private fun BitChordApp(
                 )
             }
             if (summary.uploaded > 0 &&
-                topDetail?.browseId == com.music.bitchord.data.webdav.WebDavConfig.BROWSE_ID
+                topDetail?.browseId == com.luminous.music.data.webdav.WebDavConfig.BROWSE_ID
             ) {
-                viewModel.reloadLocalDetail(com.music.bitchord.data.webdav.WebDavConfig.BROWSE_ID)
+                viewModel.reloadLocalDetail(com.luminous.music.data.webdav.WebDavConfig.BROWSE_ID)
             }
         }
     }
@@ -2552,7 +2552,7 @@ private fun BitChordApp(
     val replayPageOpen = replayEntryId != null || replayStory != null || showReplayShare
     val (replay, setReplayPeriod) = rememberReplayState(replayOpen, replayPageOpen)
     // The year the Home button offers. Read only while Home or the story is up.
-    val replayYear = com.music.bitchord.ui.replay.year.rememberReplayYear(
+    val replayYear = com.luminous.music.ui.replay.year.rememberReplayYear(
         active = selectedTab == TAB_HOME || yearStoryOpen,
     )
     val replayYearDescription = replayYear?.let {
@@ -2560,7 +2560,7 @@ private fun BitChordApp(
     }
     val replayYearBadge = remember(replayYear, replayYearDescription) {
         replayYear?.let { year ->
-            com.music.bitchord.ui.screens.ReplayYearBadge(
+            com.luminous.music.ui.screens.ReplayYearBadge(
                 year = year.year,
                 artworkUrl = year.data.summary.songs.firstOrNull()?.song?.thumbnailUrl,
                 contentDescription = replayYearDescription.orEmpty(),
@@ -3363,7 +3363,7 @@ private fun BitChordApp(
                                         null
                                     },
                                     onUpload = if (isDownloads &&
-                                        com.music.bitchord.data.webdav.WebDavConfig.isConfigured(webdavUrl)
+                                        com.luminous.music.data.webdav.WebDavConfig.isConfigured(webdavUrl)
                                     ) {
                                         { selected -> uploadToWebDav(selected) }
                                     } else {
@@ -3763,7 +3763,7 @@ private fun BitChordApp(
                                         EntityType.TRACK -> {
                                             // Play the track by its video id
                                             playRadio(
-                                                com.music.bitchord.data.model.Song(
+                                                com.luminous.music.data.model.Song(
                                                     videoId = entity.id,
                                                     title = entity.title,
                                                     artist = entity.subtitle,
@@ -4697,8 +4697,8 @@ private fun BitChordApp(
                 // server. Closed first, unlike a download — progress and
                 // the summary notice live outside the sheet.
                 onUploadToWebDav =
-                    if (com.music.bitchord.data.webdav.WebDavConfig.isConfigured(webdavUrl) &&
-                        com.music.bitchord.data.webdav.WebDavUploads.isUploadable(song)
+                    if (com.luminous.music.data.webdav.WebDavConfig.isConfigured(webdavUrl) &&
+                        com.luminous.music.data.webdav.WebDavUploads.isUploadable(song)
                     ) {
                         {
                             songActions = null
@@ -4749,7 +4749,7 @@ private fun BitChordApp(
                     ?.let { id ->
                         {
                             songActions = null
-                            com.music.bitchord.data.spotify.LocalPlaylistStore.removeSong(id, song)
+                            com.luminous.music.data.spotify.LocalPlaylistStore.removeSong(id, song)
                             viewModel.reloadLocalDetail(id)
                         }
                     },
@@ -5056,7 +5056,7 @@ private fun BitChordApp(
                         hazeState = playerMenuHaze,
                         inPlayerSheet = true,
                         preview = if (menuFromQueue) {
-                            { song -> com.music.bitchord.ui.player.QueueSongPreview(song) }
+                            { song -> com.luminous.music.ui.player.QueueSongPreview(song) }
                         } else null,
                         onDismiss = { songActions = null },
                         onPreviewClick = { song ->
@@ -5118,7 +5118,7 @@ private fun BitChordApp(
 
         // ---- Replay year story ----
         // Mounted over the window like the Replay story, for the same reason.
-        com.music.bitchord.ui.replay.year.ReplayYearHost(
+        com.luminous.music.ui.replay.year.ReplayYearHost(
             year = replayYear,
             open = yearStoryOpen,
             onClose = { yearStoryOpen = false },
@@ -5138,7 +5138,7 @@ private fun BitChordApp(
                 hazeState = hazeState,
                 onDismiss = { songActions = null },
                 preview = if (menuFromQueue) {
-                    { song -> com.music.bitchord.ui.player.QueueSongPreview(song) }
+                    { song -> com.luminous.music.ui.player.QueueSongPreview(song) }
                 } else null,
                 // Tapping the lifted track opens its album, as Apple Music's does.
                 onPreviewClick = { song ->
@@ -5538,7 +5538,7 @@ private fun BitChordApp(
                 } ?: importEditable?.let { p ->
                     { name: String ->
                         browseActions = null
-                        com.music.bitchord.data.spotify.LocalPlaylistStore.renamePlaylist(p.browseId, name.trim())
+                        com.luminous.music.data.spotify.LocalPlaylistStore.renamePlaylist(p.browseId, name.trim())
                         viewModel.retitleDetail(p.browseId, name.trim())
                     }
                 },
@@ -5585,7 +5585,7 @@ private fun BitChordApp(
                     {
                         browseActions = null
                         if (detail?.browseId == p.browseId) viewModel.closeDetail()
-                        com.music.bitchord.data.spotify.LocalPlaylistStore.deletePlaylist(p.browseId)
+                        com.luminous.music.data.spotify.LocalPlaylistStore.deletePlaylist(p.browseId)
                     }
                 },
                 onDeleteDownload = target.downloadId?.let { id ->
@@ -5985,7 +5985,7 @@ private fun BitChordApp(
                 canSubmit = { it[0].isNotBlank() },
                 testFailedRes = R.string.webdav_test_failed,
                 onTest = { (url, username, password) ->
-                    com.music.bitchord.data.webdav.WebDavRepository.testConnection(
+                    com.luminous.music.data.webdav.WebDavRepository.testConnection(
                         url.trim(),
                         username.trim(),
                         password,
@@ -6035,7 +6035,7 @@ private fun BitChordApp(
                 canSubmit = { it[0].isNotBlank() && it[1].isNotBlank() },
                 testFailedRes = R.string.smb_test_failed,
                 onTest = { (host, share, folder, username, password) ->
-                    com.music.bitchord.data.smb.SmbRepository.testConnection(
+                    com.luminous.music.data.smb.SmbRepository.testConnection(
                         host.trim(),
                         share.trim(),
                         folder.trim(),
@@ -6059,25 +6059,25 @@ private fun BitChordApp(
         // and mini player like every other alert. Backing out is a skip —
         // leaving the batch suspended on a dismissed dialog would hang the
         // upload with no way to reach the question again.
-        val uploadConflict by com.music.bitchord.data.webdav.WebDavUploads.conflict.collectAsStateWithLifecycle()
+        val uploadConflict by com.luminous.music.data.webdav.WebDavUploads.conflict.collectAsStateWithLifecycle()
         uploadConflict?.let { req ->
             var applyToAll by remember(req) { mutableStateOf(false) }
-            val answer: (com.music.bitchord.data.webdav.WebDavUploads.Choice) -> Unit = { choice ->
+            val answer: (com.luminous.music.data.webdav.WebDavUploads.Choice) -> Unit = { choice ->
                 req.answer.complete(
-                    com.music.bitchord.data.webdav.WebDavUploads.Resolution(choice, applyToAll),
+                    com.luminous.music.data.webdav.WebDavUploads.Resolution(choice, applyToAll),
                 )
             }
-            BackHandler { answer(com.music.bitchord.data.webdav.WebDavUploads.Choice.SKIP) }
+            BackHandler { answer(com.luminous.music.data.webdav.WebDavUploads.Choice.SKIP) }
             WebDavConflictAlert(
                 hazeState = hazeState,
                 fileName = req.fileName,
                 showApplyToAll = req.remaining > 0,
                 applyToAll = applyToAll,
                 onApplyToAllChange = { applyToAll = it },
-                onOverwrite = { answer(com.music.bitchord.data.webdav.WebDavUploads.Choice.OVERWRITE) },
-                onKeepBoth = { answer(com.music.bitchord.data.webdav.WebDavUploads.Choice.KEEP_BOTH) },
-                onSkip = { answer(com.music.bitchord.data.webdav.WebDavUploads.Choice.SKIP) },
-                onDismiss = { answer(com.music.bitchord.data.webdav.WebDavUploads.Choice.SKIP) },
+                onOverwrite = { answer(com.luminous.music.data.webdav.WebDavUploads.Choice.OVERWRITE) },
+                onKeepBoth = { answer(com.luminous.music.data.webdav.WebDavUploads.Choice.KEEP_BOTH) },
+                onSkip = { answer(com.luminous.music.data.webdav.WebDavUploads.Choice.SKIP) },
+                onDismiss = { answer(com.luminous.music.data.webdav.WebDavUploads.Choice.SKIP) },
             )
         }
 

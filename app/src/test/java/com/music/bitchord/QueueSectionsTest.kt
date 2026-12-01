@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.playback.autoplaySectionStart
+import com.luminous.music.playback.autoplaySectionStart
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

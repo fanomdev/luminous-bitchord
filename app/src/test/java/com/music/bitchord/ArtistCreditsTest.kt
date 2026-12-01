@@ -1,12 +1,12 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.ArtistCredit
-import com.music.bitchord.data.model.ArtistNameIndex
-import com.music.bitchord.data.model.ArtistRef
-import com.music.bitchord.data.model.completeArtistCredits
-import com.music.bitchord.data.model.creditSegments
-import com.music.bitchord.data.scrobbling.primaryArtist
-import com.music.bitchord.ui.player.artistCredits
+import com.luminous.music.data.model.ArtistCredit
+import com.luminous.music.data.model.ArtistNameIndex
+import com.luminous.music.data.model.ArtistRef
+import com.luminous.music.data.model.completeArtistCredits
+import com.luminous.music.data.model.creditSegments
+import com.luminous.music.data.scrobbling.primaryArtist
+import com.luminous.music.ui.player.artistCredits
 import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Assert.assertNull

@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.lyrics.KuGou
-import com.music.bitchord.data.lyrics.LyricLine
-import com.music.bitchord.data.lyrics.ProviderLyrics
+import com.luminous.music.data.lyrics.KuGou
+import com.luminous.music.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.ProviderLyrics
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

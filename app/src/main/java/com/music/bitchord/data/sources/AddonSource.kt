@@ -1,17 +1,17 @@
-package com.music.bitchord.data.sources
+package com.luminous.music.data.sources
 
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.sources.addon.AddonAuth
-import com.music.bitchord.data.sources.addon.AddonClient
-import com.music.bitchord.data.sources.addon.AddonException
-import com.music.bitchord.data.sources.addon.AddonManifest
-import com.music.bitchord.data.sources.addon.AddonNotFound
-import com.music.bitchord.data.sources.addon.AddonStream
-import com.music.bitchord.data.sources.addon.AddonTrack
-import com.music.bitchord.data.sources.addon.AddonUnavailable
-import com.music.bitchord.playback.StreamContainer
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.sources.addon.AddonAuth
+import com.luminous.music.data.sources.addon.AddonClient
+import com.luminous.music.data.sources.addon.AddonException
+import com.luminous.music.data.sources.addon.AddonManifest
+import com.luminous.music.data.sources.addon.AddonNotFound
+import com.luminous.music.data.sources.addon.AddonStream
+import com.luminous.music.data.sources.addon.AddonTrack
+import com.luminous.music.data.sources.addon.AddonUnavailable
+import com.luminous.music.playback.StreamContainer
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.util.Collections
@@ -48,7 +48,7 @@ class AddonSource(
      *
      * Two things need them after the fact and neither is reachable from a bare
      * id. The first is the duration the catalogue claimed, which
-     * [QualityUpgrade][com.music.bitchord.playback.QualityUpgrade] checks a
+     * [QualityUpgrade][com.luminous.music.playback.QualityUpgrade] checks a
      * substitute against before cutting it into a track already playing — a
      * match on title and artist alone has put a 189s cut under a 163s
      * recording before. The second is the row's own `streamURL`, which the
@@ -246,7 +246,7 @@ class AddonSource(
      * where the best the catalogue holds is exactly what should be shown.
      *
      * The order is left exactly as it arrived.
-     * [TrackMatcher][com.music.bitchord.data.sources.TrackMatcher] decides which
+     * [TrackMatcher][com.luminous.music.data.sources.TrackMatcher] decides which
      * rows are the recording and [SourceResolver] decides which to open; an
      * addon knows its own catalogue better than a re-sort here would.
      */

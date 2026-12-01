@@ -1,9 +1,9 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
-import com.music.bitchord.data.model.QueueEntryIdentity
-import com.music.bitchord.playback.AutoMixVisualPhase
-import com.music.bitchord.playback.AutoMixVisualState
-import com.music.bitchord.playback.AutoMixVisualTrack
+import com.luminous.music.data.model.QueueEntryIdentity
+import com.luminous.music.playback.AutoMixVisualPhase
+import com.luminous.music.playback.AutoMixVisualState
+import com.luminous.music.playback.AutoMixVisualTrack
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull

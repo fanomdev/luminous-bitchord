@@ -1,13 +1,13 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
-const val ACTION_QUEUE_REMOVE_WITH_UNDO = "com.music.bitchord.action.QUEUE_REMOVE_WITH_UNDO"
-const val ACTION_QUEUE_REMOVE_ENTRIES_WITH_UNDO = "com.music.bitchord.action.QUEUE_REMOVE_ENTRIES_WITH_UNDO"
-const val ACTION_QUEUE_CLEAR_WITH_UNDO = "com.music.bitchord.action.QUEUE_CLEAR_WITH_UNDO"
-const val ACTION_QUEUE_UNDO = "com.music.bitchord.action.QUEUE_UNDO"
+const val ACTION_QUEUE_REMOVE_WITH_UNDO = "com.luminous.music.action.QUEUE_REMOVE_WITH_UNDO"
+const val ACTION_QUEUE_REMOVE_ENTRIES_WITH_UNDO = "com.luminous.music.action.QUEUE_REMOVE_ENTRIES_WITH_UNDO"
+const val ACTION_QUEUE_CLEAR_WITH_UNDO = "com.luminous.music.action.QUEUE_CLEAR_WITH_UNDO"
+const val ACTION_QUEUE_UNDO = "com.luminous.music.action.QUEUE_UNDO"
 const val EXTRA_QUEUE_UNDO_TOKEN = "bitchord.queueUndo.token"
 const val EXTRA_QUEUE_BULK_MEDIA_IDS = "bitchord.queueBulk.mediaIds"
 const val EXTRA_QUEUE_BULK_ENTRY_IDS = "bitchord.queueBulk.entryIds"

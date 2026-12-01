@@ -1,6 +1,6 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
-import com.music.bitchord.data.DebugLog as Log
+import com.luminous.music.data.DebugLog as Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json

@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.components
+package com.luminous.music.ui.components
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.AnimatedVisibility
@@ -56,14 +56,14 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
-import com.music.bitchord.R
-import com.music.bitchord.data.model.ROW_ART_PX
-import com.music.bitchord.data.model.artworkAt
-import com.music.bitchord.download.DownloadProgress
-import com.music.bitchord.download.DownloadSession
-import com.music.bitchord.download.Downloads
-import com.music.bitchord.ui.haptics.Haptic
-import com.music.bitchord.ui.haptics.rememberHaptics
+import com.luminous.music.R
+import com.luminous.music.data.model.ROW_ART_PX
+import com.luminous.music.data.model.artworkAt
+import com.luminous.music.download.DownloadProgress
+import com.luminous.music.download.DownloadSession
+import com.luminous.music.download.Downloads
+import com.luminous.music.ui.haptics.Haptic
+import com.luminous.music.ui.haptics.rememberHaptics
 
 /**
  * The download indicator in the top bar, beside the account photo.

@@ -1,4 +1,4 @@
-package com.music.bitchord.download
+package com.luminous.music.download
 
 import android.content.ContentValues
 import android.content.Context
@@ -8,10 +8,10 @@ import android.os.Build
 import android.os.Environment
 import android.os.StatFs
 import android.provider.MediaStore
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.settings.AppSettings
 import androidx.annotation.RequiresApi
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.Song
 import java.io.File
 import java.io.OutputStream
 import java.util.Locale

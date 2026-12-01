@@ -1,4 +1,4 @@
-package com.music.bitchord.ui
+package com.luminous.music.ui
 
 /** What the current track's provider picker already knows without another request. */
 enum class LyricsProviderState {

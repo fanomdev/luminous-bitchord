@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.UiState
-import com.music.bitchord.data.remote.RemoteListing
+import com.luminous.music.data.model.UiState
+import com.luminous.music.data.remote.RemoteListing
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

@@ -1,10 +1,10 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.LocalGroups
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.download.DownloadedCollection
-import com.music.bitchord.download.Downloads
+import com.luminous.music.data.LocalGroups
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.model.Song
+import com.luminous.music.download.DownloadedCollection
+import com.luminous.music.download.Downloads
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

@@ -1,7 +1,7 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
-import com.music.bitchord.data.model.PlaybackSourceType
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.PlaybackSourceType
+import com.luminous.music.data.model.Song
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.playback.QueueShuffle
-import com.music.bitchord.playback.queueStartIndex
+import com.luminous.music.playback.QueueShuffle
+import com.luminous.music.playback.queueStartIndex
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

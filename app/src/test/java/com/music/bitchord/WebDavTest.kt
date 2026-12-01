@@ -1,12 +1,12 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.webdav.update
+import com.luminous.music.data.webdav.update
 import coil3.network.NetworkHeaders
-import com.music.bitchord.data.webdav.WebDavAuth
-import com.music.bitchord.data.webdav.WebDavClient
-import com.music.bitchord.data.webdav.WebDavCoilAuth
-import com.music.bitchord.data.webdav.WebDavConfig
-import com.music.bitchord.data.webdav.WebDavRepository
+import com.luminous.music.data.webdav.WebDavAuth
+import com.luminous.music.data.webdav.WebDavClient
+import com.luminous.music.data.webdav.WebDavCoilAuth
+import com.luminous.music.data.webdav.WebDavConfig
+import com.luminous.music.data.webdav.WebDavRepository
 import kotlinx.coroutines.runBlocking
 import okhttp3.mockwebserver.MockResponse
 import okhttp3.mockwebserver.MockWebServer

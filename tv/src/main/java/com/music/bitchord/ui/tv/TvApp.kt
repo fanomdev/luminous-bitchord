@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv
+package com.luminous.music.ui.tv
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -57,30 +57,30 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
 import androidx.media3.session.MediaController
-import com.music.bitchord.R
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.settings.TvSettings
-import com.music.bitchord.playback.PlayerState
-import com.music.bitchord.ui.MainViewModel
-import com.music.bitchord.ui.tv.components.LocalTvChrome
-import com.music.bitchord.ui.tv.components.TvArtwork
-import com.music.bitchord.ui.tv.components.TvChrome
-import com.music.bitchord.ui.tv.components.TvTabIcon
-import com.music.bitchord.ui.tv.components.TvTabPill
-import com.music.bitchord.ui.tv.components.rememberDominantCardColor
-import com.music.bitchord.ui.tv.components.tvClick
-import com.music.bitchord.ui.tv.components.tvLift
-import com.music.bitchord.ui.tv.dialogs.TvAccountDialog
-import com.music.bitchord.ui.tv.dialogs.TvUpdateDialog
-import com.music.bitchord.ui.tv.player.TvNowPlayingScreen
-import com.music.bitchord.ui.tv.screens.TvDetailScreen
-import com.music.bitchord.ui.tv.screens.TvExploreScreen
-import com.music.bitchord.ui.tv.screens.TvHomeScreen
-import com.music.bitchord.ui.tv.screens.TvLibraryScreen
-import com.music.bitchord.ui.tv.screens.TvSearchScreen
-import com.music.bitchord.ui.tv.screens.TvSettingsScreen
-import com.music.bitchord.ui.tv.theme.TvGlass
-import com.music.bitchord.ui.tv.theme.TvThemeColors
+import com.luminous.music.R
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.settings.TvSettings
+import com.luminous.music.playback.PlayerState
+import com.luminous.music.ui.MainViewModel
+import com.luminous.music.ui.tv.components.LocalTvChrome
+import com.luminous.music.ui.tv.components.TvArtwork
+import com.luminous.music.ui.tv.components.TvChrome
+import com.luminous.music.ui.tv.components.TvTabIcon
+import com.luminous.music.ui.tv.components.TvTabPill
+import com.luminous.music.ui.tv.components.rememberDominantCardColor
+import com.luminous.music.ui.tv.components.tvClick
+import com.luminous.music.ui.tv.components.tvLift
+import com.luminous.music.ui.tv.dialogs.TvAccountDialog
+import com.luminous.music.ui.tv.dialogs.TvUpdateDialog
+import com.luminous.music.ui.tv.player.TvNowPlayingScreen
+import com.luminous.music.ui.tv.screens.TvDetailScreen
+import com.luminous.music.ui.tv.screens.TvExploreScreen
+import com.luminous.music.ui.tv.screens.TvHomeScreen
+import com.luminous.music.ui.tv.screens.TvLibraryScreen
+import com.luminous.music.ui.tv.screens.TvSearchScreen
+import com.luminous.music.ui.tv.screens.TvSettingsScreen
+import com.luminous.music.ui.tv.theme.TvGlass
+import com.luminous.music.ui.tv.theme.TvThemeColors
 import kotlinx.coroutines.delay
 
 /** The tabs of the top bar. Now Playing is a tab too, but it opens the player rather than a page. */
@@ -175,7 +175,7 @@ fun TvApp(
 
     val spatialAudio by TvSettings.spatialAudioEnabled.collectAsState()
     LaunchedEffect(spatialAudio) {
-        com.music.bitchord.ui.tv.audio.TvSpatialAudioEngine.setEnabled(spatialAudio)
+        com.luminous.music.ui.tv.audio.TvSpatialAudioEngine.setEnabled(spatialAudio)
     }
 
     val signedIn by viewModel.signedIn.collectAsState()
@@ -198,7 +198,7 @@ fun TvApp(
             modifier = Modifier.fillMaxSize(),
         ) { setup ->
             if (setup) {
-                com.music.bitchord.ui.tv.onboarding.TvSetupScreen(
+                com.luminous.music.ui.tv.onboarding.TvSetupScreen(
                     viewModel = viewModel,
                     onComplete = { isRunningSetup = false },
                 )

@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.graphics
+package com.luminous.music.ui.graphics
 
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asComposeImageBitmap

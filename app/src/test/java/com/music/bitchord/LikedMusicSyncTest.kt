@@ -1,11 +1,11 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.LikeState
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.YtMusicRepository.SongPage
-import com.music.bitchord.data.innertube.InnertubeParser
-import com.music.bitchord.data.model.LikeStatus
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.LikeState
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.YtMusicRepository.SongPage
+import com.luminous.music.data.innertube.InnertubeParser
+import com.luminous.music.data.model.LikeStatus
+import com.luminous.music.data.model.Song
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.launch

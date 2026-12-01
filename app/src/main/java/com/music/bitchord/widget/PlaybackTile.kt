@@ -1,4 +1,4 @@
-package com.music.bitchord.widget
+package com.luminous.music.widget
 
 import android.content.Intent
 import android.content.SharedPreferences

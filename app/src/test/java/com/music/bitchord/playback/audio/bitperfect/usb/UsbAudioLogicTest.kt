@@ -7,11 +7,11 @@
  *
  * SPDX-License-Identifier: LGPL-3.0-only
  */
-package com.music.bitchord.playback.audio.bitperfect.usb
+package com.luminous.music.playback.audio.bitperfect.usb
 
-import com.music.bitchord.playback.audio.bitperfect.usb.UsbDescriptors.Alternate
-import com.music.bitchord.playback.audio.bitperfect.usb.UsbDescriptors.Device
-import com.music.bitchord.playback.audio.bitperfect.usb.UsbDescriptors.Encoding
+import com.luminous.music.playback.audio.bitperfect.usb.UsbDescriptors.Alternate
+import com.luminous.music.playback.audio.bitperfect.usb.UsbDescriptors.Device
+import com.luminous.music.playback.audio.bitperfect.usb.UsbDescriptors.Encoding
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

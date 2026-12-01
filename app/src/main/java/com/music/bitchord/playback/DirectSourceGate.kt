@@ -1,14 +1,14 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.sources.SourceResolver
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.data.sources.StreamFormat
-import com.music.bitchord.data.sources.TrackMatcher
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.sources.SourceResolver
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.data.sources.StreamFormat
+import com.luminous.music.data.sources.TrackMatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Deferred

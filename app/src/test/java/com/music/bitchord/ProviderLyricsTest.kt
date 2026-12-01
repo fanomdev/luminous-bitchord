@@ -1,15 +1,15 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.lyrics.EnhancedLrc
-import com.music.bitchord.data.lyrics.KaraokeLrc
-import com.music.bitchord.data.lyrics.LrcLib
-import com.music.bitchord.data.lyrics.LyricLine
-import com.music.bitchord.data.lyrics.LyricSyllable
-import com.music.bitchord.data.lyrics.LyricWord
-import com.music.bitchord.data.lyrics.LyricsSource
-import com.music.bitchord.data.lyrics.ProviderLyrics
-import com.music.bitchord.data.lyrics.toEnhancedLrc
-import com.music.bitchord.data.lyrics.youtubeStrings
+import com.luminous.music.data.lyrics.EnhancedLrc
+import com.luminous.music.data.lyrics.KaraokeLrc
+import com.luminous.music.data.lyrics.LrcLib
+import com.luminous.music.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LyricSyllable
+import com.luminous.music.data.lyrics.LyricWord
+import com.luminous.music.data.lyrics.LyricsSource
+import com.luminous.music.data.lyrics.ProviderLyrics
+import com.luminous.music.data.lyrics.toEnhancedLrc
+import com.luminous.music.data.lyrics.youtubeStrings
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

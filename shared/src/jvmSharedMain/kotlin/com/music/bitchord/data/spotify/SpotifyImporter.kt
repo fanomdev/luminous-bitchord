@@ -1,11 +1,11 @@
-package com.music.bitchord.data.spotify
+package com.luminous.music.data.spotify
 
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.sources.TrackMatcher
+import com.luminous.music.data.Http
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.sources.TrackMatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll

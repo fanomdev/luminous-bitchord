@@ -1,9 +1,9 @@
-package com.music.bitchord.ui.screens
+package com.luminous.music.ui.screens
 
-import com.music.bitchord.ui.components.trackArtSize
-import com.music.bitchord.ui.components.contextClick
-import com.music.bitchord.ui.AppUi
-import com.music.bitchord.sharedui.resources.*
+import com.luminous.music.ui.components.trackArtSize
+import com.luminous.music.ui.components.contextClick
+import com.luminous.music.ui.AppUi
+import com.luminous.music.sharedui.resources.*
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.DrawableResource
 import androidx.compose.foundation.Image
@@ -12,7 +12,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import com.music.bitchord.ui.components.longPressMenuClickable
+import com.luminous.music.ui.components.longPressMenuClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -29,7 +29,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
-import com.music.bitchord.ui.components.ShelfRow
+import com.luminous.music.ui.components.ShelfRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -61,34 +61,34 @@ import androidx.compose.material.icons.rounded.Folder
 import androidx.compose.material.icons.rounded.LibraryMusic
 import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.Storage
-import com.music.bitchord.ui.icons.BitChordIcons
+import com.luminous.music.ui.icons.BitChordIcons
 import coil3.compose.AsyncImage
-import com.music.bitchord.data.model.CARD_ART_PX
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.ROW_ART_PX
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.ShelfLayout
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.TopPick
-import com.music.bitchord.data.model.TopPickMood
-import com.music.bitchord.data.model.UiState
+import com.luminous.music.data.model.CARD_ART_PX
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.ROW_ART_PX
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.ShelfLayout
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.TopPick
+import com.luminous.music.data.model.TopPickMood
+import com.luminous.music.data.model.UiState
 import java.util.Locale
-import com.music.bitchord.data.model.artworkAt
-import com.music.bitchord.ui.components.MessageState
-import com.music.bitchord.ui.components.PAGE_GUTTER
-import com.music.bitchord.ui.components.RowMoreButton
-import com.music.bitchord.ui.components.PullToRefresh
-import com.music.bitchord.ui.components.SHELF_CARD_WIDTH
-import com.music.bitchord.ui.components.VideoThumbnails
-import com.music.bitchord.ui.components.SearchPlayingBars
-import com.music.bitchord.ui.components.SignInBanner
-import com.music.bitchord.ui.components.feedMoreSkeleton
-import com.music.bitchord.ui.components.feedSkeleton
-import com.music.bitchord.ui.components.recentlyPlayedSkeleton
-import com.music.bitchord.ui.components.thumbnailBorder
-import com.music.bitchord.ui.components.trackColumnWidth
-import com.music.bitchord.ui.player.MeshGradientBackground
-import com.music.bitchord.ui.player.MeshPalette
+import com.luminous.music.data.model.artworkAt
+import com.luminous.music.ui.components.MessageState
+import com.luminous.music.ui.components.PAGE_GUTTER
+import com.luminous.music.ui.components.RowMoreButton
+import com.luminous.music.ui.components.PullToRefresh
+import com.luminous.music.ui.components.SHELF_CARD_WIDTH
+import com.luminous.music.ui.components.VideoThumbnails
+import com.luminous.music.ui.components.SearchPlayingBars
+import com.luminous.music.ui.components.SignInBanner
+import com.luminous.music.ui.components.feedMoreSkeleton
+import com.luminous.music.ui.components.feedSkeleton
+import com.luminous.music.ui.components.recentlyPlayedSkeleton
+import com.luminous.music.ui.components.thumbnailBorder
+import com.luminous.music.ui.components.trackColumnWidth
+import com.luminous.music.ui.player.MeshGradientBackground
+import com.luminous.music.ui.player.MeshPalette
 
 /** How far the Listen now heading and feed sit above the shared top inset. */
 private val HOME_TITLE_LIFT = 28.dp
@@ -99,7 +99,7 @@ private const val RECENT_TRACKS_PER_COLUMN = 4
 private fun List<ShelfItem>.playingItemMatcher(song: Song?): (ShelfItem) -> Boolean {
     song ?: return { false }
     // The card that was played, when the shelf holds it, and only that one —
-    // see [com.music.bitchord.data.model.playingRowMatcher], which rows use.
+    // see [com.luminous.music.data.model.playingRowMatcher], which rows use.
     if (any { it.videoId == song.videoId }) return { it.videoId == song.videoId }
     val byName = firstOrNull { it.videoId != null && it.title == song.title && it.subtitle == song.artist }
         ?: return { false }
@@ -931,7 +931,7 @@ internal fun ShelfCard(
     onClick: () -> Unit,
     onLongPress: (() -> Unit)? = null,
     modifier: Modifier = Modifier.width(SHELF_CARD_WIDTH),
-    /** Set on a Library playlist card that's in [AppSettings.pinnedPlaylists][com.music.bitchord.data.settings.AppSettings.pinnedPlaylists]. */
+    /** Set on a Library playlist card that's in [AppSettings.pinnedPlaylists][com.luminous.music.data.settings.AppSettings.pinnedPlaylists]. */
     isPinned: Boolean = false,
     isCurrent: Boolean = false,
     isPlaying: Boolean = false,

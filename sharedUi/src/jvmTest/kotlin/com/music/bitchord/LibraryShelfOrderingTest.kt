@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.ShelfItem
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.ShelfItem
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

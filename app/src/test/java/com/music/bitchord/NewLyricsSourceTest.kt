@@ -1,10 +1,10 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.lyrics.BiniLyrics
-import com.music.bitchord.data.lyrics.Unison
-import com.music.bitchord.data.lyrics.artistForLyricsSearch
-import com.music.bitchord.data.lyrics.forLyricsSearch
-import com.music.bitchord.data.lyrics.lyricsJson
+import com.luminous.music.data.lyrics.BiniLyrics
+import com.luminous.music.data.lyrics.Unison
+import com.luminous.music.data.lyrics.artistForLyricsSearch
+import com.luminous.music.data.lyrics.forLyricsSearch
+import com.luminous.music.data.lyrics.lyricsJson
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

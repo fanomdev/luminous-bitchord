@@ -1,7 +1,7 @@
-package com.music.bitchord.data.scrobbling
+package com.luminous.music.data.scrobbling
 
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.model.Song
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job

@@ -1,7 +1,7 @@
-package com.music.bitchord.data.presence
+package com.luminous.music.data.presence
 
-import com.music.bitchord.data.DebugLog
-import com.music.bitchord.data.Http
+import com.luminous.music.data.DebugLog
+import com.luminous.music.data.Http
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

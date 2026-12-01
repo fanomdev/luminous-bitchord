@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.components
+package com.luminous.music.ui.components
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -23,11 +23,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
-import com.music.bitchord.R
-import com.music.bitchord.data.SongInfo
-import com.music.bitchord.data.SongInfoRepository
-import com.music.bitchord.data.compactCount
-import com.music.bitchord.data.model.Song
+import com.luminous.music.R
+import com.luminous.music.data.SongInfo
+import com.luminous.music.data.SongInfoRepository
+import com.luminous.music.data.compactCount
+import com.luminous.music.data.model.Song
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.KeyboardArrowDown
 

@@ -1,4 +1,4 @@
-package com.music.bitchord
+package com.luminous.music
 
 import org.junit.Test
 

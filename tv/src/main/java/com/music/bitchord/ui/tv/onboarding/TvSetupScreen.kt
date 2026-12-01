@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.onboarding
+package com.luminous.music.ui.tv.onboarding
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -45,23 +45,23 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.TvSettings
-import com.music.bitchord.ui.MainViewModel
-import com.music.bitchord.ui.tv.TvAppMark
-import com.music.bitchord.ui.tv.audio.TvSpatialAudioEngine
-import com.music.bitchord.ui.tv.components.TvButton
-import com.music.bitchord.ui.tv.components.TvListRow
-import com.music.bitchord.ui.tv.components.tvClick
-import com.music.bitchord.ui.tv.components.tvInitialFocus
-import com.music.bitchord.ui.tv.components.tvLift
-import com.music.bitchord.ui.tv.dialogs.TvAccountDialog
-import com.music.bitchord.ui.tv.personalization.AppThemeOption
-import com.music.bitchord.ui.tv.theme.TvDarkPalette
-import com.music.bitchord.ui.tv.theme.TvGlass
-import com.music.bitchord.ui.tv.theme.TvMidnightPalette
-import com.music.bitchord.ui.tv.theme.TvOledPalette
-import com.music.bitchord.ui.tv.theme.TvType
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.TvSettings
+import com.luminous.music.ui.MainViewModel
+import com.luminous.music.ui.tv.TvAppMark
+import com.luminous.music.ui.tv.audio.TvSpatialAudioEngine
+import com.luminous.music.ui.tv.components.TvButton
+import com.luminous.music.ui.tv.components.TvListRow
+import com.luminous.music.ui.tv.components.tvClick
+import com.luminous.music.ui.tv.components.tvInitialFocus
+import com.luminous.music.ui.tv.components.tvLift
+import com.luminous.music.ui.tv.dialogs.TvAccountDialog
+import com.luminous.music.ui.tv.personalization.AppThemeOption
+import com.luminous.music.ui.tv.theme.TvDarkPalette
+import com.luminous.music.ui.tv.theme.TvGlass
+import com.luminous.music.ui.tv.theme.TvMidnightPalette
+import com.luminous.music.ui.tv.theme.TvOledPalette
+import com.luminous.music.ui.tv.theme.TvType
 
 private enum class SetupStep { Welcome, SignIn, Appearance, Preferences, Done }
 

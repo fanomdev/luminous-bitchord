@@ -1,14 +1,14 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.listentogether.JamInviteLink
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.listentogether.ProbeResult
-import com.music.bitchord.data.listentogether.ServerConnectionState
-import com.music.bitchord.data.listentogether.ServerUrlError
-import com.music.bitchord.data.listentogether.ServerUrlValidationResult
-import com.music.bitchord.data.listentogether.health
-import com.music.bitchord.data.listentogether.isFallback
-import com.music.bitchord.data.listentogether.latencyMs
+import com.luminous.music.data.listentogether.JamInviteLink
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.listentogether.ProbeResult
+import com.luminous.music.data.listentogether.ServerConnectionState
+import com.luminous.music.data.listentogether.ServerUrlError
+import com.luminous.music.data.listentogether.ServerUrlValidationResult
+import com.luminous.music.data.listentogether.health
+import com.luminous.music.data.listentogether.isFallback
+import com.luminous.music.data.listentogether.latencyMs
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -109,17 +109,17 @@ class JamInviteLinkTest {
 
     @Test
     fun `switch party result sealed hierarchy holds expected properties`() {
-        val success: com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult =
-            com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult.Success("ABC123")
-        val recovered: com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult =
-            com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedRecovered("OLD123", "Party full")
-        val noParty: com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult =
-            com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedNoParty("Connection refused")
+        val success: com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult =
+            com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult.Success("ABC123")
+        val recovered: com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult =
+            com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedRecovered("OLD123", "Party full")
+        val noParty: com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult =
+            com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedNoParty("Connection refused")
 
-        assertEquals("ABC123", (success as com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult.Success).partyCode)
-        assertEquals("OLD123", (recovered as com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedRecovered).partyCode)
+        assertEquals("ABC123", (success as com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult.Success).partyCode)
+        assertEquals("OLD123", (recovered as com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedRecovered).partyCode)
         assertEquals("Party full", recovered.targetError)
-        assertEquals("Connection refused", (noParty as com.music.bitchord.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedNoParty).targetError)
+        assertEquals("Connection refused", (noParty as com.luminous.music.data.listentogether.ListenTogether.SwitchPartyResult.TargetFailedNoParty).targetError)
     }
 
     // -------------------------------------------------------------------------

@@ -1,13 +1,13 @@
-package com.music.bitchord.data.sources.addon
+package com.luminous.music.data.sources.addon
 
 import android.content.Context
 import android.content.SharedPreferences
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
-import com.music.bitchord.BuildConfig
-import com.music.bitchord.auth.EncryptedPrefs
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.TrackLog
+import com.luminous.music.BuildConfig
+import com.luminous.music.auth.EncryptedPrefs
+import com.luminous.music.data.Http
+import com.luminous.music.data.TrackLog
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -165,7 +165,7 @@ object AddonAuth {
      * Why this device can't get a token right now, while the last refusal's
      * backoff runs; null when it has one or may ask again.
      *
-     * Read by [SourceRegistry.active][com.music.bitchord.data.sources.SourceRegistry.active]
+     * Read by [SourceRegistry.active][com.luminous.music.data.sources.SourceRegistry.active]
      * to leave addons that ask for auth out of the walks meanwhile: each request
      * would only re-throw this, and a resolve tries several queries per source,
      * so the same refusal filled the log a dozen times per track.

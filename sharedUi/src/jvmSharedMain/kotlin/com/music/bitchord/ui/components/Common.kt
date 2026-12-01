@@ -1,10 +1,10 @@
-package com.music.bitchord.ui.components
+package com.luminous.music.ui.components
 
 import androidx.compose.ui.layout.ContentScale
-import com.music.bitchord.ui.LocalPullToRefreshEnabled
-import com.music.bitchord.ui.AppUiHost
-import com.music.bitchord.ui.AppUi
-import com.music.bitchord.sharedui.resources.*
+import com.luminous.music.ui.LocalPullToRefreshEnabled
+import com.luminous.music.ui.AppUiHost
+import com.luminous.music.ui.AppUi
+import com.luminous.music.sharedui.resources.*
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import androidx.compose.foundation.Image
@@ -16,10 +16,10 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
-import com.music.bitchord.ui.player.MESH_CYCLE_MILLIS
-import com.music.bitchord.ui.player.MeshGradientBackground
-import com.music.bitchord.ui.player.WelcomeMeshPalettes
-import com.music.bitchord.ui.player.cyclingMeshPalette
+import com.luminous.music.ui.player.MESH_CYCLE_MILLIS
+import com.luminous.music.ui.player.MeshGradientBackground
+import com.luminous.music.ui.player.WelcomeMeshPalettes
+import com.luminous.music.ui.player.cyclingMeshPalette
 import androidx.compose.foundation.clickable
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.foundation.Canvas
@@ -55,8 +55,8 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.music.bitchord.ui.haptics.Haptic
-import com.music.bitchord.ui.haptics.rememberHaptics
+import com.luminous.music.ui.haptics.Haptic
+import com.luminous.music.ui.haptics.rememberHaptics
 import kotlin.math.abs
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -97,13 +97,13 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
-import com.music.bitchord.data.model.ROW_ART_PX
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.isMatchPending
-import com.music.bitchord.data.model.isMatchMissing
+import com.luminous.music.data.model.ROW_ART_PX
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.isMatchPending
+import com.luminous.music.data.model.isMatchMissing
 import androidx.compose.ui.draw.alpha
 import androidx.compose.material3.CircularProgressIndicator
-import com.music.bitchord.data.model.artworkAt
+import com.luminous.music.data.model.artworkAt
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.ui.composed
 import androidx.compose.ui.graphics.Shape
@@ -174,7 +174,7 @@ fun Modifier.trackArtSize(height: Dp, isVideo: Boolean): Modifier =
 /**
  * The "Square video thumbnails" setting, as every surface that sizes a music
  * video reads it. Compose state rather than a flow so a plain read anywhere in
- * composition follows it, [trackArtSize] and [VIDEO_CARD_WIDTH][com.music.bitchord.ui.screens.VIDEO_CARD_WIDTH]
+ * composition follows it, [trackArtSize] and [VIDEO_CARD_WIDTH][com.luminous.music.ui.screens.VIDEO_CARD_WIDTH]
  * included, without each caller collecting it.
  */
 object VideoThumbnails {
@@ -552,7 +552,7 @@ private fun SongRowContent(
         } else {
             Box(Modifier.trackArtSize(52.dp, song.isVideo)) {
                 AsyncImage(
-                    model = com.music.bitchord.ui.player.rememberRemoteArtworkUrl(song)?.artworkAt(ROW_ART_PX),
+                    model = com.luminous.music.ui.player.rememberRemoteArtworkUrl(song)?.artworkAt(ROW_ART_PX),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier

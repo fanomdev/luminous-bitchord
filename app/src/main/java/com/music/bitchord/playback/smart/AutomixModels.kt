@@ -1,10 +1,10 @@
-package com.music.bitchord.playback.smart
+package com.luminous.music.playback.smart
 
 import android.content.Context
 import android.os.SystemClock
 import android.util.Log
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.data.Http
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

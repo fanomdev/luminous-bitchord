@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.auth
+package com.luminous.music.ui.tv.auth
 
 /**
  * Pure Kotlin QR Code Generator implementing ISO/IEC 18004.

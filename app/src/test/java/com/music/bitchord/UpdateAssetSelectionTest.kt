@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.AppUpdateChecker
+import com.luminous.music.data.AppUpdateChecker
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonObject
 import org.junit.Assert.assertEquals
@@ -44,9 +44,9 @@ class UpdateAssetSelectionTest {
 
     @Test
     fun `a different or unreadable package is refused, never thrown`() {
-        assertEquals(true, AppUpdateChecker.isExpectedPackage("com.music.bitchord", "com.music.bitchord"))
+        assertEquals(true, AppUpdateChecker.isExpectedPackage("com.luminous.music", "com.luminous.music"))
         // A dev build offered the release APK.
-        assertEquals(false, AppUpdateChecker.isExpectedPackage("com.music.bitchord", "com.dev.bitchord"))
-        assertEquals(false, AppUpdateChecker.isExpectedPackage(null, "com.music.bitchord"))
+        assertEquals(false, AppUpdateChecker.isExpectedPackage("com.luminous.music", "com.dev.luminous"))
+        assertEquals(false, AppUpdateChecker.isExpectedPackage(null, "com.luminous.music"))
     }
 }

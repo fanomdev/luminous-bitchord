@@ -1,12 +1,12 @@
-package com.music.bitchord.data.canvas
+package com.luminous.music.data.canvas
 
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.AppleCatalogue
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.model.DetailPage
-import com.music.bitchord.data.model.UiState
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.AppleCatalogue
+import com.luminous.music.data.Http
+import com.luminous.music.data.model.DetailPage
+import com.luminous.music.data.model.UiState
 import androidx.compose.ui.graphics.Color
-import com.music.bitchord.ui.theme.ArtworkKeyColors
+import com.luminous.music.ui.theme.ArtworkKeyColors
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

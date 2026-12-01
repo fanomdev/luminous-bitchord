@@ -1,9 +1,9 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
-import com.music.bitchord.ui.components.trackArtSize
+import com.luminous.music.ui.components.trackArtSize
 import androidx.compose.ui.layout.ContentScale
-import com.music.bitchord.sharedui.resources.*
-import com.music.bitchord.ui.components.ExplicitSongTitle
+import com.luminous.music.sharedui.resources.*
+import com.luminous.music.ui.components.ExplicitSongTitle
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.EnterTransition
@@ -91,7 +91,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
-import com.music.bitchord.ui.components.longPressMenuClickable
+import com.luminous.music.ui.components.longPressMenuClickable
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextOverflow
@@ -100,13 +100,13 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.Velocity
 import coil3.compose.AsyncImage
-import com.music.bitchord.ui.components.thumbnailBorder
-import com.music.bitchord.ui.icons.BitChordIcons
-import com.music.bitchord.data.model.QueueEntryIdentity
-import com.music.bitchord.data.model.QueueTier
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.playback.autoplaySectionStart
-import com.music.bitchord.ui.AppUi
+import com.luminous.music.ui.components.thumbnailBorder
+import com.luminous.music.ui.icons.BitChordIcons
+import com.luminous.music.data.model.QueueEntryIdentity
+import com.luminous.music.data.model.QueueTier
+import com.luminous.music.data.model.Song
+import com.luminous.music.playback.autoplaySectionStart
+import com.luminous.music.ui.AppUi
 import dev.chrisbanes.haze.HazeState
 import dev.chrisbanes.haze.hazeSource
 import kotlin.math.abs

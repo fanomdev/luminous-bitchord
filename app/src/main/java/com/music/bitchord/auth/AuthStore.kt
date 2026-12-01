@@ -1,4 +1,4 @@
-package com.music.bitchord.auth
+package com.luminous.music.auth
 
 import android.content.Context
 import android.content.SharedPreferences

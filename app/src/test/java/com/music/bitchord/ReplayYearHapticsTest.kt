@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.ui.haptics.Haptic
-import com.music.bitchord.ui.replay.year.HapticBeats
+import com.luminous.music.ui.haptics.Haptic
+import com.luminous.music.ui.replay.year.HapticBeats
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

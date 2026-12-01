@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.ui.graphics.graphicsLayer
@@ -8,10 +8,10 @@ import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.unit.isSpecified
-import com.music.bitchord.data.model.ArtistCredit
-import com.music.bitchord.data.model.CreditSegment
-import com.music.bitchord.data.model.creditSegments
-import com.music.bitchord.sharedui.resources.*
+import com.luminous.music.data.model.ArtistCredit
+import com.luminous.music.data.model.CreditSegment
+import com.luminous.music.data.model.creditSegments
+import com.luminous.music.sharedui.resources.*
 import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.foundation.shape.GenericShape
@@ -19,9 +19,9 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.animation.expandVertically
 import dev.chrisbanes.haze.HazeState
-import com.music.bitchord.ui.components.liveMenuFrost
-import com.music.bitchord.ui.components.MenuFrostDark
-import com.music.bitchord.playback.PlaybackPosition
+import com.luminous.music.ui.components.liveMenuFrost
+import com.luminous.music.ui.components.MenuFrostDark
+import com.luminous.music.playback.PlaybackPosition
 import androidx.compose.ui.semantics.Role
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
@@ -123,18 +123,18 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.music.bitchord.ui.components.LINE_FADE
-import com.music.bitchord.ui.graphics.fadingEdges
-import com.music.bitchord.ui.haptics.Haptic
-import com.music.bitchord.ui.haptics.rememberHaptics
-import com.music.bitchord.ui.icons.BitChordIcons
+import com.luminous.music.ui.components.LINE_FADE
+import com.luminous.music.ui.graphics.fadingEdges
+import com.luminous.music.ui.haptics.Haptic
+import com.luminous.music.ui.haptics.rememberHaptics
+import com.luminous.music.ui.icons.BitChordIcons
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.listentogether.PartyMember
-import com.music.bitchord.data.settings.TrackAnalysisState
-import com.music.bitchord.data.settings.AudioQuality
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.playback.AutoMixVisualPhase
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.listentogether.PartyMember
+import com.luminous.music.data.settings.TrackAnalysisState
+import com.luminous.music.data.settings.AudioQuality
+import com.luminous.music.data.model.Song
+import com.luminous.music.playback.AutoMixVisualPhase
 import java.util.Locale
 import java.util.concurrent.TimeUnit
 import kotlin.math.roundToInt
@@ -424,7 +424,7 @@ private fun NerdStatsLines(song: Song) {
     val smartAnalysis by PlayerSettings.smartAnalysis.collectAsStateWithLifecycle()
     val automixDetail by PlayerSettings.automixDetail.collectAsStateWithLifecycle()
     // A party doesn't mix, and doesn't analyse for one either — see
-    // [com.music.bitchord.playback.CrossfadeController]. So the two flows above
+    // [com.luminous.music.playback.CrossfadeController]. So the two flows above
     // simply stop moving there, and the stats line has to say why rather than
     // leave their last values on screen as if they still described something.
     //

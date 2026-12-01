@@ -1,9 +1,9 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.LocalMediaRepository
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.sortedForAlbum
-import com.music.bitchord.data.useTrackTags
+import com.luminous.music.data.LocalMediaRepository
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.sortedForAlbum
+import com.luminous.music.data.useTrackTags
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

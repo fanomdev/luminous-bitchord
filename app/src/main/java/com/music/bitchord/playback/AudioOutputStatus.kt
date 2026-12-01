@@ -8,18 +8,18 @@
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
 
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
 import android.media.AudioDeviceInfo
 import android.media.AudioFormat
 import android.media.AudioManager
-import com.music.bitchord.data.settings.OutputPcmMode
-import com.music.bitchord.playback.audio.DirectAudioProbe
-import com.music.bitchord.playback.audio.FallbackReason
-import com.music.bitchord.playback.audio.OutputNegotiationResult
-import com.music.bitchord.playback.audio.PcmEncoding
-import com.music.bitchord.playback.audio.TransportType
-import com.music.bitchord.playback.audio.bluetooth.BluetoothTelemetry
+import com.luminous.music.data.settings.OutputPcmMode
+import com.luminous.music.playback.audio.DirectAudioProbe
+import com.luminous.music.playback.audio.FallbackReason
+import com.luminous.music.playback.audio.OutputNegotiationResult
+import com.luminous.music.playback.audio.PcmEncoding
+import com.luminous.music.playback.audio.TransportType
+import com.luminous.music.playback.audio.bluetooth.BluetoothTelemetry
 import kotlinx.coroutines.flow.MutableStateFlow
 
 /**

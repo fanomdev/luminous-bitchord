@@ -12,7 +12,7 @@
  * section 13 of the AGPL.
  */
 
-package com.music.bitchord.playback.smart
+package com.luminous.music.playback.smart
 
 import kotlin.math.abs
 import kotlin.math.ceil

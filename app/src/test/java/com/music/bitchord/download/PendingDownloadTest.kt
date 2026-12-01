@@ -1,6 +1,6 @@
-package com.music.bitchord.download
+package com.luminous.music.download
 
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.Song
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

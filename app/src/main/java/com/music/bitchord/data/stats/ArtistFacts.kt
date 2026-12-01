@@ -1,14 +1,14 @@
-package com.music.bitchord.data.stats
+package com.luminous.music.data.stats
 
 import android.content.Context
 import android.net.Uri
 import android.util.Log
-import com.music.bitchord.BuildConfig
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.settings.AppSettings
+import com.luminous.music.BuildConfig
+import com.luminous.music.data.Http
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.settings.AppSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

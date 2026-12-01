@@ -1,6 +1,6 @@
-package com.music.bitchord.data.discord
+package com.luminous.music.data.discord
 
-import com.music.bitchord.data.NerdStats
+import com.luminous.music.data.NerdStats
 import java.util.Locale
 
 /**

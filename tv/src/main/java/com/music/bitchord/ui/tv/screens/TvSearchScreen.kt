@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.screens
+package com.luminous.music.ui.tv.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -34,30 +34,30 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.media3.session.MediaController
-import com.music.bitchord.data.model.BrowseItem
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.model.EntityType
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchHistoryEntity
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.UiState
-import com.music.bitchord.playback.playSongs
-import com.music.bitchord.ui.MainViewModel
-import com.music.bitchord.ui.tv.components.TvActivityIndicator
-import com.music.bitchord.ui.tv.components.TvButton
-import com.music.bitchord.ui.tv.components.TvChromeScrollEffect
-import com.music.bitchord.ui.tv.components.TvEmptyState
-import com.music.bitchord.ui.tv.components.TvErrorState
-import com.music.bitchord.ui.tv.components.TvListRow
-import com.music.bitchord.ui.tv.components.TvLockup
-import com.music.bitchord.ui.tv.components.TvSegmented
-import com.music.bitchord.ui.tv.components.TvShelf
-import com.music.bitchord.ui.tv.components.TvShelfTitle
-import com.music.bitchord.ui.tv.components.TvSongRow
-import com.music.bitchord.ui.tv.components.TvTextField
-import com.music.bitchord.ui.tv.dialogs.TvSongMenu
-import com.music.bitchord.ui.tv.theme.TvDimensions
+import com.luminous.music.data.model.BrowseItem
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.model.EntityType
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchHistoryEntity
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.UiState
+import com.luminous.music.playback.playSongs
+import com.luminous.music.ui.MainViewModel
+import com.luminous.music.ui.tv.components.TvActivityIndicator
+import com.luminous.music.ui.tv.components.TvButton
+import com.luminous.music.ui.tv.components.TvChromeScrollEffect
+import com.luminous.music.ui.tv.components.TvEmptyState
+import com.luminous.music.ui.tv.components.TvErrorState
+import com.luminous.music.ui.tv.components.TvListRow
+import com.luminous.music.ui.tv.components.TvLockup
+import com.luminous.music.ui.tv.components.TvSegmented
+import com.luminous.music.ui.tv.components.TvShelf
+import com.luminous.music.ui.tv.components.TvShelfTitle
+import com.luminous.music.ui.tv.components.TvSongRow
+import com.luminous.music.ui.tv.components.TvTextField
+import com.luminous.music.ui.tv.dialogs.TvSongMenu
+import com.luminous.music.ui.tv.theme.TvDimensions
 import kotlinx.coroutines.launch
 
 private val SearchFilters = listOf(
@@ -263,8 +263,8 @@ fun TvSearchScreen(
  * a grid of lockups — with a Clear on its heading.
  */
 private fun LazyListScope.idleContent(
-    history: List<com.music.bitchord.data.model.SearchHistoryEntity>,
-    onHistory: (com.music.bitchord.data.model.SearchHistoryEntity) -> Unit,
+    history: List<com.luminous.music.data.model.SearchHistoryEntity>,
+    onHistory: (com.luminous.music.data.model.SearchHistoryEntity) -> Unit,
     onClearHistory: () -> Unit,
 ) {
     if (history.isEmpty()) {

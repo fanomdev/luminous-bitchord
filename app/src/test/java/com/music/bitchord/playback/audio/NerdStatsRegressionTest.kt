@@ -8,11 +8,11 @@
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
 
-package com.music.bitchord.playback.audio
+package com.luminous.music.playback.audio
 
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.TelemetryProvenance
-import com.music.bitchord.data.sources.StreamFormat
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.TelemetryProvenance
+import com.luminous.music.data.sources.StreamFormat
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

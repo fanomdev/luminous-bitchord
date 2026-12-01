@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.icons
+package com.luminous.music.ui.icons
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathFillType

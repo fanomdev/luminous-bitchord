@@ -1,9 +1,9 @@
-package com.music.bitchord.data.sources
+package com.luminous.music.data.sources
 
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.jiosaavn.JioSaavnService
-import com.music.bitchord.data.jiosaavn.prioritizeExplicit
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.jiosaavn.JioSaavnService
+import com.luminous.music.data.jiosaavn.prioritizeExplicit
+import com.luminous.music.data.model.Song
 
 private const val TAG = "BitChord"
 

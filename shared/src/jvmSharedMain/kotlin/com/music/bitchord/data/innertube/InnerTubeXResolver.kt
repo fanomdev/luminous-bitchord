@@ -1,6 +1,6 @@
-package com.music.bitchord.data.innertube
+package com.luminous.music.data.innertube
 
-import com.music.bitchord.data.MonotonicClock
+import com.luminous.music.data.MonotonicClock
 import com.metrolist.innertubex.InnerTube
 import com.metrolist.innertubex.InnerTubeLogLevel
 import com.metrolist.innertubex.InnerTubeLogger
@@ -18,8 +18,8 @@ import com.metrolist.innertubex.extraction.strategy.PoTokenProviderKind
 import com.metrolist.innertubex.extraction.YtConfigParserImpl
 import com.metrolist.innertubex.extraction.generateClientPlaybackNonce
 import com.metrolist.innertubex.models.YouTubeLocale
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.TrackLog
+import com.luminous.music.data.Http
+import com.luminous.music.data.TrackLog
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.plugins.HttpTimeout

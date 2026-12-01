@@ -1,6 +1,6 @@
-package com.music.bitchord.data.canvas
+package com.luminous.music.data.canvas
 
-import com.music.bitchord.data.Http
+import com.luminous.music.data.Http
 import okhttp3.Request
 
 /**

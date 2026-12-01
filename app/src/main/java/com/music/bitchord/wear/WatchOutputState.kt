@@ -1,4 +1,4 @@
-package com.music.bitchord.wear
+package com.luminous.music.wear
 
 /**
  * The BitChord watch app as one of this phone's outputs, for the output sheet.

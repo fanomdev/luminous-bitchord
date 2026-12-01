@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.stats.DayStats
-import com.music.bitchord.data.stats.ListeningStats
-import com.music.bitchord.data.stats.NameEntry
+import com.luminous.music.data.stats.DayStats
+import com.luminous.music.data.stats.ListeningStats
+import com.luminous.music.data.stats.NameEntry
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

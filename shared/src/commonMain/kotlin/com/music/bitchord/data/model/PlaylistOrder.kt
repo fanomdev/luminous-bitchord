@@ -1,4 +1,4 @@
-package com.music.bitchord.data.model
+package com.luminous.music.data.model
 
 /**
  * One step of a playlist reorder: put the entry [setVideoId] directly before

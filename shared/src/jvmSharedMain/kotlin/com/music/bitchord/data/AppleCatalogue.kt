@@ -1,8 +1,8 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
-import com.music.bitchord.data.model.ArtistPage
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.model.ArtistPage
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.Song
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject

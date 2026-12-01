@@ -1,4 +1,4 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
 import android.Manifest
 import android.content.ContentUris
@@ -11,12 +11,12 @@ import android.os.Build
 import android.provider.DocumentsContract
 import android.provider.MediaStore
 import android.provider.OpenableColumns
-import com.music.bitchord.data.DebugLog as Log
+import com.luminous.music.data.DebugLog as Log
 import androidx.core.content.ContextCompat
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.download.DownloadStore
-import com.music.bitchord.download.Downloads
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.download.DownloadStore
+import com.luminous.music.download.Downloads
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File

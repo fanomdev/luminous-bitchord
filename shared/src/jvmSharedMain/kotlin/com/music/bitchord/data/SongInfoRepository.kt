@@ -1,8 +1,8 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
-import com.music.bitchord.data.innertube.Innertube
-import com.music.bitchord.data.innertube.InnertubeParser
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.innertube.Innertube
+import com.luminous.music.data.innertube.InnertubeParser
+import com.luminous.music.data.model.Song
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.plugins.HttpTimeout

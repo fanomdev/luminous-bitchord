@@ -1,6 +1,6 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.download.Downloads
+import com.luminous.music.download.Downloads
 import kotlinx.coroutines.Dispatchers
 import org.junit.Assert.assertNotSame
 import org.junit.Test

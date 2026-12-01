@@ -1,14 +1,14 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.lyrics.EmbeddedLyrics
-import com.music.bitchord.data.lyrics.LrcLib
-import com.music.bitchord.data.lyrics.LyricLine
-import com.music.bitchord.data.lyrics.LyricWord
-import com.music.bitchord.data.lyrics.toEnhancedLrc
-import com.music.bitchord.data.lyrics.toLrc
-import com.music.bitchord.download.FlacTagger
-import com.music.bitchord.download.Mp4Tagger
-import com.music.bitchord.download.WebmTagger
+import com.luminous.music.data.lyrics.EmbeddedLyrics
+import com.luminous.music.data.lyrics.LrcLib
+import com.luminous.music.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LyricWord
+import com.luminous.music.data.lyrics.toEnhancedLrc
+import com.luminous.music.data.lyrics.toLrc
+import com.luminous.music.download.FlacTagger
+import com.luminous.music.download.Mp4Tagger
+import com.luminous.music.download.WebmTagger
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

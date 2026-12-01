@@ -1,14 +1,14 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.QueueTier
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.data.sources.TrackMatcher
-import com.music.bitchord.playback.QueueCoordinator.asQueueEntry
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.QueueTier
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.data.sources.TrackMatcher
+import com.luminous.music.playback.QueueCoordinator.asQueueEntry
 import kotlinx.coroutines.CancellationException
 
 /** Most AutoPlay-suggested tracks kept queued ahead of the current one at once. */

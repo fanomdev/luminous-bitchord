@@ -1,4 +1,4 @@
-package com.music.bitchord.playback.audio.bitperfect
+package com.luminous.music.playback.audio.bitperfect
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

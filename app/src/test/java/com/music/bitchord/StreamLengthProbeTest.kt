@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.data.sources.StreamFormat
-import com.music.bitchord.data.sources.StreamLengthProbe
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.data.sources.StreamFormat
+import com.luminous.music.data.sources.StreamLengthProbe
 import kotlinx.coroutines.runBlocking
 import okhttp3.mockwebserver.MockResponse
 import okhttp3.mockwebserver.MockWebServer

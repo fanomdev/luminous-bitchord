@@ -1,4 +1,4 @@
-package com.music.bitchord.data.listentogether
+package com.luminous.music.data.listentogether
 
 import android.content.Intent
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -13,7 +13,7 @@ data class ParsedJamInvite(
     val serverUrl: String? = null,
 )
 
-/** Relays a BitChord web or scheme invite from [com.music.bitchord.MainActivity] to Compose. */
+/** Relays a BitChord web or scheme invite from [com.luminous.music.MainActivity] to Compose. */
 object JamInviteLink {
 
     const val ORIGIN = "https://bitchord.kushagrasingh.in"

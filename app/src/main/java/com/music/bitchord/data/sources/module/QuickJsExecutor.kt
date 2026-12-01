@@ -1,8 +1,8 @@
-package com.music.bitchord.data.sources.module
+package com.luminous.music.data.sources.module
 
 import android.util.Log
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.sources.readBounded
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.sources.readBounded
 import com.dokar.quickjs.QuickJs
 import com.dokar.quickjs.binding.AsyncFunctionBinding
 import com.dokar.quickjs.binding.FunctionBinding

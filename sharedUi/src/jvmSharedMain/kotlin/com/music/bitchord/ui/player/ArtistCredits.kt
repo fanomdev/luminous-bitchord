@@ -1,9 +1,9 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
-import com.music.bitchord.data.model.ArtistCredit
-import com.music.bitchord.data.model.ArtistNameIndex
-import com.music.bitchord.data.model.ArtistRef
-import com.music.bitchord.data.model.CreditJoiner
+import com.luminous.music.data.model.ArtistCredit
+import com.luminous.music.data.model.ArtistNameIndex
+import com.luminous.music.data.model.ArtistRef
+import com.luminous.music.data.model.CreditJoiner
 
 /**
  * The credits to draw for a track, and how the line is cut into the stretches

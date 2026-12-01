@@ -1,10 +1,10 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.download.DownloadProgress
-import com.music.bitchord.download.DownloadSession
-import com.music.bitchord.download.DownloadTarget
-import com.music.bitchord.download.Downloads
+import com.luminous.music.data.model.Song
+import com.luminous.music.download.DownloadProgress
+import com.luminous.music.download.DownloadSession
+import com.luminous.music.download.DownloadTarget
+import com.luminous.music.download.Downloads
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

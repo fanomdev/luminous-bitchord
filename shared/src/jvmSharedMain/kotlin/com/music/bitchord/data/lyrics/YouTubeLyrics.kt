@@ -1,6 +1,6 @@
-package com.music.bitchord.data.lyrics
+package com.luminous.music.data.lyrics
 
-import com.music.bitchord.data.innertube.Innertube
+import com.luminous.music.data.innertube.Innertube
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.JsonArray

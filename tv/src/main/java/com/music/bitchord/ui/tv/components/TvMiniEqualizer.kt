@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.components
+package com.luminous.music.ui.tv.components
 
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode

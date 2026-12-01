@@ -1,13 +1,13 @@
-package com.music.bitchord.download
+package com.luminous.music.download
 
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.net.Uri
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.Http
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.artworkAt
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.Http
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.artworkAt
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import java.io.ByteArrayOutputStream

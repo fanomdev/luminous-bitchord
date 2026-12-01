@@ -1,21 +1,21 @@
-package com.music.bitchord.data
+package com.luminous.music.data
 
-import com.music.bitchord.data.DebugLog as Log
-import com.music.bitchord.data.model.ArtistPage
-import com.music.bitchord.data.model.ArtistRef
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.TopPick
-import com.music.bitchord.data.model.TopPickKind
-import com.music.bitchord.data.model.TopPickMood
-import com.music.bitchord.data.model.WatchTarget
+import com.luminous.music.data.DebugLog as Log
+import com.luminous.music.data.model.ArtistPage
+import com.luminous.music.data.model.ArtistRef
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.TopPick
+import com.luminous.music.data.model.TopPickKind
+import com.luminous.music.data.model.TopPickMood
+import com.luminous.music.data.model.WatchTarget
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
-import com.music.bitchord.data.model.normalizedArtistName
+import com.luminous.music.data.model.normalizedArtistName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import java.time.LocalDateTime

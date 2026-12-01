@@ -1,10 +1,10 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.YtMusicRepository.SongPage
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.download.Downloads
-import com.music.bitchord.download.PlaylistSync
-import com.music.bitchord.download.SavedCollection
+import com.luminous.music.data.YtMusicRepository.SongPage
+import com.luminous.music.data.model.Song
+import com.luminous.music.download.Downloads
+import com.luminous.music.download.PlaylistSync
+import com.luminous.music.download.SavedCollection
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

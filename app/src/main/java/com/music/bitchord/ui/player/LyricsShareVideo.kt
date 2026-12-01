@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import android.content.ContentValues
 import android.content.Context
@@ -26,15 +26,15 @@ import androidx.media3.exoplayer.source.MediaSource
 import androidx.media3.exoplayer.upstream.LoadErrorHandlingPolicy
 import androidx.media3.transformer.DefaultAssetLoaderFactory
 import androidx.media3.transformer.DefaultDecoderFactory
-import com.music.bitchord.playback.AudioCache
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.data.sources.TrackMatcher
+import com.luminous.music.playback.AudioCache
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.data.sources.TrackMatcher
 import java.util.concurrent.ConcurrentHashMap
-import com.music.bitchord.data.DebugLog as Log
+import com.luminous.music.data.DebugLog as Log
 import androidx.media3.effect.BitmapOverlay
 import androidx.media3.effect.GaussianBlur
 import androidx.media3.effect.OverlayEffect
@@ -50,7 +50,7 @@ import androidx.media3.transformer.ExportException
 import androidx.media3.transformer.ExportResult
 import androidx.media3.transformer.Transformer
 import androidx.media3.transformer.VideoEncoderSettings
-import com.music.bitchord.data.canvas.CanvasArtwork
+import com.luminous.music.data.canvas.CanvasArtwork
 import java.io.File
 import java.util.Locale
 import kotlin.coroutines.resume

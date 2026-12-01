@@ -1,4 +1,4 @@
-package com.music.bitchord
+package com.luminous.music
 
 import android.content.Intent
 import android.os.Bundle
@@ -7,16 +7,16 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.viewModels
 import androidx.core.view.WindowCompat
-import com.music.bitchord.data.listentogether.JamInviteLink
-import com.music.bitchord.playback.MusicLink
-import com.music.bitchord.playback.PlayerDeepLink
-import com.music.bitchord.playback.rememberMediaController
-import com.music.bitchord.playback.rememberPlayerState
-import com.music.bitchord.ui.MainViewModel
-import com.music.bitchord.ui.theme.BitChordTheme
-import com.music.bitchord.ui.tv.TvApp
-import com.music.bitchord.ui.tv.display.TvRefreshRateController
-import com.music.bitchord.ui.tv.theme.BitChordTvTheme
+import com.luminous.music.data.listentogether.JamInviteLink
+import com.luminous.music.playback.MusicLink
+import com.luminous.music.playback.PlayerDeepLink
+import com.luminous.music.playback.rememberMediaController
+import com.luminous.music.playback.rememberPlayerState
+import com.luminous.music.ui.MainViewModel
+import com.luminous.music.ui.theme.BitChordTheme
+import com.luminous.music.ui.tv.TvApp
+import com.luminous.music.ui.tv.display.TvRefreshRateController
+import com.luminous.music.ui.tv.theme.BitChordTvTheme
 
 /**
  * Dedicated TV Activity for Android TV, Google TV, and Fire TV devices.
@@ -77,7 +77,7 @@ class TvActivity : ComponentActivity() {
                         applicationContext,
                         android.content.ComponentName(
                             applicationContext,
-                            com.music.bitchord.playback.PlaybackService::class.java,
+                            com.luminous.music.playback.PlaybackService::class.java,
                         ),
                     ),
                 ).buildAsync()

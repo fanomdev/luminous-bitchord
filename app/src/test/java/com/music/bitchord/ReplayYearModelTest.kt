@@ -1,15 +1,15 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.stats.RankedEntry
-import com.music.bitchord.data.stats.RankedSong
-import com.music.bitchord.data.stats.ReplayMonthTop
-import com.music.bitchord.data.stats.ReplayPeriod
-import com.music.bitchord.data.stats.ReplaySummary
-import com.music.bitchord.data.stats.ReplayYearData
-import com.music.bitchord.ui.replay.year.ListeningPersonality
-import com.music.bitchord.ui.replay.year.ReplayYear
-import com.music.bitchord.ui.replay.year.YearSlide
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.stats.RankedEntry
+import com.luminous.music.data.stats.RankedSong
+import com.luminous.music.data.stats.ReplayMonthTop
+import com.luminous.music.data.stats.ReplayPeriod
+import com.luminous.music.data.stats.ReplaySummary
+import com.luminous.music.data.stats.ReplayYearData
+import com.luminous.music.ui.replay.year.ListeningPersonality
+import com.luminous.music.ui.replay.year.ReplayYear
+import com.luminous.music.ui.replay.year.YearSlide
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals

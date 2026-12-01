@@ -1,4 +1,4 @@
-package com.music.bitchord.wear.data
+package com.luminous.music.wear.data
 
 import android.content.Context
 import android.graphics.BitmapFactory
@@ -30,8 +30,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.tasks.await
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
-import com.music.bitchord.wear.playback.Speaker
-import com.music.bitchord.wear.WearProtocol as P
+import com.luminous.music.wear.playback.Speaker
+import com.luminous.music.wear.WearProtocol as P
 
 /**
  * The watch's whole view of the phone.

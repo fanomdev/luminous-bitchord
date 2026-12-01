@@ -1,4 +1,4 @@
-package com.music.bitchord.ui.tv.screens
+package com.luminous.music.ui.tv.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -30,24 +30,24 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.media3.session.MediaController
-import com.music.bitchord.data.model.BrowseType
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.UiState
-import com.music.bitchord.playback.PlayerState
-import com.music.bitchord.playback.playSongs
-import com.music.bitchord.ui.MainViewModel
-import com.music.bitchord.ui.tv.components.TvActivityIndicator
-import com.music.bitchord.ui.tv.components.TvButton
-import com.music.bitchord.ui.tv.components.TvChromePinned
-import com.music.bitchord.ui.tv.components.TvEmptyState
-import com.music.bitchord.ui.tv.components.TvErrorState
-import com.music.bitchord.ui.tv.components.TvListRow
-import com.music.bitchord.ui.tv.components.TvLockup
-import com.music.bitchord.ui.tv.components.TvSongRow
-import com.music.bitchord.ui.tv.dialogs.TvSongMenu
-import com.music.bitchord.ui.tv.theme.TvDimensions
-import com.music.bitchord.ui.tv.theme.TvGlass
+import com.luminous.music.data.model.BrowseType
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.UiState
+import com.luminous.music.playback.PlayerState
+import com.luminous.music.playback.playSongs
+import com.luminous.music.ui.MainViewModel
+import com.luminous.music.ui.tv.components.TvActivityIndicator
+import com.luminous.music.ui.tv.components.TvButton
+import com.luminous.music.ui.tv.components.TvChromePinned
+import com.luminous.music.ui.tv.components.TvEmptyState
+import com.luminous.music.ui.tv.components.TvErrorState
+import com.luminous.music.ui.tv.components.TvListRow
+import com.luminous.music.ui.tv.components.TvLockup
+import com.luminous.music.ui.tv.components.TvSongRow
+import com.luminous.music.ui.tv.dialogs.TvSongMenu
+import com.luminous.music.ui.tv.theme.TvDimensions
+import com.luminous.music.ui.tv.theme.TvGlass
 import kotlinx.coroutines.launch
 
 /** One entry in Library's sidebar. [key] survives the library reloading under it. */
@@ -291,7 +291,7 @@ private fun TvLibraryBanner(message: String, onRetry: () -> Unit) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(13.dp)) {
             androidx.compose.material3.Text(
                 text = message,
-                style = com.music.bitchord.ui.tv.theme.TvType.Caption,
+                style = com.luminous.music.ui.tv.theme.TvType.Caption,
                 color = TvGlass.TextSecondary,
                 maxLines = 1,
             )

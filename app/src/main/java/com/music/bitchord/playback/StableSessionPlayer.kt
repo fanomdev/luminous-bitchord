@@ -7,7 +7,7 @@
  *
  *      http://www.apache.org/licenses/LICENSE-2.0
  */
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
 import android.os.Looper
 import androidx.annotation.OptIn

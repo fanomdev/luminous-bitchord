@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.innertube.InnertubeParser
-import com.music.bitchord.auth.normalizeDataSyncId
+import com.luminous.music.data.innertube.InnertubeParser
+import com.luminous.music.auth.normalizeDataSyncId
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

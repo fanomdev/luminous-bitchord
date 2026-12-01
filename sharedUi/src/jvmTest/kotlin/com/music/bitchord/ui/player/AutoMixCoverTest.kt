@@ -1,14 +1,14 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import androidx.compose.ui.unit.IntSize
 import coil3.Image
-import com.music.bitchord.data.canvas.CanvasArtwork
-import com.music.bitchord.data.model.QueueEntryIdentity
-import com.music.bitchord.playback.AutoMixArtworkTuning
-import com.music.bitchord.playback.AutoMixArtworkWindow
-import com.music.bitchord.playback.AutoMixVisualPhase
-import com.music.bitchord.playback.AutoMixVisualState
-import com.music.bitchord.playback.AutoMixVisualTrack
+import com.luminous.music.data.canvas.CanvasArtwork
+import com.luminous.music.data.model.QueueEntryIdentity
+import com.luminous.music.playback.AutoMixArtworkTuning
+import com.luminous.music.playback.AutoMixArtworkWindow
+import com.luminous.music.playback.AutoMixVisualPhase
+import com.luminous.music.playback.AutoMixVisualState
+import com.luminous.music.playback.AutoMixVisualTrack
 import org.jetbrains.skia.Canvas
 import kotlin.test.Test
 import kotlin.test.assertEquals

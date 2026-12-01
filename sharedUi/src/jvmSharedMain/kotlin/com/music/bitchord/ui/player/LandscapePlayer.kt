@@ -1,7 +1,7 @@
-package com.music.bitchord.ui.player
+package com.luminous.music.ui.player
 
 import dev.chrisbanes.haze.HazeState
-import com.music.bitchord.sharedui.resources.*
+import com.luminous.music.sharedui.resources.*
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.AnimatedContent
@@ -58,15 +58,15 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.music.bitchord.ui.components.ExplicitBadge
-import com.music.bitchord.ui.components.menuAnchor
-import com.music.bitchord.ui.haptics.Haptic
-import com.music.bitchord.ui.icons.BitChordIcons
-import com.music.bitchord.ui.theme.stableStatusBarInsets
-import com.music.bitchord.data.canvas.CanvasArtwork
-import com.music.bitchord.data.canvas.CanvasSource
-import com.music.bitchord.data.model.LikeStatus
-import com.music.bitchord.data.model.Song
+import com.luminous.music.ui.components.ExplicitBadge
+import com.luminous.music.ui.components.menuAnchor
+import com.luminous.music.ui.haptics.Haptic
+import com.luminous.music.ui.icons.BitChordIcons
+import com.luminous.music.ui.theme.stableStatusBarInsets
+import com.luminous.music.data.canvas.CanvasArtwork
+import com.luminous.music.data.canvas.CanvasSource
+import com.luminous.music.data.model.LikeStatus
+import com.luminous.music.data.model.Song
 
 /**
  * The widest the two columns are allowed to get between them, centred in

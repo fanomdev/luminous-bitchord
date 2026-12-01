@@ -1,11 +1,11 @@
-package com.music.bitchord.ui.tv.auth
+package com.luminous.music.ui.tv.auth
 
 import android.content.Context
 import android.util.Log
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.Song
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.Song
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

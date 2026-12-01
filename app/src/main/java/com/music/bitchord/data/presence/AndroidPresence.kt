@@ -1,4 +1,4 @@
-package com.music.bitchord.data.presence
+package com.luminous.music.data.presence
 
 import android.app.Application
 import androidx.lifecycle.DefaultLifecycleObserver

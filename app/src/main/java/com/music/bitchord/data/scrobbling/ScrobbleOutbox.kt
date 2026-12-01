@@ -1,4 +1,4 @@
-package com.music.bitchord.data.scrobbling
+package com.luminous.music.data.scrobbling
 
 import kotlinx.coroutines.CancellationException
 import kotlinx.serialization.Serializable

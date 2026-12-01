@@ -21,7 +21,7 @@
  * with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.music.bitchord.playback.smart
+package com.luminous.music.playback.smart
 
 import android.media.MediaCodec
 import android.media.MediaDataSource

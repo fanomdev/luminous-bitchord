@@ -1,8 +1,8 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.canvas.normalizeForMatch
-import com.music.bitchord.data.model.isExactArtistMatch
-import com.music.bitchord.data.model.normalizedArtistName
+import com.luminous.music.data.canvas.normalizeForMatch
+import com.luminous.music.data.model.isExactArtistMatch
+import com.luminous.music.data.model.normalizedArtistName
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals

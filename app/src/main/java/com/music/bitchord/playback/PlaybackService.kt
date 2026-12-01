@@ -1,4 +1,4 @@
-package com.music.bitchord.playback
+package com.luminous.music.playback
 
 import android.app.PendingIntent
 import android.content.Context
@@ -14,7 +14,7 @@ import android.widget.Toast
 import android.os.Bundle
 import android.os.Handler
 import android.os.SystemClock
-import com.music.bitchord.data.TelemetryProvenance
+import com.luminous.music.data.TelemetryProvenance
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import android.util.Log
@@ -76,92 +76,92 @@ import com.google.common.collect.ImmutableList
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import kotlinx.coroutines.guava.future
-import com.music.bitchord.playback.audio.DspChain
-import com.music.bitchord.playback.cast.CastController
-import com.music.bitchord.playback.cast.CastPlayback
-import com.music.bitchord.playback.cast.CastSink
-import com.music.bitchord.playback.cast.RemoteSpeaker
-import com.music.bitchord.playback.cast.Speakers
-import com.music.bitchord.playback.cast.CastStream
-import com.music.bitchord.playback.audio.PrecisionAudioSink
-import com.music.bitchord.playback.dsd.DsdExtractorsFactory
-import com.music.bitchord.playback.audio.DirectAudioProbe
-import com.music.bitchord.playback.audio.OutputNegotiator
-import com.music.bitchord.playback.audio.PcmEncoding
-import com.music.bitchord.playback.audio.SourceDescriptor
-import com.music.bitchord.playback.audio.bitperfect.AndroidIdleReleaseScheduler
-import com.music.bitchord.playback.audio.bitperfect.BitPerfectAudioSink
-import com.music.bitchord.playback.audio.bitperfect.BitPerfectOutput
-import com.music.bitchord.playback.audio.bitperfect.BitPerfectRoutingSink
-import com.music.bitchord.playback.audio.bitperfect.DacVolume
-import com.music.bitchord.playback.audio.bitperfect.usb.UsbDirectDevices
-import com.music.bitchord.playback.audio.bluetooth.BluetoothAudioTracker
-import com.music.bitchord.playback.audio.bluetooth.BluetoothTelemetry
-import com.music.bitchord.MainActivity
-import com.music.bitchord.data.listentogether.ListenTogether
-import com.music.bitchord.data.listentogether.partyQueueIndexOf
-import com.music.bitchord.data.listentogether.partyUpcomingAfter
-import com.music.bitchord.R
-import com.music.bitchord.data.LocalMediaRepository
-import com.music.bitchord.data.OfflinePlaylists
-import com.music.bitchord.data.canvas.CanvasRepository
-import com.music.bitchord.data.innertube.InnertubeParser
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.lyrics.EmbeddedLyrics
-import com.music.bitchord.data.lyrics.LyricLine
-import com.music.bitchord.data.lyrics.LyricsRepository
-import com.music.bitchord.data.lyrics.LyricsSource
-import com.music.bitchord.data.model.NOTIFICATION_ART_PX
-import com.music.bitchord.data.model.PlaybackSourceType
-import com.music.bitchord.data.model.QueueEntryIdentity
-import com.music.bitchord.data.model.SearchFilter
-import com.music.bitchord.data.model.SearchResult
-import com.music.bitchord.data.model.BrowseItem
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.artworkAt
-import com.music.bitchord.data.model.QueueTier
-import com.music.bitchord.data.sources.SourceRegistry
-import com.music.bitchord.download.Downloads
+import com.luminous.music.playback.audio.DspChain
+import com.luminous.music.playback.cast.CastController
+import com.luminous.music.playback.cast.CastPlayback
+import com.luminous.music.playback.cast.CastSink
+import com.luminous.music.playback.cast.RemoteSpeaker
+import com.luminous.music.playback.cast.Speakers
+import com.luminous.music.playback.cast.CastStream
+import com.luminous.music.playback.audio.PrecisionAudioSink
+import com.luminous.music.playback.dsd.DsdExtractorsFactory
+import com.luminous.music.playback.audio.DirectAudioProbe
+import com.luminous.music.playback.audio.OutputNegotiator
+import com.luminous.music.playback.audio.PcmEncoding
+import com.luminous.music.playback.audio.SourceDescriptor
+import com.luminous.music.playback.audio.bitperfect.AndroidIdleReleaseScheduler
+import com.luminous.music.playback.audio.bitperfect.BitPerfectAudioSink
+import com.luminous.music.playback.audio.bitperfect.BitPerfectOutput
+import com.luminous.music.playback.audio.bitperfect.BitPerfectRoutingSink
+import com.luminous.music.playback.audio.bitperfect.DacVolume
+import com.luminous.music.playback.audio.bitperfect.usb.UsbDirectDevices
+import com.luminous.music.playback.audio.bluetooth.BluetoothAudioTracker
+import com.luminous.music.playback.audio.bluetooth.BluetoothTelemetry
+import com.luminous.music.MainActivity
+import com.luminous.music.data.listentogether.ListenTogether
+import com.luminous.music.data.listentogether.partyQueueIndexOf
+import com.luminous.music.data.listentogether.partyUpcomingAfter
+import com.luminous.music.R
+import com.luminous.music.data.LocalMediaRepository
+import com.luminous.music.data.OfflinePlaylists
+import com.luminous.music.data.canvas.CanvasRepository
+import com.luminous.music.data.innertube.InnertubeParser
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.lyrics.EmbeddedLyrics
+import com.luminous.music.data.lyrics.LyricLine
+import com.luminous.music.data.lyrics.LyricsRepository
+import com.luminous.music.data.lyrics.LyricsSource
+import com.luminous.music.data.model.NOTIFICATION_ART_PX
+import com.luminous.music.data.model.PlaybackSourceType
+import com.luminous.music.data.model.QueueEntryIdentity
+import com.luminous.music.data.model.SearchFilter
+import com.luminous.music.data.model.SearchResult
+import com.luminous.music.data.model.BrowseItem
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.artworkAt
+import com.luminous.music.data.model.QueueTier
+import com.luminous.music.data.sources.SourceRegistry
+import com.luminous.music.download.Downloads
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.CopyOnWriteArraySet
 import java.util.concurrent.atomic.AtomicLong
-import com.music.bitchord.data.Http
-import com.music.bitchord.auth.SignedIn
-import com.music.bitchord.data.LikeState
-import com.music.bitchord.data.NerdStats
-import com.music.bitchord.data.TrackLog
-import com.music.bitchord.data.discord.DiscordRPC
-import com.music.bitchord.data.discord.discordAudioQualityLine
-import com.music.bitchord.data.innertube.PlaybackTracker
-import com.music.bitchord.data.stats.ListeningRecorder
-import com.music.bitchord.data.innertube.PlayerClient
-import com.music.bitchord.data.innertube.StreamResolver
-import com.music.bitchord.data.model.LikeStatus
-import com.music.bitchord.data.model.Song
-import com.music.bitchord.data.model.isUnresolvedSpotify
-import com.music.bitchord.data.remote.RemoteArtworkStore
-import com.music.bitchord.data.scrobbling.LastFM
-import com.music.bitchord.data.scrobbling.ListenBrainzManager
-import com.music.bitchord.data.scrobbling.ScrobbleRetry
-import com.music.bitchord.data.scrobbling.ScrobbleManager
-import com.music.bitchord.data.settings.AppSettings
-import com.music.bitchord.data.settings.AudioQuality
-import com.music.bitchord.data.settings.BitPerfectMode
-import com.music.bitchord.data.settings.permits
-import com.music.bitchord.data.settings.EqualizerMode
-import com.music.bitchord.data.settings.OutputPcmMode
-import com.music.bitchord.data.sources.SourceKind
-import com.music.bitchord.data.sources.SourceResolver
-import com.music.bitchord.data.sources.SourceStream
-import com.music.bitchord.data.sources.StreamFormat
-import com.music.bitchord.data.sources.TrackMatcher
-import com.music.bitchord.playback.smart.AutomixAnalysisSource
-import com.music.bitchord.playback.smart.VersionAudioAligner
-import com.music.bitchord.ui.player.discardBlockedAutoMixAmbient
-import com.music.bitchord.ui.player.prefetchAutoMixArtwork
-import com.music.bitchord.widget.MediaWidget
-import com.music.bitchord.widget.MediaWidgetSnapshot
-import com.music.bitchord.wear.WearBridge
+import com.luminous.music.data.Http
+import com.luminous.music.auth.SignedIn
+import com.luminous.music.data.LikeState
+import com.luminous.music.data.NerdStats
+import com.luminous.music.data.TrackLog
+import com.luminous.music.data.discord.DiscordRPC
+import com.luminous.music.data.discord.discordAudioQualityLine
+import com.luminous.music.data.innertube.PlaybackTracker
+import com.luminous.music.data.stats.ListeningRecorder
+import com.luminous.music.data.innertube.PlayerClient
+import com.luminous.music.data.innertube.StreamResolver
+import com.luminous.music.data.model.LikeStatus
+import com.luminous.music.data.model.Song
+import com.luminous.music.data.model.isUnresolvedSpotify
+import com.luminous.music.data.remote.RemoteArtworkStore
+import com.luminous.music.data.scrobbling.LastFM
+import com.luminous.music.data.scrobbling.ListenBrainzManager
+import com.luminous.music.data.scrobbling.ScrobbleRetry
+import com.luminous.music.data.scrobbling.ScrobbleManager
+import com.luminous.music.data.settings.AppSettings
+import com.luminous.music.data.settings.AudioQuality
+import com.luminous.music.data.settings.BitPerfectMode
+import com.luminous.music.data.settings.permits
+import com.luminous.music.data.settings.EqualizerMode
+import com.luminous.music.data.settings.OutputPcmMode
+import com.luminous.music.data.sources.SourceKind
+import com.luminous.music.data.sources.SourceResolver
+import com.luminous.music.data.sources.SourceStream
+import com.luminous.music.data.sources.StreamFormat
+import com.luminous.music.data.sources.TrackMatcher
+import com.luminous.music.playback.smart.AutomixAnalysisSource
+import com.luminous.music.playback.smart.VersionAudioAligner
+import com.luminous.music.ui.player.discardBlockedAutoMixAmbient
+import com.luminous.music.ui.player.prefetchAutoMixArtwork
+import com.luminous.music.widget.MediaWidget
+import com.luminous.music.widget.MediaWidgetSnapshot
+import com.luminous.music.wear.WearBridge
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
@@ -202,14 +202,14 @@ import java.util.UUID
 
 
 /** Session command used by both the player UI and the media notification. */
-const val ACTION_TOGGLE_AUTOPLAY = "com.music.bitchord.action.TOGGLE_AUTOPLAY"
+const val ACTION_TOGGLE_AUTOPLAY = "com.luminous.music.action.TOGGLE_AUTOPLAY"
 
 /** Backoff before each retry of a failed bounded continuation page. */
 private val BOUNDED_CONTINUATION_RETRIES_MS = longArrayOf(2_000L, 5_000L, 15_000L)
 
 /** Session command used by album/playlist playback to install a bounded context. */
-const val ACTION_START_BOUNDED_CONTEXT = "com.music.bitchord.action.START_BOUNDED_CONTEXT"
-const val ACTION_CLEAR_BOUNDED_CONTEXT = "com.music.bitchord.action.CLEAR_BOUNDED_CONTEXT"
+const val ACTION_START_BOUNDED_CONTEXT = "com.luminous.music.action.START_BOUNDED_CONTEXT"
+const val ACTION_CLEAR_BOUNDED_CONTEXT = "com.luminous.music.action.CLEAR_BOUNDED_CONTEXT"
 const val EXTRA_BOUNDED_CONTEXT_SONGS = "bitchord.boundedContext.songs"
 const val EXTRA_BOUNDED_CONTEXT_START_INDEX = "bitchord.boundedContext.startIndex"
 const val EXTRA_BOUNDED_CONTEXT_SOURCE_TITLE = "bitchord.boundedContext.sourceTitle"
@@ -218,29 +218,29 @@ const val EXTRA_BOUNDED_CONTEXT_SOURCE_ID = "bitchord.boundedContext.sourceId"
 const val EXTRA_BOUNDED_CONTEXT_CONTINUATION = "bitchord.boundedContext.continuation"
 
 /** Session command used to smoothly swap the current track's version (film vs release). */
-const val ACTION_SWAP_VERSION = "com.music.bitchord.action.SWAP_VERSION"
+const val ACTION_SWAP_VERSION = "com.luminous.music.action.SWAP_VERSION"
 const val EXTRA_SWAP_MEDIA_ITEM = "bitchord.swap.media_item"
 
 /** Session command used by the media notification's and the 4×1 widget's Favorite button. */
 /** How long the service may stay in the foreground, paused, while the watch plays. */
 private const val WATCH_SESSION_FOREGROUND_MS = 6 * 60 * 60 * 1000L
 
-const val ACTION_TOGGLE_FAVORITE = "com.music.bitchord.action.TOGGLE_FAVORITE"
+const val ACTION_TOGGLE_FAVORITE = "com.luminous.music.action.TOGGLE_FAVORITE"
 
 /** Session command used by the media notification's and the 4×1 widget's Shuffle button. */
-const val ACTION_TOGGLE_SHUFFLE = "com.music.bitchord.action.TOGGLE_SHUFFLE"
+const val ACTION_TOGGLE_SHUFFLE = "com.luminous.music.action.TOGGLE_SHUFFLE"
 
 /** Session actions exposed to Android Auto for the track that is playing. */
-const val ACTION_START_STATION = "com.music.bitchord.action.START_STATION"
-const val ACTION_REVERT_TO_ORIGINAL = "com.music.bitchord.action.REVERT_TO_ORIGINAL"
-const val ACTION_SWAP_TO_VERSION = "com.music.bitchord.action.SWAP_TO_VERSION"
+const val ACTION_START_STATION = "com.luminous.music.action.START_STATION"
+const val ACTION_REVERT_TO_ORIGINAL = "com.luminous.music.action.REVERT_TO_ORIGINAL"
+const val ACTION_SWAP_TO_VERSION = "com.luminous.music.action.SWAP_TO_VERSION"
 
 /** Session commands bracketing an explicit radio queue replacement. */
-const val ACTION_BEGIN_RADIO_QUEUE = "com.music.bitchord.action.BEGIN_RADIO_QUEUE"
-const val ACTION_COMMIT_RADIO_QUEUE = "com.music.bitchord.action.COMMIT_RADIO_QUEUE"
+const val ACTION_BEGIN_RADIO_QUEUE = "com.luminous.music.action.BEGIN_RADIO_QUEUE"
+const val ACTION_COMMIT_RADIO_QUEUE = "com.luminous.music.action.COMMIT_RADIO_QUEUE"
 
 /** Session command behind the player menu's "Upgrade quality". */
-const val ACTION_UPGRADE_QUALITY = "com.music.bitchord.action.UPGRADE_QUALITY"
+const val ACTION_UPGRADE_QUALITY = "com.luminous.music.action.UPGRADE_QUALITY"
 
 /**
  * App-side gate for explicit quality retries.
@@ -272,11 +272,11 @@ internal class ManualUpgradeThrottle(private val cooldownMs: Long) {
  * party publish those moves would otherwise trigger one at a time, so a jam
  * hears about the reorder once, when the row is dropped, not mid-drag.
  */
-const val ACTION_QUEUE_DRAG = "com.music.bitchord.action.QUEUE_DRAG"
+const val ACTION_QUEUE_DRAG = "com.luminous.music.action.QUEUE_DRAG"
 const val EXTRA_QUEUE_DRAG_ACTIVE = "bitchord.queueDrag.active"
 
 /** Move an existing queue occurrence without resolving or copying its media source. */
-const val ACTION_QUEUE_MOVE_TO_USER = "com.music.bitchord.action.QUEUE_MOVE_TO_USER"
+const val ACTION_QUEUE_MOVE_TO_USER = "com.luminous.music.action.QUEUE_MOVE_TO_USER"
 const val EXTRA_QUEUE_MOVE_INDEX = "bitchord.queueMove.index"
 const val EXTRA_QUEUE_MOVE_ENTRY = "bitchord.queueMove.entry"
 const val EXTRA_QUEUE_MOVE_MEDIA = "bitchord.queueMove.media"
@@ -285,14 +285,14 @@ const val EXTRA_QUEUE_MOVE_MEDIA = "bitchord.queueMove.media"
  * Play a history row again from the queue screen, keeping later history as
  * history. Takes the same index/entry/media extras as [ACTION_QUEUE_MOVE_TO_USER].
  */
-const val ACTION_QUEUE_REPLAY_HISTORY = "com.music.bitchord.action.QUEUE_REPLAY_HISTORY"
+const val ACTION_QUEUE_REPLAY_HISTORY = "com.luminous.music.action.QUEUE_REPLAY_HISTORY"
 
 /** A full first page for an explicitly requested station. */
 private const val INITIAL_STATION_TRACKS = 24
 
 /**
  * How long a version switch will sit on a not-yet-downloaded opening before
- * it gives up on the head — [com.music.bitchord.playback.AudioCache.awaitAnalysisHead]
+ * it gives up on the head — [com.luminous.music.playback.AudioCache.awaitAnalysisHead]
  * both starts the fetch and waits on it, so this is the wait a listener sees
  * with the bar running. Shared by the two heads, which are fetched in
  * parallel, so it bounds the pair rather than being paid twice.
@@ -427,7 +427,7 @@ class PlaybackService : MediaLibraryService() {
         songs: List<Song>,
         source: QueueSource,
         continuation: String? = null,
-        cookie: String? = com.music.bitchord.data.innertube.Innertube.cookie,
+        cookie: String? = com.luminous.music.data.innertube.Innertube.cookie,
     ): List<MediaItem> {
         if (songs.isEmpty()) return emptyList()
         val context = AutoBrowseContext(YtMusicRepository.SongPage(songs, continuation), cookie, source)
@@ -455,7 +455,7 @@ class PlaybackService : MediaLibraryService() {
     private val LIKED_CACHE_TTL_MS = 60_000L
 
     private suspend fun cachedLikedSongs(): List<Song> = likedMutex.withLock {
-        val cookie = com.music.bitchord.data.innertube.Innertube.cookie
+        val cookie = com.luminous.music.data.innertube.Innertube.cookie
         if (cookie == null) {
             cachedLiked = null
             cachedLikedPage = null
@@ -499,12 +499,12 @@ class PlaybackService : MediaLibraryService() {
         songs
     }
 
-    private var cachedHome: Pair<Long, com.music.bitchord.data.model.HomeFeed>? = null
+    private var cachedHome: Pair<Long, com.luminous.music.data.model.HomeFeed>? = null
     private val homeMutex = Mutex()
     private val HOME_CACHE_TTL_MS = 60_000L
     private val HOME_NETWORK_TIMEOUT_MS = 2_500L
 
-    private suspend fun cachedHomeFeed(): com.music.bitchord.data.model.HomeFeed? = homeMutex.withLock {
+    private suspend fun cachedHomeFeed(): com.luminous.music.data.model.HomeFeed? = homeMutex.withLock {
         cachedHome?.let { (at, feed) ->
             if (SystemClock.elapsedRealtime() - at < HOME_CACHE_TTL_MS) return feed
         }
@@ -542,7 +542,7 @@ class PlaybackService : MediaLibraryService() {
     }
 
     private suspend fun cachedPlaylistCards(): List<ShelfItem> = playlistsMutex.withLock {
-        val cookie = com.music.bitchord.data.innertube.Innertube.cookie
+        val cookie = com.luminous.music.data.innertube.Innertube.cookie
         if (cookie == null) {
             cachedPlaylistCards = null
             cachedPlaylistCookie = null
@@ -565,14 +565,14 @@ class PlaybackService : MediaLibraryService() {
     private fun snapshotRecents(): List<Song> = cachedRecents?.second.orEmpty()
     private fun snapshotQuickPicks(): List<Song> = cachedQuickPicks?.second.orEmpty()
     private fun snapshotLiked(): List<Song> {
-        val cookie = com.music.bitchord.data.innertube.Innertube.cookie
+        val cookie = com.luminous.music.data.innertube.Innertube.cookie
         return if (cookie != null && cookie == cachedLikedCookie) cachedLiked?.second.orEmpty() else emptyList()
     }
     private fun snapshotPlaylistCards(): List<ShelfItem> {
-        val cookie = com.music.bitchord.data.innertube.Innertube.cookie
+        val cookie = com.luminous.music.data.innertube.Innertube.cookie
         return if (cookie != null && cookie == cachedPlaylistCookie) cachedPlaylistCards?.second.orEmpty() else emptyList()
     }
-    private fun snapshotHome(): com.music.bitchord.data.model.HomeFeed? = cachedHome?.second
+    private fun snapshotHome(): com.luminous.music.data.model.HomeFeed? = cachedHome?.second
 
     private fun isFresh(at: Long, ttlMs: Long): Boolean =
         SystemClock.elapsedRealtime() - at < ttlMs
@@ -713,8 +713,8 @@ class PlaybackService : MediaLibraryService() {
     private fun spareLoudness(): LoudnessProcessor =
         if (activeFilter === transitionFilterA) loudnessB else loudnessA
 
-    /** Automix's DSP analyzer — see [com.music.bitchord.playback.smart.TrackAnalyzer]. */
-    private val trackAnalyzer = com.music.bitchord.playback.smart.TrackAnalyzer(this, AudioCache)
+    /** Automix's DSP analyzer — see [com.luminous.music.playback.smart.TrackAnalyzer]. */
+    private val trackAnalyzer = com.luminous.music.playback.smart.TrackAnalyzer(this, AudioCache)
 
     /** Shared with the crossfade's tail player, so both read the same disk cache. */
     private var mediaSourceFactory: DefaultMediaSourceFactory? = null
@@ -946,7 +946,7 @@ class PlaybackService : MediaLibraryService() {
      * replacement mix afterwards is the obvious thing to do and the wrong one:
      * the track that was queued next has usually been analysed for the
      * transition into it by then (see
-     * [com.music.bitchord.playback.smart.TrackAnalyzer]), and a different track
+     * [com.luminous.music.playback.smart.TrackAnalyzer]), and a different track
      * in its place means that several-second decode is spent again, on a song
      * that is now much closer than it was. Turning repeat on and back off
      * should leave the queue where it found it.
@@ -1434,8 +1434,8 @@ class PlaybackService : MediaLibraryService() {
     override fun onCreate() {
         super.onCreate()
 
-        if (com.music.bitchord.data.innertube.Innertube.cookie == null) {
-            com.music.bitchord.data.innertube.Innertube.cookie = com.music.bitchord.auth.AuthStore(this).cookie
+        if (com.luminous.music.data.innertube.Innertube.cookie == null) {
+            com.luminous.music.data.innertube.Innertube.cookie = com.luminous.music.auth.AuthStore(this).cookie
         }
 
         // First, because everything below assumes it is standing up fresh and
@@ -5207,7 +5207,7 @@ class PlaybackService : MediaLibraryService() {
      * correct end state rather than a failure to recover: the error stays on the
      * player, which is what puts a message in front of the listener — see
      * `rememberPlayerState` in
-     * [PlayerConnection][com.music.bitchord.playback.PlayerConnection].
+     * [PlayerConnection][com.luminous.music.playback.PlayerConnection].
      */
     private fun skipPastUnplayable(mediaId: String, reason: String) {
         val exoPlayer = player ?: return
@@ -5488,7 +5488,7 @@ class PlaybackService : MediaLibraryService() {
         } ?: return false
         val mime = format.sampleMimeType ?: return false
         val videoId = uri.getQueryParameter("v") ?: return false
-        val downloaded = com.music.bitchord.download.Downloads.savedUri(this, videoId) != null
+        val downloaded = com.luminous.music.download.Downloads.savedUri(this, videoId) != null
         if (downloaded) return false
         val target = SourceResolver.targetIn(uri)
         val expectedSec = target.durationSec
@@ -5793,7 +5793,7 @@ class PlaybackService : MediaLibraryService() {
             // Which in a party it cannot be: the transition there is the plain
             // one everybody moves through together, and nothing is analysed for
             // it — see [CrossfadeController] and
-            // [com.music.bitchord.playback.smart.TrackAnalyzer]. This is the one
+            // [com.luminous.music.playback.smart.TrackAnalyzer]. This is the one
             // fetch Automix makes that neither of those two gates, and a
             // megabyte pulled for an analysis that will not run is a megabyte
             // taken off the connection the party is syncing over.
@@ -8231,7 +8231,7 @@ class PlaybackService : MediaLibraryService() {
     /**
      * The linear gain [LoudnessProcessor] applies to [mediaId]: YouTube's own
      * normalization figure — see
-     * [com.music.bitchord.data.innertube.StreamResolver.loudnessDbFor] —
+     * [com.luminous.music.data.innertube.StreamResolver.loudnessDbFor] —
      * bounded the way the platform effect this replaced was, or exactly 1 when
      * nothing is known yet or the setting is off.
      *
@@ -9773,7 +9773,7 @@ class PlaybackService : MediaLibraryService() {
                     )
                 }
                 MEDIA_LIKED_ID -> {
-                    if (com.music.bitchord.data.innertube.Innertube.cookie == null) {
+                    if (com.luminous.music.data.innertube.Innertube.cookie == null) {
                         listOf(createLoginPromptItem())
                     } else {
                         val snapshot = snapshotLiked()
@@ -9791,7 +9791,7 @@ class PlaybackService : MediaLibraryService() {
                         if (songs.isNotEmpty()) {
                             likedMutex.withLock {
                                 val page = cachedLikedPage
-                                if (cachedLikedCookie != com.music.bitchord.data.innertube.Innertube.cookie) emptyList()
+                                if (cachedLikedCookie != com.luminous.music.data.innertube.Innertube.cookie) emptyList()
                                 else autoBrowseItems(
                                     page?.songs ?: songs,
                                     QueueSource(getString(R.string.auto_liked), PlaybackSourceType.BROWSE, YtMusicRepository.LIKED_MUSIC),
@@ -9822,7 +9822,7 @@ class PlaybackService : MediaLibraryService() {
                     )
                 }
                 MEDIA_PLAYLISTS_ID -> {
-                    if (com.music.bitchord.data.innertube.Innertube.cookie == null) {
+                    if (com.luminous.music.data.innertube.Innertube.cookie == null) {
                         listOf(createLoginPromptItem())
                     } else {
                         val snapshot = snapshotPlaylistCards()
@@ -9861,7 +9861,7 @@ class PlaybackService : MediaLibraryService() {
                         parentId.startsWith("playlist:") || parentId.startsWith("browse:") -> {
                             val id = parentId.substringAfter(':')
                             val browseId = if (parentId.startsWith("playlist:")) "VL$id" else id
-                            val cookie = com.music.bitchord.data.innertube.Innertube.cookie
+                            val cookie = com.luminous.music.data.innertube.Innertube.cookie
                             val songPage = withTimeoutOrNull(2500L) {
                                 YtMusicRepository.browseSongs(browseId).getOrNull()
                                     ?: if (browseId != id) YtMusicRepository.browseSongs(id).getOrNull() else null
@@ -10092,7 +10092,7 @@ class PlaybackService : MediaLibraryService() {
                 }
                 val bounded = withContext(Dispatchers.Main) {
                     if (context.cookie != null) {
-                        check(context.cookie == com.music.bitchord.data.innertube.Innertube.cookie) {
+                        check(context.cookie == com.luminous.music.data.innertube.Innertube.cookie) {
                             "Account changed; reopen the folder"
                         }
                     }
@@ -10149,7 +10149,7 @@ class PlaybackService : MediaLibraryService() {
             val context = synchronized(autoBrowseContexts) { autoBrowseContexts[parts[1]] }
             if (context == null) throw ExpiredBrowseContextException()
             if (context.cookie != null) {
-                require(context.cookie == com.music.bitchord.data.innertube.Innertube.cookie) {
+                require(context.cookie == com.luminous.music.data.innertube.Innertube.cookie) {
                     "Account changed; reopen the folder"
                 }
             }

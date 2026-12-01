@@ -1,4 +1,4 @@
-package com.music.bitchord.auth
+package com.luminous.music.auth
 
 /**
  * Value accepted by Innertube as `context.user.onBehalfOfUser`.

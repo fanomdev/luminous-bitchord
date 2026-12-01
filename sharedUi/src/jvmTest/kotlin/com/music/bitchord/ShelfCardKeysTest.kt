@@ -1,7 +1,7 @@
-package com.music.bitchord
+package com.luminous.music
 
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.ui.screens.shelfCardKeys
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.ui.screens.shelfCardKeys
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

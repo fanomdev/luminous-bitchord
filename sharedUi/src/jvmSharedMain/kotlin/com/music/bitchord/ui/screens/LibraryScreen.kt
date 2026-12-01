@@ -1,6 +1,6 @@
-package com.music.bitchord.ui.screens
+package com.luminous.music.ui.screens
 
-import com.music.bitchord.sharedui.resources.*
+import com.luminous.music.sharedui.resources.*
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
 import androidx.compose.ui.graphics.Color
@@ -25,7 +25,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
-import com.music.bitchord.ui.components.ShelfRow
+import com.luminous.music.ui.components.ShelfRow
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyGridState
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
@@ -46,21 +46,21 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.music.bitchord.data.YtMusicRepository
-import com.music.bitchord.data.model.HomeShelf
-import com.music.bitchord.data.model.LibraryPage
-import com.music.bitchord.data.model.ShelfItem
-import com.music.bitchord.data.model.UiState
-import com.music.bitchord.data.settings.LibrarySort
-import com.music.bitchord.ui.AppUi
-import com.music.bitchord.ui.icons.BitChordIcons
-import com.music.bitchord.ui.components.LIBRARY_GRID_SPACING
-import com.music.bitchord.ui.components.MessageState
-import com.music.bitchord.ui.components.PAGE_GUTTER
-import com.music.bitchord.ui.components.PullToRefresh
-import com.music.bitchord.ui.components.SHELF_CARD_WIDTH
-import com.music.bitchord.ui.components.libraryGrid
-import com.music.bitchord.ui.components.librarySkeleton
+import com.luminous.music.data.YtMusicRepository
+import com.luminous.music.data.model.HomeShelf
+import com.luminous.music.data.model.LibraryPage
+import com.luminous.music.data.model.ShelfItem
+import com.luminous.music.data.model.UiState
+import com.luminous.music.data.settings.LibrarySort
+import com.luminous.music.ui.AppUi
+import com.luminous.music.ui.icons.BitChordIcons
+import com.luminous.music.ui.components.LIBRARY_GRID_SPACING
+import com.luminous.music.ui.components.MessageState
+import com.luminous.music.ui.components.PAGE_GUTTER
+import com.luminous.music.ui.components.PullToRefresh
+import com.luminous.music.ui.components.SHELF_CARD_WIDTH
+import com.luminous.music.ui.components.libraryGrid
+import com.luminous.music.ui.components.librarySkeleton
 
 /**
  * The signed-in library: the saved collections, as shelves of cards.

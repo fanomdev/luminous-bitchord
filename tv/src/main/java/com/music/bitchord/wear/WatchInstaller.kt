@@ -1,4 +1,4 @@
-package com.music.bitchord.wear
+package com.luminous.music.wear
 
 import android.content.Context
 import kotlinx.coroutines.flow.MutableStateFlow

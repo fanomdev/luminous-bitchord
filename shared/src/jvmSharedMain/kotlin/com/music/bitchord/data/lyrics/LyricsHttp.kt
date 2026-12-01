@@ -1,6 +1,6 @@
-package com.music.bitchord.data.lyrics
+package com.luminous.music.data.lyrics
 
-import com.music.bitchord.data.Http
+import com.luminous.music.data.Http
 import kotlinx.serialization.json.Json
 import okhttp3.Request
 import java.util.concurrent.TimeUnit

@@ -1,4 +1,4 @@
-package com.music.bitchord.data.lyrics
+package com.luminous.music.data.lyrics
 
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonObject
